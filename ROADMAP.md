@@ -31,6 +31,7 @@ How this file works:
 
 ## Done
 
+- QB-38 Fixed six answer letters misprinted in the source packets (the answer's text is one choice, its letter another, e.g. set 01 Round 18 toss-up 7 "X) LAVA DOMES" is W); new `answer_choice_mismatch` content check stops a release if it happens again
 - QB-34 Review pages now carry KaTeX 0.16.47 (the website's version) with its script, styles and woff2 fonts inside the HTML, so math renders the same offline and in any viewer
 - QB-25 Found the missing questions in sets 02–04: four had misprinted labels (no ")" after the number, "TOSS- UP" with a space) and now parse; the other two are set 3 Round 7C question 8, which the source omits
 - QB-31 Dropped: after QB-37 no question is flagged needs_review, so there is nothing left for an AI vision API to transcribe

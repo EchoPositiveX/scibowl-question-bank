@@ -9,7 +9,7 @@ import pytest
 
 from scibowl_qb import RAW_DIR
 from scibowl_qb import corrections as corr
-from scibowl_qb.checks import check_question, run_checks
+from scibowl_qb.checks import check_question, mismatched_choice, run_checks
 from scibowl_qb.parse import parse_pdfs
 from scibowl_qb.release import VERSION, build_manifest, zip_images
 
@@ -51,6 +51,37 @@ def test_multiple_choice_checks(sample):
     del q["choices"]["Z"]
     q["choices"]["W"]["text"] = "?"
     assert {"choices_incomplete", "choice_text_missing"} <= _names(q)
+
+
+def _choice_question(answer_letter, answer_text, w_text="lava domes [LAH-vuh]"):
+    return {
+        "choices": {
+            "W": {"text": w_text},
+            "X": {"text": "cinder cones"},
+            "Y": {"text": "flood basalts"},
+            "Z": {"text": "spatter cones"},
+        },
+        "answer": {"choice": answer_letter, "text": answer_text},
+    }
+
+
+def test_answer_letter_that_names_another_choice_is_caught(sample):
+    q = copy.deepcopy(next(q for q in sample["questions"] if q["format"] == "multiple_choice"))
+    q.update(_choice_question("X", "LAVA DOMES"))
+    assert "answer_choice_mismatch" in _names(q)
+
+
+@pytest.mark.parametrize(
+    "letter, text, w_text",
+    [
+        ("W", "LAVA DOMES", "lava domes [LAH-vuh]"),  # pronunciation note ignored
+        ("W", "LAVA DOMES.", "Lava  domes"),  # case, spacing, final period ignored
+        ("W", "DOMES OF LAVA", "lava domes"),  # a paraphrase matching no choice is left alone
+        ("W", "3.5(t + 3)", "3.5(t + 3) (read as: 3.5 times the quantity t plus 3)"),
+    ],
+)
+def test_matching_answer_letter_is_not_a_mismatch(letter, text, w_text):
+    assert mismatched_choice(_choice_question(letter, text, w_text)) is None
 
 
 def test_flagged_problems_are_not_errors(sample):

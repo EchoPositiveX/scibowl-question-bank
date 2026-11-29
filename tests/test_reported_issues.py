@@ -69,3 +69,24 @@ def test_otec_choices_missing_from_pdf_stay_filled_in():
     assert question["answer"]["text"] == "20"
     assert question["quality"]["text_status"] == "verified"
     assert "needs_review" not in question["quality"]["flags"]
+
+
+# Answer letters misprinted in the source packets (QB-38): the text is right, the letter is not.
+MISPRINTED_LETTERS = [
+    ("ms-set01-m-round07-q07-tossup", "Y", "BRAIDED"),
+    ("ms-set01-m-round18-q07-tossup", "W", "LAVA DOMES"),
+    ("ms-set06-round8-q08-bonus", "W", "50%"),
+    ("ms-set08-round-17-a-q17-tossup", "X", "2.5"),
+    ("ms-set08-round-17-a-q21-tossup", "Y", "3.2 BILLION BASE PAIRS"),
+    ("ms-set16-2022-ms-2-q17-bonus", "X", "CARBON DIOXIDE"),
+]
+
+
+@pytest.mark.parametrize("question_id, letter, text", MISPRINTED_LETTERS, ids=[m[0] for m in MISPRINTED_LETTERS])
+def test_misprinted_answer_letter_stays_fixed(question_id, letter, text):
+    question = _find(question_id)
+    assert question["answer"]["choice"] == letter
+    assert question["answer"]["text"] == text
+    assert question["choices"][letter]["text"].upper() == text
+    assert not question["answer"]["raw"].startswith(f"{letter})")  # raw keeps the misprinted letter
+    assert "corrected" in question["quality"]["flags"]

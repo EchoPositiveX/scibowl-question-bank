@@ -14,6 +14,7 @@ from __future__ import annotations
 import json
 import re
 import sys
+import unicodedata
 from collections import Counter
 from dataclasses import dataclass
 from pathlib import Path
@@ -25,6 +26,27 @@ ANSWER_IN_QUESTION = re.compile(r"\bANSWER\s*:")
 PLACEHOLDER = re.compile(r"^\[.*not found by parser\]$")
 CHOICES_IN_TEXT = re.compile(r"\bW\)\s.*\bX\)\s.*\bY\)\s.*\bZ\)", re.DOTALL)
 LONG_ANSWER = 300  # characters; longer answers usually swallowed the next question
+READING_NOTE = re.compile(r"\(read as:[^)]*\)|\[[^\]]*\]")  # "(read as: ...)" and "[pronunciation]"
+
+
+def _choice_key(text: str) -> str:
+    """Compare answer and choice text ignoring case, spacing, reading notes and a final period."""
+    text = unicodedata.normalize("NFKC", text or "").lower()
+    return re.sub(r"\s+", "", READING_NOTE.sub("", text)).rstrip(".")
+
+
+def mismatched_choice(q: dict) -> str | None:
+    """The other letter whose text is the answer, when the printed letter's text is not.
+
+    Catches answer keys like "X) LAVA DOMES" when lava domes is choice W.
+    """
+    choices = q.get("choices") or {}
+    letter = q["answer"].get("choice")
+    answer = _choice_key(q["answer"]["text"])
+    if not answer or letter not in choices or _choice_key(choices[letter]["text"]) == answer:
+        return None
+    others = [k for k, v in sorted(choices.items()) if k != letter and _choice_key(v["text"]) == answer]
+    return others[0] if others else None
 
 
 @dataclass
@@ -59,6 +81,12 @@ def check_question(q: dict) -> list[tuple[str, str]]:
             problems.append(("choice_text_missing", f"blank choices {blank}"))
         if q["answer"].get("choice") not in choices:
             problems.append(("answer_choice_invalid", f"answer letter {q['answer'].get('choice')!r}"))
+        other = mismatched_choice(q)
+        if other:
+            problems.append((
+                "answer_choice_mismatch",
+                f"answer {q['answer']['choice']}) {q['answer']['text']!r} is the text of choice {other}",
+            ))
     for field, text in (("question", qtext), ("answer", answer)):
         m = FOOTER_TEXT.search(text)
         if m:
