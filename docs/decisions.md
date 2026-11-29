@@ -2,6 +2,11 @@
 
 Newest first. Each entry: date, decision, and why if it isn't obvious.
 
+## 2026-11-29: Misprinted answer letters (QB-38)
+
+- When the printed answer's text is exactly one of the choices but its letter is another (set 01 Round 18 toss-up 7 prints "X) LAVA DOMES" when lava domes is W), the text is trusted and the letter is fixed in `corrections.yaml`. All six found so far are typos in the DOE packets, and the science agrees with the text each time. `answer.raw` keeps the printed line.
+- A new content check, `answer_choice_mismatch`, stops a release when this happens again. It only fires when the answer text matches another choice exactly (ignoring case, spacing, a final period and reading or pronunciation notes), so paraphrased answers ("IT DECREASES" for "Decreases") are not reported.
+
 ## 2026-11-25: KaTeX built into review pages (QB-34)
 
 - The transcription review page embeds KaTeX (script, styles, fonts) instead of loading it from a CDN, so it renders the same in any viewer, offline too. Without its fonts, KaTeX's ≠ showed as a plain = or a box.
