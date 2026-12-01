@@ -49,6 +49,7 @@
         "answer": { "$ref": "#/$defs/answer" },
         "images": { "$ref": "#/$defs/images" },
         "tags": { "$ref": "#/$defs/tags" },
+        "links": { "$ref": "#/$defs/links" },
         "quality": { "$ref": "#/$defs/quality" }
       }
     },
@@ -127,6 +128,38 @@
         "disciplines": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
         "topics": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
         "source": { "enum": ["ai", "human", null] },
+        "reviewed": { "type": "boolean" }
+      }
+    },
+    "link": {
+      "type": "object",
+      "required": ["title", "source", "url"],
+      "additionalProperties": false,
+      "properties": {
+        "title": { "type": "string", "minLength": 1 },
+        "source": { "type": "string", "minLength": 1, "description": "Display name of an approved source, e.g. CK-12" },
+        "url": { "type": "string", "pattern": "^https?://" }
+      }
+    },
+    "links": {
+      "type": "object",
+      "description": "Optional chosen article links (QB-42). Absent when the question's set has no links yet.",
+      "required": ["start", "deeper", "wikipedia", "source", "reviewed"],
+      "additionalProperties": false,
+      "properties": {
+        "start": { "type": "array", "items": { "$ref": "#/$defs/link" }, "maxItems": 3 },
+        "deeper": { "type": "array", "items": { "$ref": "#/$defs/link" }, "maxItems": 3 },
+        "wikipedia": {
+          "type": "array", "maxItems": 2,
+          "items": {
+            "type": "object", "required": ["title", "url"], "additionalProperties": false,
+            "properties": {
+              "title": { "type": "string", "minLength": 1 },
+              "url": { "type": "string", "pattern": "^https://en\\.wikipedia\\.org/" }
+            }
+          }
+        },
+        "source": { "enum": ["ai", "human"] },
         "reviewed": { "type": "boolean" }
       }
     },

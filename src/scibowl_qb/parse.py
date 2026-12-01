@@ -26,6 +26,7 @@ from pathlib import Path
 
 from . import RAW_DIR, REPO_ROOT, __version__
 from . import corrections as corr
+from . import links as lk
 from . import tags as tg
 from . import transcriptions as tr
 from .convert import to_question, to_question_set
@@ -69,11 +70,12 @@ def find_pdfs(raw_dir: Path, level: str | None, set_name: str | None, round_name
 
 def parse_one(pdf: Path, raw_dir: Path, out_dir: Path, images: bool, corrections: corr.Corrections,
               transcriptions: dict[str, tr.Transcription] | None = None,
-              tags: tg.Tags | None = None) -> tuple[Path, list[dict]]:
-    """Parse one PDF, apply corrections, transcriptions and topic tags, and write its round file."""
+              tags: tg.Tags | None = None, links: lk.Links | None = None) -> tuple[Path, list[dict]]:
+    """Parse one PDF, apply corrections, transcriptions, topic tags and chosen links, and write its round file."""
     rel = pdf.relative_to(raw_dir)
     raw = extract_round(pdf, raw_dir, images_dir=out_dir / "images" if images else None, corrections=corrections)
-    questions = [tg.apply(tr.apply(corr.apply_question_corrections(to_question(rq), corrections), transcriptions or {}), tags)
+    questions = [lk.apply(tg.apply(tr.apply(corr.apply_question_corrections(to_question(rq), corrections),
+                                            transcriptions or {}), tags), links)
                  for rq in raw]
     round_file = out_dir / "rounds" / rel.with_suffix(".json")
     round_file.parent.mkdir(parents=True, exist_ok=True)
@@ -82,31 +84,34 @@ def parse_one(pdf: Path, raw_dir: Path, out_dir: Path, images: bool, corrections
 
 
 def _parse_one_in_worker(args) -> tuple[Path, list[dict]]:
-    pdf, raw_dir, out_dir, images, corrections_path, transcriptions_dir, tags_dir = args
+    pdf, raw_dir, out_dir, images, corrections_path, transcriptions_dir, tags_dir, links_dir = args
     logging.getLogger("pdfminer").setLevel(logging.WARNING)
     return parse_one(pdf, raw_dir, out_dir, images, corr.load(corrections_path), tr.load(transcriptions_dir),
-                     tg.load(tags_dir))
+                     tg.load(tags_dir), lk.load(links_dir))
 
 
 def parse_pdfs(
     pdfs: list[Path], raw_dir: Path, out_dir: Path, images: bool, corrections: corr.Corrections,
     jobs: int = 1, corrections_path: Path | None = None, transcriptions_dir: Path | None = None,
-    tags_dir: Path | None = None,
+    tags_dir: Path | None = None, links_dir: Path | None = None,
 ) -> dict[Path, list[dict]]:
     """Parse each PDF and return {round file: questions}. With jobs > 1, PDFs are parsed in parallel."""
     written = {}
     transcriptions_dir = transcriptions_dir or tr.DEFAULT_DIR
     tags_dir = tags_dir or tg.DEFAULT_DIR
+    links_dir = links_dir or lk.DEFAULT_DIR
     if jobs <= 1:
         transcriptions = tr.load(transcriptions_dir)
         tags = tg.load(tags_dir)
+        links = lk.load(links_dir)
         for n, pdf in enumerate(pdfs, 1):
             log.info("[%d/%d] %s", n, len(pdfs), pdf.relative_to(raw_dir).as_posix())
-            round_file, questions = parse_one(pdf, raw_dir, out_dir, images, corrections, transcriptions, tags)
+            round_file, questions = parse_one(pdf, raw_dir, out_dir, images, corrections, transcriptions, tags, links)
             written[round_file] = questions
         return written
 
-    work = [(pdf, raw_dir, out_dir, images, corrections_path or corr.DEFAULT_PATH, transcriptions_dir, tags_dir)
+    work = [(pdf, raw_dir, out_dir, images, corrections_path or corr.DEFAULT_PATH, transcriptions_dir, tags_dir,
+             links_dir)
             for pdf in pdfs]
     with ProcessPoolExecutor(max_workers=jobs) as pool:
         for n, (round_file, questions) in enumerate(pool.map(_parse_one_in_worker, work), 1):
@@ -146,6 +151,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--corrections", type=Path, default=corr.DEFAULT_PATH)
     ap.add_argument("--transcriptions", type=Path, default=tr.DEFAULT_DIR, help="folder of transcriptions/<level>/<set>.yaml")
     ap.add_argument("--tags", type=Path, default=tg.DEFAULT_DIR, help="folder with topics.yaml and <level>/<set>.yaml topic tags")
+    ap.add_argument("--links", type=Path, default=lk.DEFAULT_DIR, help="folder with sources.yaml and <level>/<set>.yaml chosen links")
     ap.add_argument("--no-images", action="store_true", help="skip image cropping (much faster)")
     ap.add_argument("-j", "--jobs", type=int, default=1, help="PDFs to parse in parallel (e.g. the number of CPU cores)")
     ap.add_argument("-v", "--verbose", action="store_true")
@@ -163,15 +169,16 @@ def main(argv: list[str] | None = None) -> int:
         corrections = corr.load(args.corrections)
         transcriptions = tr.load(args.transcriptions)
         tags = tg.load(args.tags)
-    except (corr.CorrectionsError, tr.TranscriptionError, tg.TagsError) as exc:
+        links = lk.load(args.links)
+    except (corr.CorrectionsError, tr.TranscriptionError, tg.TagsError, lk.LinksError) as exc:
         log.error("%s", exc)
         return 1
 
     try:
         written = parse_pdfs(pdfs, args.raw_dir, args.out, images=not args.no_images, corrections=corrections,
                              jobs=args.jobs, corrections_path=args.corrections, transcriptions_dir=args.transcriptions,
-                             tags_dir=args.tags)
-    except (corr.CorrectionsError, tr.TranscriptionError, tg.TagsError) as exc:
+                             tags_dir=args.tags, links_dir=args.links)
+    except (corr.CorrectionsError, tr.TranscriptionError, tg.TagsError, lk.LinksError) as exc:
         log.error("%s", exc)
         return 1
 
@@ -183,6 +190,8 @@ def main(argv: list[str] | None = None) -> int:
                if any(t.id.startswith(r) for r in parsed_rounds) and t.id not in parsed_ids]
     unused_tags = [(st.file, qid) for st in tags.sets.values() for qid in st.questions
                    if any(qid.startswith(r) for r in parsed_rounds) and qid not in parsed_ids]
+    unused_tags += [(sl.file, qid) for sl in links.sets.values() for qid in sl.questions
+                    if any(qid.startswith(r) for r in parsed_rounds) and qid not in parsed_ids]
     for file, qid in unused_tags:
         log.error("%s: %s matched no question (check the ID)", file, qid)
     if unused or unused_tags:
