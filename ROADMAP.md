@@ -9,7 +9,7 @@ How this file works:
 
 ## Now
 
-(nothing yet: pick the next items from Later)
+- QB-42 Chosen article links: each question gets Start here links (the pages that most directly explain the answer, easiest first), Go deeper links (high school level or beyond the question) and one or two Wikipedia articles, picked by Claude from an approved source list and checked to open and match; stored in `links/<level>/<set>.yaml`, published as an optional `links` field; Set 11 first, reviewed by John (sample: https://claude.ai/artifact/Y4V1BbJ3ChkmN68GhtzhKy)
 
 ## Later
 
@@ -17,6 +17,8 @@ How this file works:
 - QB-39 Split the 11 topics with 300+ questions into subtopics (about 4,200 questions re-tagged) and merge a few tiny ones (trigonometry into plane geometry, animal behavior into ecology, logic and sets into math misc, re-tag the 9 physics misc questions); analysis: https://claude.ai/artifact/GXL9Ej9qcKK8kML6uYUGU8
 - QB-40 Study guide per topic, written by AI from that topic's questions (key ideas, most-asked answers, common mix-ups, worked methods for math), a pilot of two topics first, each batch reviewed by John
 - QB-41 Flashcard export per topic: a CSV of question and answer that imports into Anki or Quizlet, for studying away from the site
+
+- QB-43 Monthly link check: a scheduled GitHub Action reopens every chosen link, updates redirected ones to their final address and flags broken ones for replacement in the next release
 
 ## Parked
 

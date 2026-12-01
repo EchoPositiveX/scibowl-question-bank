@@ -1,0 +1,62 @@
+# Approved sources for chosen article links (QB-42). See links/README.md.
+# A link whose host isn't listed under one of these sources stops the parse.
+# `name` is what the website shows next to the link.
+# `kind` is how the page teaches: teaches (a lesson that teaches step by step),
+# explains (an explainer page) or reference (an encyclopedia, glossary or FAQ).
+sources:
+  ck12:
+    name: CK-12
+    kind: teaches
+    hosts: [flexbooks.ck12.org, www.ck12.org]
+  khan:
+    name: Khan Academy
+    kind: teaches
+    hosts: [www.khanacademy.org]
+  openstax:
+    name: OpenStax
+    kind: teaches
+    hosts: [openstax.org]
+  physicsclassroom:
+    name: The Physics Classroom
+    kind: teaches
+    hosts: [www.physicsclassroom.com]
+  usgs:
+    name: USGS
+    kind: explains
+    hosts: [www.usgs.gov, pubs.usgs.gov]
+  nasa:
+    name: NASA
+    kind: explains
+    hosts: [science.nasa.gov, www.nasa.gov]
+  eia:
+    name: U.S. EIA
+    kind: explains
+    hosts: [www.eia.gov]
+  doe:
+    name: U.S. DOE
+    kind: explains
+    hosts: [www.energy.gov]
+  cern:
+    name: CERN
+    kind: explains
+    hosts: [home.cern]
+  britannica:
+    name: Britannica
+    kind: reference
+    hosts: [www.britannica.com]
+  genome:
+    name: NIH genome.gov
+    kind: reference
+    hosts: [www.genome.gov]
+  hyperphysics:
+    name: HyperPhysics
+    kind: reference
+    hosts: [hyperphysics.phy-astr.gsu.edu]
+  iau:
+    name: IAU
+    kind: reference
+    hosts: [www.iau.org]
+  wikipedia:
+    name: Wikipedia
+    kind: reference
+    hosts: [en.wikipedia.org]

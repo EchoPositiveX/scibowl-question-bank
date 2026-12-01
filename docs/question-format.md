@@ -58,6 +58,7 @@ Changing the format means bumping `schema_version` and recording why in `docs/de
 | `answer` | `text` is the main answer only. `choice` is the letter for multiple choice. `accept` and `do_not_accept` hold the moderator notes split out; `accept_latex` and `do_not_accept_latex` are the same with math as LaTeX, in the same order, once transcribed (QB-10). `pronunciation` holds bracketed hints. `raw` keeps the full printed answer. |
 | `images` | Crops of the question, the answer, and the whole thing, relative to the release root. Kept even when text is verified. |
 | `tags` | `topics` are IDs from `tags/topics.yaml` (QB-11), such as `genetics` or `motion-forces`. `disciplines` are the 2022 subjects those topics belong to (`biology`, `chemistry`, `physics`, `earth_and_space`, `energy`, `math`), plus the printed subject when it is one of those six (every Energy question, and every 2022 question). Empty until a set is tagged (see `tags/README.md`). `source` says who tagged it (`ai` or `human`); `reviewed` says whether John checked it. |
+| `links` | Optional; absent until the question's set has chosen links (QB-42, `links/README.md`). `start` (one to three links: the most direct explanation, easiest to read first), `deeper` (up to three: beyond the question, or harder reading) and `wikipedia` (up to two). Start and Go deeper links have `title`, `source` (the display name, such as `CK-12`) and `url`; Wikipedia links have `title` and `url`. Every host is on the approved list in `links/sources.yaml`. `source` says who picked them (`ai` or `human`); `reviewed` says whether John checked them. Adding the field didn't change `schema_version`, since readers that ignore it are unaffected. |
 | `quality.text_status` | `images_only`: the text is unreliable, so show images. `auto`: parsed text, not checked. `verified`: text (and LaTeX if present) checked against the image. |
 | `quality.flags` | `has_math`, `has_chemistry`, `has_figure`, `corrected`, `needs_review`. |
 | `quality.notes` | What was corrected and why, in plain words. Entries from `corrections.yaml` start with "Corrected:". |
@@ -67,6 +68,7 @@ Changing the format means bumping `schema_version` and recording why in `docs/de
 - Show `question.latex` (rendered with KaTeX) if present and `text_status` is `verified`; otherwise `question.text` if `text_status` is `auto` or `verified`; otherwise the question image.
 - In game mode, never send `answer` to the screen until the moderator reveals it.
 - Use `id` for anything saved per question.
+- Show `links` after the answer is revealed, in a "Look it up" box: Start here, then Go deeper, then Wikipedia. When `links` is absent, fall back to a search link.
 
 ## Problems this format is designed to capture
 

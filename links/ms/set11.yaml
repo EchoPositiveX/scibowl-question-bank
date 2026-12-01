@@ -1,0 +1,454 @@
+# Chosen article links for Set 11 (QB-42). See links/README.md.
+# start: the most direct explanation, easiest first. deeper: beyond the question or harder reading.
+# fit and note are for review only and aren't published.
+source: Picked by Claude from the approved sources and checked to open and match, December 2026
+picked_by: ai
+reviewed: false
+questions:
+  # Round 7
+  ms-set11-ms-7a-q01-tossup:
+    start:
+      - {title: "Ripple mark", source: britannica, url: "https://www.britannica.com/science/ripple-mark"}
+      - {title: "Sedimentary Rocks", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/4.10/primary/lesson/sedimentary-rocks-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Sedimentary structures", url: "https://en.wikipedia.org/wiki/Sedimentary_structures"}
+      - {title: "Paleocurrent", url: "https://en.wikipedia.org/wiki/Paleocurrent"}
+    fit: good
+    note: "Britannica's Ripple mark is the only page that answers the question: ripples form across the current, so they record flow direction. It's a short reference article and hard reading. CK-12's lesson is easy and teaches how sedimentary rocks form, but it doesn't mention ripple marks. A student gets the idea but has to put it together."
+  ms-set11-ms-7a-q01-bonus:
+    start:
+      - {title: "Groundwater Depletion", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/8.15/primary/lesson/groundwater-depletion-ms-es/"}
+      - {title: "Land subsidence", source: usgs, url: "https://www.usgs.gov/water-science-school/science/land-subsidence"}
+    deeper:
+      - {title: "Groundwater decline and depletion", source: usgs, url: "https://www.usgs.gov/water-science-school/science/groundwater-decline-and-depletion"}
+    wikipedia:
+      - {title: "Subsidence", url: "https://en.wikipedia.org/wiki/Subsidence"}
+    fit: strong
+    note: "CK-12's lesson teaches the cause and effect directly (pump out groundwater, the land sinks) in easy language. USGS explains subsidence with real cases. Go deeper covers the wider effects of overpumping."
+  ms-set11-ms-7a-q02-tossup:
+    start:
+      - {title: "Transcription", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/3.8/primary/lesson/transcription-of-dna-to-rna-ms-ls/"}
+      - {title: "RNA", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/3.6/primary/lesson/rna-ms-ls/"}
+    deeper:
+      - {title: "Transcription of DNA to RNA", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/4.5/primary/lesson/transcription-of-dna-to-rna-bio/"}
+    wikipedia:
+      - {title: "Messenger RNA", url: "https://en.wikipedia.org/wiki/Messenger_RNA"}
+      - {title: "Transcription (biology)", url: "https://en.wikipedia.org/wiki/Transcription_(biology)"}
+    fit: strong
+    note: "Two short CK-12 lessons teach exactly this step and the three kinds of RNA in the choices. The high school lesson under Go deeper adds RNA polymerase and promoters, which harder questions use."
+  ms-set11-ms-7a-q02-bonus:
+    start:
+      - {title: "Egg Cells", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/11.69/primary/lesson/human-egg-cells-ms-ls/"}
+      - {title: "Female Reproductive System", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/11.67/primary/lesson/female-reproductive-system-ms-ls/"}
+    deeper:
+      - {title: "Gametogenesis", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/2.37/primary/lesson/gametogenesis-bio/"}
+    wikipedia:
+      - {title: "Ovary", url: "https://en.wikipedia.org/wiki/Ovary"}
+      - {title: "Oogenesis", url: "https://en.wikipedia.org/wiki/Oogenesis"}
+    fit: strong
+    note: "The Egg Cells lesson teaches how eggs develop in the ovaries, at an easy level. Go deeper explains oogenesis step by step."
+  ms-set11-ms-7a-q03-tossup:
+    start:
+      - {title: "Sodium bicarbonate", source: britannica, url: "https://www.britannica.com/science/sodium-bicarbonate"}
+      - {title: "Carbon capture and storage", source: britannica, url: "https://www.britannica.com/technology/carbon-capture-and-storage"}
+    deeper: []
+    wikipedia:
+      - {title: "Sodium bicarbonate", url: "https://en.wikipedia.org/wiki/Sodium_bicarbonate"}
+      - {title: "Carbon capture and storage", url: "https://en.wikipedia.org/wiki/Carbon_capture_and_storage"}
+    fit: partial
+    note: "This is a general-knowledge fact, so there's little to teach. Britannica confirms that sodium bicarbonate is baking soda, and its carbon capture article covers the research in the question. Both are reference articles at grade 14 or above. No middle school page covers this."
+  ms-set11-ms-7a-q03-bonus:
+    start:
+      - {title: "Solar heating", source: britannica, url: "https://www.britannica.com/technology/solar-heating"}
+    deeper: []
+    wikipedia:
+      - {title: "Passive solar building design", url: "https://en.wikipedia.org/wiki/Passive_solar_building_design"}
+    fit: partial
+    note: "Britannica covers passive solar design and south-facing windows, but as a reference article (about grade 12). It describes the design more than it teaches why it works. I didn't find a lesson on this; the Department of Energy page on it has moved."
+  ms-set11-ms-7a-q04-tossup:
+    start:
+      - {title: "Plant Tissues", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/9.12/primary/lesson/plant-tissues-bio/"}
+      - {title: "Vascular Plants", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/7.6/primary/lesson/vascular-seedless-plants-ms-ls/"}
+    deeper:
+      - {title: "Phloem", source: britannica, url: "https://www.britannica.com/science/phloem"}
+    wikipedia:
+      - {title: "Phloem", url: "https://en.wikipedia.org/wiki/Phloem"}
+    fit: strong
+    note: "CK-12's Plant Tissues lesson is the most direct: it teaches what xylem and phloem are, at an easy level. Vascular Plants puts them in context. Britannica's Phloem article moved to Go deeper because it's harder and goes into more detail."
+  ms-set11-ms-7a-q04-bonus:
+    start:
+      - {title: "Probability and Inheritance", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/3.5/primary/lesson/probability-and-inheritance-bio/"}
+      - {title: "Punnett Squares", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/3.3/primary/lesson/punnett-squares-ms-ls/"}
+    deeper:
+      - {title: "Homozygous", source: genome, url: "https://www.genome.gov/genetics-glossary/homozygous"}
+    wikipedia:
+      - {title: "Zygosity", url: "https://en.wikipedia.org/wiki/Zygosity"}
+      - {title: "Punnett square", url: "https://en.wikipedia.org/wiki/Punnett_square"}
+    fit: strong
+    note: "The Probability and Inheritance lesson teaches exactly what the question asks: turning a cross into a probability. The Punnett Squares lesson shows crosses like this one (BB and bb). genome.gov's definition of homozygous moved to Go deeper."
+  ms-set11-ms-7a-q05-tossup:
+    start:
+      - {title: "Number opposites", source: khan, url: "https://www.khanacademy.org/math/6th-grade-illustrative-math/unit-7-rational-numbers/lesson-2-points-on-the-number-line/a/number-opposites"}
+    deeper: []
+    wikipedia:
+      - {title: "Additive inverse", url: "https://en.wikipedia.org/wiki/Additive_inverse"}
+    fit: strong
+    note: "Khan's 6th grade article teaches the skill: the opposite of a number is the same distance from zero on the other side."
+  ms-set11-ms-7a-q05-bonus:
+    start:
+      - {title: "Percent of a whole number (video)", source: khan, url: "https://www.khanacademy.org/math/cc-sixth-grade-math/x0267d782:cc-6th-rates-and-percentages/x0267d782:equivalent-representations-of-percent-problems/v/taking-a-percentage-example"}
+    deeper: []
+    wikipedia:
+      - {title: "Percentage", url: "https://en.wikipedia.org/wiki/Percentage"}
+    fit: good
+    note: "A 6th grade video that teaches finding a percent of a number. Students still need to change 8 hours into 480 minutes on their own."
+  ms-set11-ms-7a-q06-tossup:
+    start:
+      - {title: "Electromagnetic Spectrum", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/18.3/primary/lesson/electromagnetic-spectrum-ms-ps/"}
+    deeper:
+      - {title: "Electromagnetic Spectrum (physics)", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-physics-flexbook-2.0/section/13.2/primary/lesson/electromagnetic-spectrum/"}
+      - {title: "Ultraviolet waves", source: nasa, url: "https://science.nasa.gov/ems/10_ultravioletwaves/"}
+    wikipedia:
+      - {title: "Ultraviolet", url: "https://en.wikipedia.org/wiki/Ultraviolet"}
+      - {title: "Photon energy", url: "https://en.wikipedia.org/wiki/Photon_energy"}
+    fit: strong
+    note: "CK-12's middle school lesson places infrared, red light and ultraviolet on the spectrum and teaches that shorter wavelengths carry more energy. That's the reasoning behind the answer. Go deeper adds the physics version, which links frequency and photon energy, and NASA's ultraviolet page."
+  ms-set11-ms-7a-q06-bonus:
+    start:
+      - {title: "Torque", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-physics-flexbook-2.0/section/8.1/primary/lesson/torque-physics-intermediate/"}
+      - {title: "Moments (video)", source: khan, url: "https://www.khanacademy.org/science/grade-7-science-cambridge-curriculum/x754b285620daf71e:force-and-motion/x754b285620daf71e:turning-forces/v/moments"}
+    deeper: []
+    wikipedia:
+      - {title: "Lever", url: "https://en.wikipedia.org/wiki/Lever"}
+      - {title: "Torque", url: "https://en.wikipedia.org/wiki/Torque"}
+    fit: strong
+    note: "Both teach the rule behind the answer: force times distance must balance on each side. CK-12's Torque lesson is from the high school physics book but reads at about grade 8, and Khan's grade 7 video covers the same idea. I dropped the middle school Lever lesson, which is more general."
+  ms-set11-ms-7a-q07-tossup:
+    start:
+      - {title: "Angles, parallel lines, & transversals (video)", source: khan, url: "https://www.khanacademy.org/math/get-ready-for-geometry/x8a652ce72bd83eb2:get-ready-for-congruence-similarity-and-triangle-trigonometry/x8a652ce72bd83eb2:angles-between-intersecting-lines/v/angles-formed-by-parallel-lines-and-transversals"}
+    deeper: []
+    wikipedia:
+      - {title: "Transversal (geometry)", url: "https://en.wikipedia.org/wiki/Transversal_(geometry)"}
+    fit: strong
+    note: "The video teaches which of the 8 angles are equal, which is how to see that 3 others match the 145 degree angle."
+  ms-set11-ms-7a-q07-bonus:
+    start:
+      - {title: "Systems of equations with substitution", source: khan, url: "https://www.khanacademy.org/math/cc-eighth-grade-math/cc-8th-systems-topic/cc-8th-systems-with-substitution/a/systems-of-equations-with-substitution"}
+    deeper: []
+    wikipedia:
+      - {title: "System of linear equations", url: "https://en.wikipedia.org/wiki/System_of_linear_equations"}
+    fit: strong
+    note: "Teaches the method needed to solve two equations together, at 8th grade level."
+  ms-set11-ms-7a-q08-tossup:
+    start:
+      - {title: "Nucleic Acids", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/1.13/primary/lesson/nucleic-acids-bio/"}
+      - {title: "Nucleic Acid", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/6.12/primary/lesson/nucleic-acid-classification-ms-ps/"}
+    deeper:
+      - {title: "Nucleic acids", source: genome, url: "https://www.genome.gov/genetics-glossary/Nucleic-Acids"}
+    wikipedia:
+      - {title: "Nucleic acid", url: "https://en.wikipedia.org/wiki/Nucleic_acid"}
+      - {title: "Adenosine triphosphate", url: "https://en.wikipedia.org/wiki/Adenosine_triphosphate"}
+    fit: good
+    note: "DNR is a made-up option, so the lessons teach what nucleic acids are (DNA and RNA), which lets students rule it out. The high school lesson also explains how ATP relates to nucleotides, so it's now first. genome.gov's definition moved to Go deeper."
+  ms-set11-ms-7a-q08-bonus:
+    start:
+      - {title: "Cellular Respiration Process", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/2.16/primary/lesson/process-of-cellular-respiration-ms-ls/"}
+      - {title: "Cellular respiration (video)", source: khan, url: "https://www.khanacademy.org/science/ms-biology/x0c5bb03129646fd6:matter-and-energy-in-organisms/x0c5bb03129646fd6:food-and-energy-in-organisms/v/cellular-respiration-ms"}
+    deeper:
+      - {title: "Glycolysis", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/2.26/primary/lesson/glycolysis-bio/"}
+    wikipedia:
+      - {title: "Glycolysis", url: "https://en.wikipedia.org/wiki/Glycolysis"}
+      - {title: "Cellular respiration", url: "https://en.wikipedia.org/wiki/Cellular_respiration"}
+    fit: strong
+    note: "The CK-12 lesson walks through the stages of respiration and names glycolysis. Khan's middle school video teaches the big picture. Go deeper is a full lesson on glycolysis."
+  ms-set11-ms-7a-q09-tossup:
+    start:
+      - {title: "States of Water", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/8.2/primary/lesson/states-of-water-ms-es/"}
+      - {title: "Physical Properties of Water", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-chemistry-flexbook-2.0/section/15.3/primary/lesson/physical-properties-of-water-chem/"}
+    deeper: []
+    wikipedia:
+      - {title: "Hydrogen bond", url: "https://en.wikipedia.org/wiki/Hydrogen_bond"}
+      - {title: "Properties of water", url: "https://en.wikipedia.org/wiki/Properties_of_water"}
+    fit: good
+    note: "States of Water teaches that ice floats because water expands when it freezes. Physical Properties of Water ties that to hydrogen bonds, the actual answer, but reads at about grade 11. Together they teach the full reason."
+  ms-set11-ms-7a-q09-bonus:
+    start:
+      - {title: "Boiling Point", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-chemistry-flexbook-2.0/section/13.9/primary/lesson/boiling-point-chem/"}
+      - {title: "Evaporation", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/2.21/primary/lesson/evaporation-ms-ps/"}
+    deeper: []
+    wikipedia:
+      - {title: "Boiling point", url: "https://en.wikipedia.org/wiki/Boiling_point"}
+      - {title: "Evaporation", url: "https://en.wikipedia.org/wiki/Evaporation"}
+    fit: strong
+    note: "Now a strong fit. The high school Boiling Point lesson teaches that lower pressure lowers the boiling point (at about grade 9), and Evaporation teaches why that cools the water. That replaces the hard Britannica article. Students still connect the two ideas, but both pages teach them clearly."
+  ms-set11-ms-7a-q10-tossup:
+    start:
+      - {title: "Star Constellations", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/23.1/primary/lesson/star-constellations-ms-es/"}
+      - {title: "The Constellations", source: iau, url: "https://www.iau.org/IAU/IAU/Astronomy-FAQs/Constellations.aspx"}
+    deeper: []
+    wikipedia:
+      - {title: "IAU designated constellations", url: "https://en.wikipedia.org/wiki/IAU_designated_constellations"}
+    fit: good
+    note: "CK-12 teaches what constellations are, at an easy level. The IAU page is the source of the number: it set the 88 official constellations. It's a short FAQ, not a lesson. I dropped Britannica, which only repeated the number."
+  ms-set11-ms-7a-q10-bonus:
+    start:
+      - {title: "Who Was Sally Ride?", source: nasa, url: "https://www.nasa.gov/learning-resources/for-kids-and-students/who-was-sally-ride/"}
+    deeper:
+      - {title: "Sally Ride: First American Woman in Space", source: nasa, url: "https://www.nasa.gov/history/sally-ride-first-american-woman-in-space/"}
+    wikipedia:
+      - {title: "Sally Ride", url: "https://en.wikipedia.org/wiki/Sally_Ride"}
+    fit: strong
+    note: "NASA's student article is written for grades 5 to 8. Go deeper is NASA History's fuller account. For a who-was question, an article that tells her story is the right kind of page."
+  ms-set11-ms-7a-q11-tossup:
+    start:
+      - {title: "Geothermal Energy", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/20.14/primary/lesson/geothermal-power-ms-es/"}
+      - {title: "Where geothermal energy is found", source: eia, url: "https://www.eia.gov/energyexplained/geothermal/where-geothermal-energy-is-found.php"}
+    deeper: []
+    wikipedia:
+      - {title: "Geothermal energy in the United States", url: "https://en.wikipedia.org/wiki/Geothermal_energy_in_the_United_States"}
+    fit: good
+    note: "CK-12 teaches where geothermal heat comes from (magma, hot springs). EIA shows that most of it is in the western U.S. Together they teach both the why and the where."
+  ms-set11-ms-7a-q11-bonus:
+    start:
+      - {title: "Solar Energy", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/20.11/primary/lesson/solar-power-ms-es/"}
+      - {title: "Concentrating solar-thermal power basics", source: doe, url: "https://www.energy.gov/cmei/systems/concentrating-solar-thermal-power-basics"}
+    deeper: []
+    wikipedia:
+      - {title: "Parabolic trough", url: "https://en.wikipedia.org/wiki/Parabolic_trough"}
+    fit: good
+    note: "CK-12 teaches how mirrors concentrate sunlight. The DOE page names the parabolic trough exactly, but it's a technical overview at about grade 17, so students may only look at its pictures."
+  ms-set11-ms-7a-q12-tossup:
+    start:
+      - {title: "31.7 Tunneling (College Physics)", source: openstax, url: "https://openstax.org/books/college-physics/pages/31-7-tunneling"}
+    deeper:
+      - {title: "Tunneling, barrier penetration", source: hyperphysics, url: "http://hyperphysics.phy-astr.gsu.edu/hbase/quantum/barr.html"}
+    wikipedia:
+      - {title: "Quantum tunnelling", url: "https://en.wikipedia.org/wiki/Quantum_tunnelling"}
+    fit: good
+    note: "OpenStax's free textbook section is now the main link. It teaches tunneling as a lesson at about grade 10, where Britannica was a reference article at grade 16. HyperPhysics under Go deeper is a reference with equations for the strongest students. I dropped Britannica."
+  ms-set11-ms-7a-q12-bonus:
+    start:
+      - {title: "Antimatter", source: cern, url: "https://home.cern/science/physics/antimatter"}
+      - {title: "Positron", source: britannica, url: "https://www.britannica.com/science/positron"}
+    deeper:
+      - {title: "Antimatter", source: britannica, url: "https://www.britannica.com/science/antimatter"}
+    wikipedia:
+      - {title: "Positron", url: "https://en.wikipedia.org/wiki/Positron"}
+      - {title: "Annihilation", url: "https://en.wikipedia.org/wiki/Annihilation"}
+    fit: partial
+    note: "CERN, the lab that makes antimatter, explains clearly how a particle and its antiparticle annihilate, but it's still hard reading (about grade 14). Britannica's Positron article backs it up. No easy lesson covers this topic, so it stays a partial fit, and it's a good case for the Ask AI idea."
+  ms-set11-ms-7a-q13-tossup:
+    start:
+      - {title: "Isotope", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/3.10/primary/lesson/isotopes-ms-ps/"}
+      - {title: "Atomic Number and Mass Number", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/3.8/primary/lesson/atomic-number-ms-ps/"}
+    deeper:
+      - {title: "Isotopes", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-chemistry-flexbook-2.0/section/4.18/primary/lesson/isotopes-chem/"}
+    wikipedia:
+      - {title: "Oxygen-18", url: "https://en.wikipedia.org/wiki/Oxygen-18"}
+      - {title: "Isotope", url: "https://en.wikipedia.org/wiki/Isotope"}
+    fit: strong
+    note: "Two short lessons teach everything needed: 8 protons means oxygen, and 8 + 10 = 18 is the mass number. Go deeper adds isotope notation from the chemistry book."
+  ms-set11-ms-7a-q13-bonus:
+    start:
+      - {title: "Atomic Number and Mass Number", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/3.8/primary/lesson/atomic-number-ms-ps/"}
+      - {title: "Radiometric Dating", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/15.10/primary/lesson/radiometric-dating-ms-es/"}
+    deeper:
+      - {title: "Half-Life", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-chemistry-flexbook-2.0/section/24.3/primary/lesson/half-life-chem/"}
+    wikipedia:
+      - {title: "Carbon-14", url: "https://en.wikipedia.org/wiki/Carbon-14"}
+    fit: strong
+    note: "The first lesson teaches how to find neutrons (14 − 6 = 8). The second explains why carbon-14 matters, so students learn more than the arithmetic. Go deeper teaches half-life."
+  ms-set11-ms-7a-q14-tossup:
+    start:
+      - {title: "Metric units of length review", source: khan, url: "https://www.khanacademy.org/math/cc-fourth-grade-math/imp-measurement-and-data-2/imp-converting-units-of-length/a/metric-units-of-length-review"}
+      - {title: "International System of Units (SI)", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/1.24/primary/lesson/international-system-of-units-ms-ps/"}
+    deeper: []
+    wikipedia:
+      - {title: "Metric prefix", url: "https://en.wikipedia.org/wiki/Metric_prefix"}
+    fit: strong
+    note: "Khan's review teaches that 10 mm make 1 cm. It's labelled 4th grade, so it's a quick refresher. CK-12 explains the metric prefixes more generally."
+  ms-set11-ms-7a-q14-bonus:
+    start:
+      - {title: "Intro to the Pythagorean theorem (video)", source: khan, url: "https://www.khanacademy.org/math/cc-eighth-grade-math/cc-8th-geometry/cc-8th-pythagorean-theorem/v/the-pythagorean-theorem"}
+    deeper: []
+    wikipedia:
+      - {title: "Pythagorean theorem", url: "https://en.wikipedia.org/wiki/Pythagorean_theorem"}
+    fit: good
+    note: "The video teaches the main step, finding the missing leg. Students then need the area of a triangle, which it doesn't cover."
+  ms-set11-ms-7a-q15-tossup:
+    start:
+      - {title: "Principal Types of Volcanoes", source: usgs, url: "https://pubs.usgs.gov/gip/volc/types.html"}
+      - {title: "Types of Volcanoes", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/7.8/primary/lesson/types-of-volcanoes-ms-es/"}
+    deeper:
+      - {title: "Crater Lake (Mount Mazama)", source: usgs, url: "https://www.usgs.gov/volcanoes/crater-lake"}
+    wikipedia:
+      - {title: "Mount Mazama", url: "https://en.wikipedia.org/wiki/Mount_Mazama"}
+      - {title: "Pikes Peak", url: "https://en.wikipedia.org/wiki/Pikes_Peak"}
+    fit: good
+    note: "USGS's guide is now first: it names Mount Fuji as a composite volcano and teaches the main types at about grade 10. CK-12 covers the same types more simply. Crater Lake moved to Go deeper; it's a short page confirming Mount Mazama. Neither explains why Pikes Peak isn't a volcano."
+  ms-set11-ms-7a-q15-bonus:
+    start:
+      - {title: "Jupiter", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/22.13/primary/lesson/jupiter-ms-es/"}
+      - {title: "Jupiter Moons", source: nasa, url: "https://science.nasa.gov/jupiter/jupiter-moons/"}
+    deeper: []
+    wikipedia:
+      - {title: "Galilean moons", url: "https://en.wikipedia.org/wiki/Galilean_moons"}
+    fit: strong
+    note: "CK-12 introduces the four big moons in easy language. NASA covers each moon in more detail, for putting them in order by size."
+  ms-set11-ms-7a-q16-tossup:
+    start:
+      - {title: "Nuclear Power", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/20.10/primary/lesson/nuclear-power-ms-es/"}
+      - {title: "Nuclear explained", source: eia, url: "https://www.eia.gov/energyexplained/nuclear/"}
+    deeper:
+      - {title: "Nuclear Reactors", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-physics-flexbook-2.0/section/20.9/primary/lesson/nuclear-reactors-phys/"}
+    wikipedia:
+      - {title: "Burnup", url: "https://en.wikipedia.org/wiki/Burnup"}
+      - {title: "Nuclear fuel", url: "https://en.wikipedia.org/wiki/Nuclear_fuel"}
+    fit: partial
+    note: "The math is just 20 ÷ 4 = 5, so these links teach the background (how nuclear fuel makes electricity) rather than the answer."
+  ms-set11-ms-7a-q16-bonus:
+    start:
+      - {title: "Voltaic Cells", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-chemistry-flexbook-2.0/section/23.3/primary/lesson/voltaic-cells-chem/"}
+      - {title: "Chemical and Solar Cells", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/20.7/primary/lesson/chemical-and-solar-cells-ms-ps/"}
+    deeper:
+      - {title: "Voltaic pile", source: britannica, url: "https://www.britannica.com/technology/voltaic-pile"}
+    wikipedia:
+      - {title: "Voltaic pile", url: "https://en.wikipedia.org/wiki/Voltaic_pile"}
+    fit: good
+    note: "The chemistry lesson names Volta and teaches why two different metals make a battery (grade 9). The middle school lesson is an easier start. Britannica's Voltaic pile, under Go deeper, is the only page naming zinc and silver, but it's hard reading."
+  ms-set11-ms-7a-q17-tossup:
+    start:
+      - {title: "Intro to exponents (video)", source: khan, url: "https://www.khanacademy.org/math/cc-sixth-grade-math/x0267d782:cc-6th-exponents-and-order-of-operations/cc-6th-exponents/v/introduction-to-exponents"}
+    deeper: []
+    wikipedia:
+      - {title: "Exponentiation", url: "https://en.wikipedia.org/wiki/Exponentiation"}
+      - {title: "Order of operations", url: "https://en.wikipedia.org/wiki/Order_of_operations"}
+    fit: strong
+    note: "The printed question is 5² − 2⁵, and this 6th grade video teaches exactly that."
+  ms-set11-ms-7a-q17-bonus:
+    start:
+      - {title: "Distance formula (video)", source: khan, url: "https://www.khanacademy.org/math/cc-eighth-grade-math/cc-8th-geometry/pythagorean-distance/v/distance-formula"}
+    deeper: []
+    wikipedia:
+      - {title: "Euclidean distance", url: "https://en.wikipedia.org/wiki/Euclidean_distance"}
+    fit: strong
+    note: "The video teaches the formula used in the question, at 8th grade level."
+  ms-set11-ms-7a-q18-tossup:
+    start:
+      - {title: "Digestion", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/13.35/primary/lesson/digestion-bio/"}
+      - {title: "Digestive System Enzymes", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/11.18/primary/lesson/enzymes-in-the-digestive-system-ms-ls/"}
+    deeper: []
+    wikipedia:
+      - {title: "Digestion", url: "https://en.wikipedia.org/wiki/Digestion"}
+      - {title: "Pepsin", url: "https://en.wikipedia.org/wiki/Pepsin"}
+    fit: strong
+    note: "Now more direct. The high school Digestion lesson names pepsin and follows protein digestion from the stomach (about grade 7). The middle school Enzymes lesson shows that only starch digestion starts in the mouth. Together they teach why the mouth is the answer."
+  ms-set11-ms-7a-q18-bonus:
+    start:
+      - {title: "Oxidizing and Reducing Agents", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-chemistry-flexbook-2.0/section/22.4/primary/lesson/oxidizing-and-reducing-agents-chem/"}
+      - {title: "Light Reactions", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/2.14/primary/lesson/light-reactions-of-photosynthesis-ms-ls/"}
+    deeper:
+      - {title: "Light Reactions of Photosynthesis", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/2.21/primary/lesson/light-reactions-of-photosynthesis-bio/"}
+    wikipedia:
+      - {title: "Nicotinamide adenine dinucleotide phosphate", url: "https://en.wikipedia.org/wiki/Nicotinamide_adenine_dinucleotide_phosphate"}
+      - {title: "Photosynthesis", url: "https://en.wikipedia.org/wiki/Photosynthesis"}
+    fit: good
+    note: "Better than before. The chemistry lesson teaches what a reducing agent is (grade 9), and the middle school Light Reactions lesson shows where NADPH fits. Go deeper shows NADPH acting as a reducing agent in detail."
+  ms-set11-ms-7a-q19-tossup:
+    start:
+      - {title: "Complementary and supplementary angles review", source: khan, url: "https://www.khanacademy.org/math/geometry-home/geometry-angles/geometry-vert-comp-supp/a/complementary-and-supplementary-angles-review"}
+    deeper: []
+    wikipedia:
+      - {title: "Supplementary angles", url: "https://en.wikipedia.org/wiki/Supplementary_angles"}
+    fit: strong
+    note: "Teaches that supplementary angles add to 180 degrees, with examples."
+  ms-set11-ms-7a-q19-bonus:
+    start:
+      - {title: "Prime factorization (practice)", source: khan, url: "https://www.khanacademy.org/math/pre-algebra/pre-algebra-factors-multiples/pre-algebra-prime-factorization-prealg/e/prime_factorization"}
+    deeper: []
+    wikipedia:
+      - {title: "Fundamental theorem of arithmetic", url: "https://en.wikipedia.org/wiki/Fundamental_theorem_of_arithmetic"}
+    fit: good
+    note: "A practice set with hints and a link to the lesson video. That suits a skill like this, since students can try similar problems."
+  ms-set11-ms-7a-q20-tossup:
+    start:
+      - {title: "Elastic and Inelastic Collisions", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-physics-flexbook-2.0/section/6.4/primary/lesson/elastic-and-inelastic-collisions-phys/"}
+      - {title: "Momentum conservation principle", source: physicsclassroom, url: "https://www.physicsclassroom.com/tutorial/momentum-collisions-and-explosions/momentum-conservation/momentum-conservation-principle"}
+    deeper:
+      - {title: "Elastic and inelastic collisions (video)", source: khan, url: "https://www.khanacademy.org/science/hs-physics-tx/x52b5e54e482d5bbe:energy/x52b5e54e482d5bbe:conservation-of-energy/v/elastic-and-inelastic-collisions"}
+    wikipedia:
+      - {title: "Inelastic collision", url: "https://en.wikipedia.org/wiki/Inelastic_collision"}
+    fit: strong
+    note: "Now a strong fit. CK-12's physics lesson names and explains inelastic collisions directly, at about grade 10. The Physics Classroom tutorial teaches momentum conservation in collisions. Khan's high school video moved to Go deeper."
+  ms-set11-ms-7a-q20-bonus:
+    start:
+      - {title: "Balancing Redox Reactions: Half-Reaction Method", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-chemistry-flexbook-2.0/section/22.10/primary/lesson/balancing-redox-reactions%3A-half-reaction-method-chem/"}
+      - {title: "Balancing Chemical Equations", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/5.17/primary/lesson/balancing-chemical-equations-ms-ps/"}
+    deeper:
+      - {title: "Oxidation-reduction reaction", source: britannica, url: "https://www.britannica.com/science/oxidation-reduction-reaction"}
+    wikipedia:
+      - {title: "Redox", url: "https://en.wikipedia.org/wiki/Redox"}
+      - {title: "Chemical equation", url: "https://en.wikipedia.org/wiki/Chemical_equation"}
+    fit: good
+    note: "Much better. CK-12's chemistry lesson teaches the exact method the question needs, at about grade 8. Balancing Chemical Equations covers what coefficients are. Britannica moved to Go deeper. It's still a hard question for middle schoolers, but the lessons teach it."
+  ms-set11-ms-7a-q21-tossup:
+    start:
+      - {title: "Tectonic Plate Motions", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/5.8/primary/lesson/tectonic-plate-motions-ms-es/"}
+      - {title: "Introduction to plate tectonics (video)", source: khan, url: "https://www.khanacademy.org/science/middle-school-earth-and-space-science/x87d03b443efbea0a:the-geosphere/x87d03b443efbea0a:plate-tectonics/v/introduction-to-plate-tectonics"}
+    deeper:
+      - {title: "This Dynamic Earth: unanswered questions", source: usgs, url: "https://pubs.usgs.gov/gip/dynamic/unanswered.html"}
+    wikipedia:
+      - {title: "Mantle convection", url: "https://en.wikipedia.org/wiki/Mantle_convection"}
+      - {title: "Plate tectonics", url: "https://en.wikipedia.org/wiki/Plate_tectonics"}
+    fit: strong
+    note: "CK-12 teaches that mantle convection moves the plates (about grade 6), and Khan's video shows it. Go deeper explains what scientists still debate about it."
+  ms-set11-ms-7a-q21-bonus:
+    start:
+      - {title: "Groundwater Aquifers", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/8.13/primary/lesson/groundwater-aquifers-ms-es/"}
+      - {title: "Aquifers and groundwater", source: usgs, url: "https://www.usgs.gov/water-science-school/science/aquifers-and-groundwater"}
+    deeper: []
+    wikipedia:
+      - {title: "Perched water table", url: "https://en.wikipedia.org/wiki/Perched_water_table"}
+      - {title: "Aquitard", url: "https://en.wikipedia.org/wiki/Aquitard"}
+    fit: good
+    note: "Both teach that water collects above a layer it can't pass through, like clay. Neither uses the term “perched water table”, so students learn the idea without the name."
+  ms-set11-ms-7a-q22-tossup:
+    start:
+      - {title: "Mitosis", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/2.21/primary/lesson/mitosis-and-cytokinesis-ms-ls/"}
+    deeper:
+      - {title: "Mitosis and Cytokinesis", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/2.34/primary/lesson/mitosis-and-cytokinesis-bio/"}
+      - {title: "An introduction to mitosis", source: khan, url: "https://www.khanacademy.org/science/hs-bio/x230b3ff252126bb6:the-cell-cycle-and-differentiation/x230b3ff252126bb6:the-cell-cycle-and-mitosis/a/an-introduction-to-mitosis"}
+    wikipedia:
+      - {title: "Mitosis", url: "https://en.wikipedia.org/wiki/Mitosis"}
+    fit: strong
+    note: "The answer is the topic. CK-12's middle school lesson teaches it simply. Go deeper has the high school lesson and Khan's article, which go through each phase."
+  ms-set11-ms-7a-q22-bonus:
+    start:
+      - {title: "Organelles", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/2.7/primary/lesson/organelles-ms-ls/"}
+      - {title: "Cellular Respiration Process", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/2.16/primary/lesson/process-of-cellular-respiration-ms-ls/"}
+    deeper:
+      - {title: "Krebs Cycle", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/2.27/primary/lesson/krebs-cycle-bio/"}
+    wikipedia:
+      - {title: "Mitochondrion", url: "https://en.wikipedia.org/wiki/Mitochondrion"}
+      - {title: "Citric acid cycle", url: "https://en.wikipedia.org/wiki/Citric_acid_cycle"}
+    fit: strong
+    note: "Organelles teaches that mitochondria are the cell's powerhouse, and the respiration lesson shows the Krebs cycle happening inside them. Go deeper is a full lesson on the Krebs cycle."
+  ms-set11-ms-7a-q23-tossup:
+    start:
+      - {title: "Groundwater Aquifers", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/8.13/primary/lesson/groundwater-aquifers-ms-es/"}
+      - {title: "Aquifers and groundwater", source: usgs, url: "https://www.usgs.gov/water-science-school/science/aquifers-and-groundwater"}
+    deeper: []
+    wikipedia:
+      - {title: "Aquifer", url: "https://en.wikipedia.org/wiki/Aquifer"}
+    fit: strong
+    note: "The answer is the topic. CK-12 teaches it for middle school, and USGS goes into more depth."
+  ms-set11-ms-7a-q23-bonus:
+    start:
+      - {title: "Rock flour", source: britannica, url: "https://www.britannica.com/science/rock-flour"}
+      - {title: "Deposition by Glaciers", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/14.11/primary/lesson/deposition-by-glaciers-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Rock flour", url: "https://en.wikipedia.org/wiki/Rock_flour"}
+    fit: good
+    note: "Britannica's Rock flour is the only page that names the answer (about grade 12, reference style). CK-12 teaches how glaciers grind rock into fine silt, which is where rock flour comes from."

@@ -2,6 +2,15 @@
 
 Newest first. Each entry: date, decision, and why if it isn't obvious.
 
+## 2026-12-01: Chosen article links (QB-42, website WEB-92)
+
+- Each question can carry chosen links for the website's Look it up box, in three rows: **Start here** (one or two pages that most directly explain why the answer is right, at about a grade 10 reading level or easier; ties go to the page that teaches better, a lesson over a reference article, then the easier read), **Go deeper** (pages that go beyond the question, or good matches that are harder to read; only when they add something) and **Wikipedia** (one or two articles). Links are sorted by fit, not by source.
+- Approved sources, in rough order of preference: CK-12 (middle school and high school FlexBooks), Khan Academy, OpenStax, The Physics Classroom, U.S. government science sites (NASA, USGS, NOAA, NIH genome.gov, EIA, DOE), IAU, CERN, HyperPhysics, Britannica, and Wikipedia. The list with each site's domains is `links/sources.yaml`; a link to any other site fails the parse.
+- Links live in data files like tags and transcriptions: `links/<level>/<set>.yaml`, one entry per question. They are picked by Claude in a session with no API, every link is opened and checked for the topic before it goes in, and John reviews each set before the next. Set 11 is first.
+- The website shows no reading levels or ratings; the reading level and page type are only used to sort.
+- `links` is a new optional field, so `schema_version` stays 1. Questions in sets without a links file have no `links`, and the website falls back to its Wikipedia search (WEB-76).
+- Links go bad over time; a monthly check (QB-43) is planned.
+
 ## 2026-11-30: Roadmap review
 
 - John reviewed every Now and Later item. QB-12 and QB-11 were already done. QB-17, QB-18, QB-20, QB-03, QB-14, QB-15 and QB-33 are dropped (reasons in the roadmap's Done list). QB-13 (high school) and QB-30 (smaller images) are parked.
