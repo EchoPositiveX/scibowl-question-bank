@@ -9,7 +9,7 @@ How this file works:
 
 ## Now
 
-(nothing right now)
+- QB-44 Chosen links for the other middle school sets, one set at a time, each reviewed by John and released before the next (order: 12 to 16, then 10 down to 1); Set 12 in review
 
 ## Later
 
@@ -18,7 +18,6 @@ How this file works:
 - QB-40 Study guide per topic, written by AI from that topic's questions (key ideas, most-asked answers, common mix-ups, worked methods for math), a pilot of two topics first, each batch reviewed by John
 - QB-41 Flashcard export per topic: a CSV of question and answer that imports into Anki or Quizlet, for studying away from the site
 
-- QB-44 Chosen links for the other middle school sets, one or two sets at a time, each reviewed by John before the next
 - QB-43 Monthly link check: a scheduled GitHub Action reopens every chosen link, updates redirected ones to their final address and flags broken ones for replacement in the next release
 
 ## Parked
