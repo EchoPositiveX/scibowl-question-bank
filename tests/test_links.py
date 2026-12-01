@@ -66,10 +66,18 @@ def test_bad_links_stop_the_load(tmp_path, bad, message):
         lk.load(make_dir(tmp_path, GOOD.replace(bad, message, 1)))
 
 
-def test_a_question_needs_a_start_link(tmp_path):
+def test_a_question_needs_a_start_link_before_go_deeper(tmp_path):
     text = GOOD.replace('      - {title: Sedimentary Rocks, source: ck12, url: "https://flexbooks.ck12.org/cbook/x/"}\n', "")
     with pytest.raises(lk.LinksError, match="Start here"):
         lk.load(make_dir(tmp_path, text.replace("    start:\n", "    start: []\n")))
+
+
+def test_wikipedia_only_is_allowed_when_nothing_teaches_it(tmp_path):
+    text = f"questions:\n  {QID}:\n    start: []\n    deeper: []\n    wikipedia:\n      - {{title: Circle, url: \"https://en.wikipedia.org/wiki/Circle\"}}\n"
+    q = lk.apply(question(), lk.load(make_dir(tmp_path, text)))
+    assert q["links"]["start"] == [] and q["links"]["wikipedia"][0]["title"] == "Circle"
+    with pytest.raises(lk.LinksError, match="Start here or Wikipedia"):
+        lk.load(make_dir(tmp_path, f"questions:\n  {QID}:\n    start: []\n"))
 
 
 def test_unapproved_host_names_the_source(tmp_path):

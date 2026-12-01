@@ -5,6 +5,2367 @@ source: Picked by Claude from the approved sources and checked to open and match
 picked_by: ai
 reviewed: false
 questions:
+  # Round 1
+  ms-set11-ms-1-q01-tossup:
+    start:
+      - {title: "Electric Power and Electrical Energy Use", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/20.13/primary/lesson/electric-power-and-electrical-energy-use-ms-ps/"}
+    deeper: []
+    wikipedia:
+      - {title: "Electric power", url: "https://en.wikipedia.org/wiki/Electric_power"}
+      - {title: "Hair dryer", url: "https://en.wikipedia.org/wiki/Hair_dryer"}
+    fit: good
+    note: "CK-12 teaches electric power in watts and how appliances use energy over time. Students still need a sense of typical wattages: a hair dryer uses well over 1,000 watts."
+  ms-set11-ms-1-q01-bonus:
+    start:
+      - {title: "Greenhouse gases' effect on climate", source: eia, url: "https://www.eia.gov/energyexplained/energy-and-the-environment/greenhouse-gases-and-the-climate.php"}
+    deeper: []
+    wikipedia:
+      - {title: "Global warming potential", url: "https://en.wikipedia.org/wiki/Global_warming_potential"}
+      - {title: "Atmospheric methane", url: "https://en.wikipedia.org/wiki/Atmospheric_methane"}
+    fit: partial
+    note: "EIA explains methane as a greenhouse gas and how gases are compared over 100 years. The exact fraction in the question isn't taught anywhere easy, so this is background."
+  ms-set11-ms-1-q02-tossup:
+    start:
+      - {title: "Freshwater and Wetland Biomes", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/6.11/primary/lesson/freshwater-and-wetlands-biomes-bio/"}
+    deeper: []
+    wikipedia:
+      - {title: "Wetland", url: "https://en.wikipedia.org/wiki/Wetland"}
+    fit: good
+    note: "CK-12's lesson teaches what makes an area a wetland. Wikipedia names the main types (bogs, fens, swamps and marshes), so students can see that a bay is open water instead."
+  ms-set11-ms-1-q02-bonus:
+    start:
+      - {title: "Mars", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/22.12/primary/lesson/mars-ms-es/"}
+    deeper:
+      - {title: "Mars Moons", source: nasa, url: "https://science.nasa.gov/mars/moons/"}
+    wikipedia:
+      - {title: "Moons of Mars", url: "https://en.wikipedia.org/wiki/Moons_of_Mars"}
+    fit: strong
+    note: "CK-12's Mars lesson names its two small moons, Phobos and Deimos. NASA's page tells their story in more depth."
+  ms-set11-ms-1-q03-tossup:
+    start:
+      - {title: "Classifying triangles (video)", source: khan, url: "https://www.khanacademy.org/math/cc-fourth-grade-math/plane-figures/imp-classifying-triangles/v/scalene-isosceles-equilateral-acute-right-obtuse"}
+    deeper: []
+    wikipedia:
+      - {title: "Right triangle", url: "https://en.wikipedia.org/wiki/Right_triangle"}
+    fit: strong
+    note: "Khan's video teaches how triangles are named by their angles, including that a right triangle has one 90 degree angle and two acute ones."
+  ms-set11-ms-1-q03-bonus:
+    start:
+      - {title: "Intro to even and odd numbers (video)", source: khan, url: "https://www.khanacademy.org/math/cc-third-grade-math/arithmetic-patterns-and-problem-solving/imp-patterns-in-arithmetic/v/introduction-to-even-and-odd"}
+    deeper:
+      - {title: "Sums of consecutive integers (video)", source: khan, url: "https://www.khanacademy.org/math/cc-eighth-grade-math/cc-8th-solving-equations/linear-equations-word-problems/v/sum-consecutive-integers"}
+    wikipedia:
+      - {title: "Parity (mathematics)", url: "https://en.wikipedia.org/wiki/Parity_(mathematics)"}
+    fit: partial
+    note: "Khan's video teaches what makes numbers odd or even. Students still have to reason that one of two consecutive integers is always even."
+  ms-set11-ms-1-q04-tossup:
+    start:
+      - {title: "Chemosynthesis", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/2.24/primary/lesson/chemosynthesis-bio/"}
+      - {title: "Producer", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/12.16/primary/lesson/producers-ms-ls/"}
+    deeper: []
+    wikipedia:
+      - {title: "Chemotroph", url: "https://en.wikipedia.org/wiki/Chemotroph"}
+      - {title: "Hydrothermal vent", url: "https://en.wikipedia.org/wiki/Hydrothermal_vent"}
+    fit: strong
+    note: "CK-12's chemosynthesis lesson teaches organisms near hydrothermal vents that make food from chemicals like sulfur. The producers lesson gives the easier overview."
+  ms-set11-ms-1-q04-bonus:
+    start:
+      - {title: "Fermentation", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/2.18/primary/lesson/fermentation-ms-ls/"}
+      - {title: "Cellular Respiration", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/2.15/primary/lesson/cellular-respiration-ms-ls/"}
+    deeper:
+      - {title: "Anaerobic and Aerobic Respiration", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/2.30/primary/lesson/anaerobic-and-aerobic-respiration-bio/"}
+    wikipedia:
+      - {title: "Mitochondria", url: "https://en.wikipedia.org/wiki/Mitochondria"}
+      - {title: "Lactic acid fermentation", url: "https://en.wikipedia.org/wiki/Lactic_acid_fermentation"}
+    fit: good
+    note: "The fermentation lesson teaches that cells make lactic acid when they can't use oxygen, and the respiration lesson shows that aerobic respiration happens in the mitochondria. Together they explain the answer."
+  ms-set11-ms-1-q05-tossup:
+    start:
+      - {title: "Intensity and Loudness of Sound", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/17.3/primary/lesson/intensity-and-loudness-of-sound-ms-ps/"}
+    deeper: []
+    wikipedia:
+      - {title: "Decibel", url: "https://en.wikipedia.org/wiki/Decibel"}
+    fit: strong
+    note: "The lesson teaches that loudness is measured in decibels."
+  ms-set11-ms-1-q05-bonus:
+    start:
+      - {title: "Position and Displacement", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-physics-flexbook-2.0/section/2.1/primary/lesson/position-and-displacement-phys/"}
+    deeper: []
+    wikipedia:
+      - {title: "Displacement (geometry)", url: "https://en.wikipedia.org/wiki/Displacement_(geometry)"}
+    fit: strong
+    note: "The physics lesson teaches that displacement is the change from start to finish, so a full trip around a circle has zero displacement."
+  ms-set11-ms-1-q06-tossup:
+    start:
+      - {title: "Groundwater Aquifers", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/8.13/primary/lesson/groundwater-aquifers-ms-es/"}
+      - {title: "Groundwater", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/8.12/primary/lesson/introduction-to-groundwater-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Water table", url: "https://en.wikipedia.org/wiki/Water_table"}
+    fit: good
+    note: "The aquifers lesson teaches what the water table is and that it rises and falls with rain and pumping."
+  ms-set11-ms-1-q06-bonus:
+    start:
+      - {title: "Mars", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/22.12/primary/lesson/mars-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Olympus Mons", url: "https://en.wikipedia.org/wiki/Olympus_Mons"}
+      - {title: "Mauna Loa", url: "https://en.wikipedia.org/wiki/Mauna_Loa"}
+    fit: partial
+    note: "CK-12's Mars lesson introduces Olympus Mons as the largest volcano in the solar system. The volume ratio itself comes from the Wikipedia articles."
+  ms-set11-ms-1-q07-tossup:
+    start:
+      - {title: "Multi-digit subtraction (practice)", source: khan, url: "https://www.khanacademy.org/math/cc-fourth-grade-math/imp-addition-and-subtraction-2/imp-subtracting-multi-digit-numbers/e/multi-digit-subtraction"}
+    deeper: []
+    wikipedia:
+      - {title: "Subtraction", url: "https://en.wikipedia.org/wiki/Subtraction"}
+    fit: good
+    note: "A practice set for multi-digit subtraction with hints. The question is quick mental math, so there's little to teach."
+  ms-set11-ms-1-q07-bonus:
+    start:
+      - {title: "Features of a circle from its expanded equation (practice)", source: khan, url: "https://www.khanacademy.org/math/geometry/xff63fac4:hs-geo-conic-sections/hs-geo-circle-expanded-equation/e/equation_of_a_circle_2"}
+    deeper:
+      - {title: "Worked example: Rewriting expressions by completing the square (video)", source: khan, url: "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:quadratic-functions-equations/x2f8bb11595b61c86:completing-square-quadratics/v/rewriting-quadratics-as-perfect-squares"}
+    wikipedia:
+      - {title: "Circle", url: "https://en.wikipedia.org/wiki/Circle"}
+    fit: good
+    note: "Khan's practice teaches how to find the center and radius from an expanded circle equation by completing the square, which is exactly this question. It's high school geometry."
+  ms-set11-ms-1-q08-tossup:
+    start:
+      - {title: "International System of Units (SI)", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/1.24/primary/lesson/international-system-of-units-ms-ps/"}
+    deeper:
+      - {title: "Length and Volume", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-chemistry-flexbook-2.0/section/3.4/primary/lesson/si-length-and-volume-units-chem/"}
+    wikipedia:
+      - {title: "Metre", url: "https://en.wikipedia.org/wiki/Metre"}
+      - {title: "History of the metre", url: "https://en.wikipedia.org/wiki/History_of_the_metre"}
+    fit: good
+    note: "CK-12 teaches the SI units, and Wikipedia's metre article tells how the meter was redefined using the speed of light in 1983."
+  ms-set11-ms-1-q08-bonus:
+    start:
+      - {title: "Calculating Acceleration from Force and Mass", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/11.4/primary/lesson/calculating-acceleration-from-force-and-mass-ms-ps/"}
+      - {title: "Newton's Second Law", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/11.3/primary/lesson/newtons-second-law-ms-ps/"}
+    deeper: []
+    wikipedia:
+      - {title: "Newton's laws of motion", url: "https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion"}
+    fit: strong
+    note: "The lesson teaches a = F / m with worked examples, which is the whole question."
+  ms-set11-ms-1-q09-tossup:
+    start:
+      - {title: "Tsunami", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/6.12/primary/lesson/tsunami-hs-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Tsunami", url: "https://en.wikipedia.org/wiki/Tsunami"}
+    fit: strong
+    note: "CK-12 teaches how tsunamis form from earthquakes and other disturbances, not tides."
+  ms-set11-ms-1-q09-bonus:
+    start:
+      - {title: "Ocean Zones", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/9.3/primary/lesson/ocean-zones-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Pelagic zone", url: "https://en.wikipedia.org/wiki/Pelagic_zone"}
+    fit: good
+    note: "The ocean zones lesson teaches the zones of the open ocean and its sunlit surface layer. Wikipedia names the epipelagic zone."
+  ms-set11-ms-1-q10-tossup:
+    start:
+      - {title: "Enzyme", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/6.16/primary/lesson/enzymes-as-catalysts-ms-ps/"}
+      - {title: "Enzymes", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/1.17/primary/lesson/enzymes-bio/"}
+    deeper: []
+    wikipedia:
+      - {title: "Enzyme", url: "https://en.wikipedia.org/wiki/Enzyme"}
+    fit: strong
+    note: "Both lessons teach that enzymes are proteins that speed up chemical reactions."
+  ms-set11-ms-1-q10-bonus:
+    start:
+      - {title: "Heart", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/11.23/primary/lesson/heart-ms-ls/"}
+    deeper:
+      - {title: "Heart", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/13.24/primary/lesson/heart-bio/"}
+    wikipedia:
+      - {title: "Heart", url: "https://en.wikipedia.org/wiki/Heart"}
+      - {title: "Pulmonary vein", url: "https://en.wikipedia.org/wiki/Pulmonary_vein"}
+    fit: strong
+    note: "The heart lesson follows blood through the four chambers, showing that blood from the lungs enters the left atrium first."
+  ms-set11-ms-1-q11-tossup:
+    start:
+      - {title: "Discriminant review (article)", source: khan, url: "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:quadratic-functions-equations/x2f8bb11595b61c86:quadratic-formula-a1/a/discriminant-review"}
+    deeper: []
+    wikipedia:
+      - {title: "Discriminant", url: "https://en.wikipedia.org/wiki/Discriminant"}
+      - {title: "Complex number", url: "https://en.wikipedia.org/wiki/Complex_number"}
+    fit: strong
+    note: "Khan's review teaches what the discriminant says about the roots, including that a negative discriminant means complex (non-real) roots."
+  ms-set11-ms-1-q11-bonus:
+    start:
+      - {title: "Finding angles in isosceles triangles (video)", source: khan, url: "https://www.khanacademy.org/math/geometry/hs-geo-congruence/hs-geo-working-with-triangles/v/another-isosceles-example-problem"}
+    deeper:
+      - {title: "Find angles in isosceles triangles (practice)", source: khan, url: "https://www.khanacademy.org/math/geometry/hs-geo-congruence/hs-geo-working-with-triangles/e/find-angles-in-isosceles-triangles"}
+    wikipedia:
+      - {title: "Isosceles triangle", url: "https://en.wikipedia.org/wiki/Isosceles_triangle"}
+      - {title: "Equilateral triangle", url: "https://en.wikipedia.org/wiki/Equilateral_triangle"}
+    fit: good
+    note: "The equilateral triangle shares a side with the square, so triangle ABY is isosceles. Khan's practice teaches finding angles in isosceles triangles, the key step."
+  ms-set11-ms-1-q12-tossup:
+    start:
+      - {title: "Thermal Conductors and Insulators", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/15.8/primary/lesson/thermal-conductors-and-insulators-ms-ps/"}
+    deeper: []
+    wikipedia:
+      - {title: "Thermal conductivity and resistivity", url: "https://en.wikipedia.org/wiki/Thermal_conductivity_and_resistivity"}
+    fit: strong
+    note: "The lesson teaches that metals are good thermal conductors and that plastic and air are insulators."
+  ms-set11-ms-1-q12-bonus:
+    start:
+      - {title: "15.2 The First Law of Thermodynamics and Some Simple Processes", source: openstax, url: "https://openstax.org/books/college-physics-2e/pages/15-2-the-first-law-of-thermodynamics-and-some-simple-processes"}
+    deeper: []
+    wikipedia:
+      - {title: "Isobaric process", url: "https://en.wikipedia.org/wiki/Isobaric_process"}
+    fit: good
+    note: "OpenStax's free textbook section teaches isobaric processes (constant pressure) alongside the other simple processes. It's high school physics."
+  ms-set11-ms-1-q13-tossup:
+    start:
+      - {title: "Combustion Reaction", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/5.22/primary/lesson/combustion-reactions-ms-ps/"}
+      - {title: "Combustion Reaction", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-chemistry-flexbook-2.0/section/11.6/primary/lesson/combustion-reaction-chem/"}
+    deeper: []
+    wikipedia:
+      - {title: "Combustion", url: "https://en.wikipedia.org/wiki/Combustion"}
+    fit: strong
+    note: "Both lessons teach that combustion is burning a fuel with oxygen."
+  ms-set11-ms-1-q13-bonus:
+    start:
+      - {title: "Potential Energy", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/14.3/primary/lesson/potential-energy-ms-ps/"}
+      - {title: "Elastic Force", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/10.3/primary/lesson/elastic-force-ms-ps/"}
+    deeper: []
+    wikipedia:
+      - {title: "Elastic energy", url: "https://en.wikipedia.org/wiki/Elastic_energy"}
+    fit: strong
+    note: "The potential energy lesson teaches elastic potential energy, and the elastic force lesson shows how a compressed material pushes back. The more a spring is compressed, the more energy it stores."
+  ms-set11-ms-1-q14-tossup:
+    start:
+      - {title: "Renewable energy explained", source: eia, url: "https://www.eia.gov/energyexplained/renewable-sources/"}
+    deeper: []
+    wikipedia:
+      - {title: "Renewable energy in the United States", url: "https://en.wikipedia.org/wiki/Renewable_energy_in_the_United_States"}
+    fit: partial
+    note: "EIA compares U.S. renewable sources. Solar's share has grown a lot since this question was written, so today's numbers no longer match the answer."
+  ms-set11-ms-1-q14-bonus:
+    start:
+      - {title: "Solar energy and the environment", source: eia, url: "https://www.eia.gov/energyexplained/solar/solar-energy-and-the-environment.php"}
+    deeper: []
+    wikipedia:
+      - {title: "Concentrated solar power", url: "https://en.wikipedia.org/wiki/Concentrated_solar_power"}
+    fit: good
+    note: "EIA's page covers the environmental effects of solar power plants, including land and water use. Wind turbines are a different technology, which is the answer."
+  ms-set11-ms-1-q15-tossup:
+    start:
+      - {title: "Nonvascular Plants", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/7.5/primary/lesson/nonvascular-plants-ms-ls/"}
+    deeper:
+      - {title: "Nonvascular Plants", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/9.7/primary/lesson/nonvascular-plants-bio/"}
+    wikipedia:
+      - {title: "Bryophyte", url: "https://en.wikipedia.org/wiki/Bryophyte"}
+    fit: strong
+    note: "The nonvascular plants lesson teaches that mosses and their relatives (bryophytes) have no vascular tissue."
+  ms-set11-ms-1-q15-bonus:
+    start:
+      - {title: "Archaea", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/5.6/primary/lesson/archaea-ms-ls/"}
+    deeper:
+      - {title: "Bacteria Classification", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/7.2/primary/lesson/prokaryote-classification-bio/"}
+    wikipedia:
+      - {title: "Archaea", url: "https://en.wikipedia.org/wiki/Archaea"}
+    fit: good
+    note: "CK-12's archaea lesson teaches that archaea are prokaryotes with no nucleus. The biology lesson adds the cell wall differences."
+  ms-set11-ms-1-q16-tossup:
+    start:
+      - {title: "pH", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/7.10/primary/lesson/ph-concept-ms-ps/"}
+    deeper:
+      - {title: "pH", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-chemistry-flexbook-2.0/section/21.9/primary/lesson/the-ph-scale-chem/"}
+    wikipedia:
+      - {title: "PH", url: "https://en.wikipedia.org/wiki/PH"}
+    fit: good
+    note: "The lesson teaches the pH scale and where common acids and bases fall. Students still need to know that bleach is a strong base."
+  ms-set11-ms-1-q16-bonus:
+    start:
+      - {title: "Beta Decay", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/8.6/primary/lesson/beta-decay-ms-ps/"}
+    deeper:
+      - {title: "Types of Radioactive Decay", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-chemistry-flexbook-2.0/section/24.2/primary/lesson/nuclear-decay-processes-chem/"}
+    wikipedia:
+      - {title: "Beta decay", url: "https://en.wikipedia.org/wiki/Beta_decay"}
+      - {title: "Carbon-14", url: "https://en.wikipedia.org/wiki/Carbon-14"}
+    fit: strong
+    note: "The lesson teaches beta decay, where a neutron turns into a proton. Carbon-14 to nitrogen-14 is the classic example."
+  ms-set11-ms-1-q17-tossup:
+    start:
+      - {title: "Classify numbers: rational & irrational (practice)", source: khan, url: "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:irrational-numbers/x2f8bb11595b61c86:irrational-numbers-intro/e/recognizing-rational-and-irrational-numbers"}
+    deeper: []
+    wikipedia:
+      - {title: "Irrational number", url: "https://en.wikipedia.org/wiki/Irrational_number"}
+      - {title: "Real number", url: "https://en.wikipedia.org/wiki/Real_number"}
+    fit: strong
+    note: "Khan's practice teaches sorting numbers into rational and irrational, with pi and square roots as examples."
+  ms-set11-ms-1-q17-bonus:
+    start:
+      - {title: "Dimensions of a cube from its volume (video)", source: khan, url: "https://www.khanacademy.org/math/cc-eighth-grade-math/cc-8th-numbers-operations/cc-8th-roots/v/dimensions-of-cube-from-volume"}
+    deeper: []
+    wikipedia:
+      - {title: "Cube", url: "https://en.wikipedia.org/wiki/Cube"}
+    fit: good
+    note: "Khan's video teaches the link between a cube's side and its volume. Students then cube 9 cm."
+  ms-set11-ms-1-q18-tossup:
+    start:
+      - {title: "Heat Budget of Planet Earth", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/10.12/primary/lesson/heat-budget-of-planet-earth-hs-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Albedo", url: "https://en.wikipedia.org/wiki/Albedo"}
+    fit: good
+    note: "CK-12's heat budget lesson defines albedo, the share of sunlight a surface reflects."
+  ms-set11-ms-1-q18-bonus:
+    start:
+      - {title: "Star Constellations", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/23.1/primary/lesson/star-constellations-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Asterism (astronomy)", url: "https://en.wikipedia.org/wiki/Asterism_(astronomy)"}
+      - {title: "Big Dipper", url: "https://en.wikipedia.org/wiki/Big_Dipper"}
+    fit: partial
+    note: "The constellations lesson teaches what a constellation is. Wikipedia's asterism article explains why the Big Dipper is an asterism, not a constellation."
+  ms-set11-ms-1-q19-tossup:
+    start:
+      - {title: "Statistics intro: Mean, median, & mode (video)", source: khan, url: "https://www.khanacademy.org/math/cc-sixth-grade-math/cc-6th-data-statistics/mean-and-median/v/statistics-intro-mean-median-and-mode"}
+    deeper: []
+    wikipedia:
+      - {title: "Arithmetic mean", url: "https://en.wikipedia.org/wiki/Arithmetic_mean"}
+    fit: strong
+    note: "Khan's 6th grade video teaches how to find the mean of a list of numbers."
+  ms-set11-ms-1-q19-bonus:
+    start:
+      - {title: "Simplify square-root expressions (practice)", source: khan, url: "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:rational-exponents-radicals/x2f8bb11595b61c86:simplifying-square-roots/e/adding_and_subtracting_radicals"}
+    deeper:
+      - {title: "Simplify square roots (practice)", source: khan, url: "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:rational-exponents-radicals/x2f8bb11595b61c86:simplifying-square-roots/e/simplifying_radicals"}
+    wikipedia:
+      - {title: "Nth root", url: "https://en.wikipedia.org/wiki/Nth_root"}
+    fit: strong
+    note: "Khan's practice teaches simplifying square roots and adding them, exactly as in the question."
+  ms-set11-ms-1-q20-tossup:
+    start:
+      - {title: "Solar Eclipses", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/3.9/primary/lesson/solar-eclipses-ms-es/"}
+      - {title: "Outer Layers of the Sun", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/22.3/primary/lesson/outer-layers-of-the-sun-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Photosphere", url: "https://en.wikipedia.org/wiki/Photosphere"}
+      - {title: "Solar eclipse", url: "https://en.wikipedia.org/wiki/Solar_eclipse"}
+    fit: strong
+    note: "The solar eclipse lesson teaches that the Moon covers the Sun's bright disk (the photosphere), leaving the corona visible. The Sun's layers lesson names the photosphere."
+  ms-set11-ms-1-q20-bonus:
+    start:
+      - {title: "Thunderstorms", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/11.8/primary/lesson/thunderstorms-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Downburst", url: "https://en.wikipedia.org/wiki/Downburst"}
+    fit: partial
+    note: "CK-12's thunderstorm lesson covers the downdrafts that make downbursts. Wikipedia names and defines the downburst."
+  ms-set11-ms-1-q21-tossup:
+    start:
+      - {title: "Classification", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/5.10/primary/lesson/linnaean-classification-bio/"}
+    deeper: []
+    wikipedia:
+      - {title: "Taxonomic rank", url: "https://en.wikipedia.org/wiki/Taxonomic_rank"}
+    fit: strong
+    note: "The classification lesson teaches the ranks from domain down to species, so phylum is above class and order."
+  ms-set11-ms-1-q21-bonus:
+    start:
+      - {title: "Echinoderms", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/9.20/primary/lesson/echinoderms-ms-ls/"}
+    deeper: []
+    wikipedia:
+      - {title: "Symmetry in biology", url: "https://en.wikipedia.org/wiki/Symmetry_in_biology"}
+      - {title: "Sea urchin", url: "https://en.wikipedia.org/wiki/Sea_urchin"}
+    fit: strong
+    note: "The echinoderms lesson teaches that sea urchins and sea stars have radial symmetry."
+  ms-set11-ms-1-q22-tossup:
+    start:
+      - {title: "Cell Membrane", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/2.5/primary/lesson/cell-membrane-ms-ls/"}
+      - {title: "Phospholipid Bilayer", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/2.3/primary/lesson/phospholipid-bilayers-bio/"}
+    deeper: []
+    wikipedia:
+      - {title: "Cell membrane", url: "https://en.wikipedia.org/wiki/Cell_membrane"}
+    fit: strong
+    note: "The cell membrane lesson teaches the lipid bilayer that surrounds the cell."
+  ms-set11-ms-1-q22-bonus:
+    start:
+      - {title: "Meiosis", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/2.23/primary/lesson/meiosis-ms-ls/"}
+    deeper:
+      - {title: "Genetic Variation", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/2.38/primary/lesson/genetic-variation-bio/"}
+    wikipedia:
+      - {title: "Chromosomal crossover", url: "https://en.wikipedia.org/wiki/Chromosomal_crossover"}
+    fit: strong
+    note: "The meiosis lesson teaches crossing over between paired chromosomes, which adds variation. The biology lesson goes further."
+  ms-set11-ms-1-q23-tossup:
+    start:
+      - {title: "Sublimation", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/2.23/primary/lesson/sublimation-ms-ps/"}
+    deeper: []
+    wikipedia:
+      - {title: "Sublimation", url: "https://en.wikipedia.org/wiki/Sublimation"}
+    fit: strong
+    note: "The lesson teaches sublimation, a solid turning straight into a gas, with snow and ice as examples."
+  ms-set11-ms-1-q23-bonus:
+    start:
+      - {title: "Lunar Phases", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/3.11/primary/lesson/lunar-phases-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Sidereal month", url: "https://en.wikipedia.org/wiki/Lunar_month#Sidereal_month"}
+    fit: partial
+    note: "CK-12's lunar phases lesson teaches the Moon's monthly cycle. The 27.3 day sidereal month is defined in Wikipedia's lunar month article."
+  # Round 2
+  ms-set11-ms-2-q01-tossup:
+    start:
+      - {title: "Nuclear Fission", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/8.10/primary/lesson/nuclear-fission-ms-ps/"}
+      - {title: "Nuclear Power", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/20.10/primary/lesson/nuclear-power-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Nuclear fission", url: "https://en.wikipedia.org/wiki/Nuclear_fission"}
+      - {title: "Nuclear power plant", url: "https://en.wikipedia.org/wiki/Nuclear_power_plant"}
+    fit: strong
+    note: "The fission lesson teaches how splitting uranium atoms releases energy, and the nuclear power lesson shows how power plants use it to make electricity."
+  ms-set11-ms-2-q01-bonus:
+    start:
+      - {title: "Batteries", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-chemistry-flexbook-2.0/section/23.4/primary/lesson/batteries-chem/"}
+      - {title: "Chemical and Solar Cells", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/20.7/primary/lesson/chemical-and-solar-cells-ms-ps/"}
+    deeper: []
+    wikipedia:
+      - {title: "Lithium-ion battery", url: "https://en.wikipedia.org/wiki/Lithium-ion_battery"}
+    fit: good
+    note: "CK-12's batteries lesson teaches how batteries store energy. Wikipedia covers lithium-ion batteries in cars and aircraft."
+  ms-set11-ms-2-q02-tossup:
+    start:
+      - {title: "Punnett Squares", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/3.3/primary/lesson/punnett-squares-ms-ls/"}
+      - {title: "Probability", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/3.5/primary/lesson/probability-and-inheritance-bio/"}
+    deeper: []
+    wikipedia:
+      - {title: "Punnett square", url: "https://en.wikipedia.org/wiki/Punnett_square"}
+      - {title: "Dominance (genetics)", url: "https://en.wikipedia.org/wiki/Dominance_(genetics)"}
+    fit: strong
+    note: "Both lessons teach how to use a Punnett square to find the chance of each genotype. A cross of two heterozygous parents gives a 1 in 4 chance of homozygous recessive."
+  ms-set11-ms-2-q02-bonus:
+    start:
+      - {title: "First Cell", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/4.11/primary/lesson/origins-of-life-ms-ls/"}
+      - {title: "Evolution of Simple Cells", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/19.1/primary/lesson/evolution-of-simple-cells-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Stromatolite", url: "https://en.wikipedia.org/wiki/Stromatolite"}
+    fit: strong
+    note: "Both lessons teach that stromatolites, layered mounds built by bacteria, are among the oldest fossils of life on Earth."
+  ms-set11-ms-2-q03-tossup:
+    start:
+      - {title: "Saturn", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/22.14/primary/lesson/saturn-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Rings of Saturn", url: "https://en.wikipedia.org/wiki/Rings_of_Saturn"}
+    fit: strong
+    note: "CK-12's Saturn lesson teaches that the rings are made of chunks of ice with some rock and dust."
+  ms-set11-ms-2-q03-bonus:
+    start:
+      - {title: "Red Giants and White Dwarfs", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/23.6/primary/lesson/red-giants-and-white-dwarfs-ms-es/"}
+      - {title: "Main Sequence Star Lives", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/23.5/primary/lesson/main-sequence-star-lives-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "White dwarf", url: "https://en.wikipedia.org/wiki/White_dwarf"}
+      - {title: "Stellar evolution", url: "https://en.wikipedia.org/wiki/Stellar_evolution"}
+    fit: strong
+    note: "The lesson teaches that a star like the Sun becomes a red giant and then ends as a white dwarf."
+  ms-set11-ms-2-q04-tossup:
+    start:
+      - {title: "Classifying triangles (video)", source: khan, url: "https://www.khanacademy.org/math/cc-fourth-grade-math/plane-figures/imp-classifying-triangles/v/scalene-isosceles-equilateral-acute-right-obtuse"}
+    deeper: []
+    wikipedia:
+      - {title: "Equilateral triangle", url: "https://en.wikipedia.org/wiki/Equilateral_triangle"}
+    fit: strong
+    note: "Khan's video teaches naming triangles by sides and angles. An equilateral triangle has three 60 degree angles, so it can't be obtuse."
+  ms-set11-ms-2-q04-bonus:
+    start:
+      - {title: "Vertex & axis of symmetry of a parabola (video)", source: khan, url: "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:quadratic-functions-equations/x2f8bb11595b61c86:quadratic-forms-features/v/quadratic-functions-2"}
+    deeper: []
+    wikipedia:
+      - {title: "Parabola", url: "https://en.wikipedia.org/wiki/Parabola"}
+    fit: strong
+    note: "Khan's video teaches finding the vertex of a parabola from its equation, using x = −b/2a."
+  ms-set11-ms-2-q05-tossup:
+    start:
+      - {title: "Naming Binary Ionic Compounds", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-chemistry-flexbook-2.0/section/7.7/primary/lesson/naming-binary-ionic-compounds-chem/"}
+      - {title: "Ionic Compound", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/5.5/primary/lesson/ionic-compounds-ms-ps/"}
+    deeper: []
+    wikipedia:
+      - {title: "Salt (chemistry)", url: "https://en.wikipedia.org/wiki/Salt_(chemistry)"}
+    fit: strong
+    note: "The chemistry lesson teaches naming ionic compounds: the positive ion first, then the negative ion. The middle school lesson introduces ionic compounds."
+  ms-set11-ms-2-q05-bonus:
+    start:
+      - {title: "Ion", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/3.9/primary/lesson/ions-ms-ps/"}
+    deeper: []
+    wikipedia:
+      - {title: "Ion", url: "https://en.wikipedia.org/wiki/Ion"}
+    fit: strong
+    note: "The lesson teaches that an atom with more electrons than protons is a negative ion."
+  ms-set11-ms-2-q06-tossup:
+    start:
+      - {title: "Osmosis", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/2.12/primary/lesson/osmosis-bio/"}
+    deeper: []
+    wikipedia:
+      - {title: "Tonicity", url: "https://en.wikipedia.org/wiki/Tonicity"}
+      - {title: "Osmosis", url: "https://en.wikipedia.org/wiki/Osmosis"}
+    fit: strong
+    note: "The osmosis lesson teaches that a cell shrinks in a hypertonic solution because water moves out."
+  ms-set11-ms-2-q06-bonus:
+    start:
+      - {title: "Osmosis", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/2.12/primary/lesson/osmosis-bio/"}
+      - {title: "Plant Cell Structure", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/2.9/primary/lesson/plant-cell-structures-bio/"}
+    deeper: []
+    wikipedia:
+      - {title: "Turgor pressure", url: "https://en.wikipedia.org/wiki/Turgor_pressure"}
+    fit: strong
+    note: "The osmosis lesson teaches that a plant cell in a hypotonic solution takes in water and becomes turgid, and the plant cell lesson explains turgor pressure."
+  ms-set11-ms-2-q07-tossup:
+    start:
+      - {title: "Probabilities of compound events (practice)", source: khan, url: "https://www.khanacademy.org/math/cc-seventh-grade-math/cc-7th-probability-statistics/cc-7th-compound-events/e/compound-events"}
+    deeper:
+      - {title: "Compound probability of independent events (video)", source: khan, url: "https://www.khanacademy.org/math/precalculus/x9e81a4f98389efdf:prob-comb/x9e81a4f98389efdf:compound-probability-of-ind-events-using-mult-rule/v/compound-probability-of-independent-events"}
+    wikipedia:
+      - {title: "Gambler's fallacy", url: "https://en.wikipedia.org/wiki/Gambler%27s_fallacy"}
+      - {title: "Independence (probability theory)", url: "https://en.wikipedia.org/wiki/Independence_(probability_theory)"}
+    fit: good
+    note: "Khan's practice teaches the probability of combined events. Each coin flip is independent, so earlier flips don't change the next one. Wikipedia's gambler's fallacy article explains this mistake directly."
+  ms-set11-ms-2-q07-bonus:
+    start:
+      - {title: "Sum of the exterior angles of a polygon (video)", source: khan, url: "https://www.khanacademy.org/math/geometry-home/geometry-shapes/angles-with-polygons/v/sum-of-the-exterior-angles-of-convex-polygon"}
+    deeper: []
+    wikipedia:
+      - {title: "Internal and external angles", url: "https://en.wikipedia.org/wiki/Internal_and_external_angles"}
+    fit: strong
+    note: "Khan's video teaches that the exterior angles of any convex polygon add up to 360 degrees, so each of 15 equal angles is 24 degrees."
+  ms-set11-ms-2-q08-tossup:
+    start:
+      - {title: "Heike Kamerlingh Onnes", source: britannica, url: "https://www.britannica.com/biography/Heike-Kamerlingh-Onnes"}
+    deeper: []
+    wikipedia:
+      - {title: "Heike Kamerlingh Onnes", url: "https://en.wikipedia.org/wiki/Heike_Kamerlingh_Onnes"}
+      - {title: "Liquid helium", url: "https://en.wikipedia.org/wiki/Liquid_helium"}
+    fit: good
+    note: "Britannica's biography covers Kamerlingh Onnes, who first liquefied helium and won the 1913 Nobel Prize. It's a reference article."
+  ms-set11-ms-2-q08-bonus:
+    start:
+      - {title: "Kepler’s Laws of Planetary Motion", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-physics-flexbook-2.0/section/5.5/primary/lesson/kepler%25e2%2580%2599s-laws-of-planetary-motion-phys/"}
+    deeper: []
+    wikipedia:
+      - {title: "Johannes Kepler", url: "https://en.wikipedia.org/wiki/Johannes_Kepler"}
+      - {title: "Kepler's laws of planetary motion", url: "https://en.wikipedia.org/wiki/Kepler%27s_laws_of_planetary_motion"}
+    fit: good
+    note: "The physics lesson teaches Kepler's three laws. Wikipedia tells how he built them from Tycho Brahe's observations."
+  ms-set11-ms-2-q09-tossup:
+    start:
+      - {title: "Continental shelf", source: britannica, url: "https://www.britannica.com/science/continental-shelf"}
+      - {title: "Aquatic Biomes", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/6.10/primary/lesson/aquatic-biomes-bio/"}
+    deeper: []
+    wikipedia:
+      - {title: "Continental shelf", url: "https://en.wikipedia.org/wiki/Continental_shelf"}
+    fit: good
+    note: "Britannica teaches that continental shelves hold large oil, gas and mineral deposits. CK-12's aquatic biomes lesson is an easier introduction to the shelf."
+  ms-set11-ms-2-q09-bonus:
+    start:
+      - {title: "Atoll", source: britannica, url: "https://www.britannica.com/science/atoll"}
+      - {title: "Ocean Ecosystems", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/18.9/primary/lesson/ocean-ecosystems-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Atoll", url: "https://en.wikipedia.org/wiki/Atoll"}
+    fit: good
+    note: "Britannica defines atolls as ring-shaped coral reefs around a lagoon. CK-12's ocean ecosystems lesson covers coral reefs at an easier level."
+  ms-set11-ms-2-q10-tossup:
+    start:
+      - {title: "Photosynthesis", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/2.13/primary/lesson/photosynthesis-ms-ls/"}
+      - {title: "Chloroplast", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/2.19/primary/lesson/chloroplasts-bio/"}
+    deeper: []
+    wikipedia:
+      - {title: "Chloroplast", url: "https://en.wikipedia.org/wiki/Chloroplast"}
+    fit: strong
+    note: "The lessons teach that photosynthesis happens in the chloroplasts of plant cells."
+  ms-set11-ms-2-q10-bonus:
+    start:
+      - {title: "Osmosis", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/2.12/primary/lesson/osmosis-bio/"}
+    deeper: []
+    wikipedia:
+      - {title: "Tonicity", url: "https://en.wikipedia.org/wiki/Tonicity"}
+    fit: good
+    note: "The osmosis lesson teaches what isotonic means. Here both sides have 0.3 molar of dissolved sugar in total, so there's no net water movement."
+  ms-set11-ms-2-q11-tossup:
+    start:
+      - {title: "Electricity in the U.S.", source: eia, url: "https://www.eia.gov/energyexplained/electricity/electricity-in-the-us.php"}
+    deeper: []
+    wikipedia:
+      - {title: "Wind power in the United States", url: "https://en.wikipedia.org/wiki/Wind_power_in_the_United_States"}
+    fit: partial
+    note: "EIA shows how U.S. electricity is generated, by source. Wind's share has grown to about 10 percent since this question was written, so today's numbers no longer match the answer."
+  ms-set11-ms-2-q11-bonus:
+    start:
+      - {title: "Nuclear Fission", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/8.10/primary/lesson/nuclear-fission-ms-ps/"}
+    deeper:
+      - {title: "Nuclear Power", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/20.10/primary/lesson/nuclear-power-ms-es/"}
+    wikipedia:
+      - {title: "Nuclear fission", url: "https://en.wikipedia.org/wiki/Nuclear_fission"}
+      - {title: "Uranium", url: "https://en.wikipedia.org/wiki/Uranium"}
+    fit: good
+    note: "The fission lesson teaches that nuclear power plants split uranium. That's why uranium from seawater would fuel fission reactors."
+  ms-set11-ms-2-q12-tossup:
+    start:
+      - {title: "Scientific Method", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-chemistry-flexbook-2.0/section/1.12/primary/lesson/scientific-problem-solving-chem/"}
+    deeper:
+      - {title: "Deduction", source: britannica, url: "https://www.britannica.com/topic/deduction-reason"}
+    wikipedia:
+      - {title: "Deductive reasoning", url: "https://en.wikipedia.org/wiki/Deductive_reasoning"}
+    fit: good
+    note: "CK-12's scientific method lesson explains deductive reasoning, where a conclusion follows from premises. Britannica's deduction article goes further."
+  ms-set11-ms-2-q12-bonus:
+    start:
+      - {title: "Comparing linear rates word problems (practice)", source: khan, url: "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:linear-equations-graphs/x2f8bb11595b61c86:modeling-with-linear-equations-and-inequalities/e/comparing-linear-rates-word-problems"}
+    deeper: []
+    wikipedia: []
+    fit: good
+    note: "Khan's practice teaches comparing two linear rates, like when one worker catches up to another. Students set 20h = 15(h + 1)."
+  ms-set11-ms-2-q13-tossup:
+    start:
+      - {title: "Energy", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/14.1/primary/lesson/energy-ms-ps/"}
+    deeper: []
+    wikipedia:
+      - {title: "Joule", url: "https://en.wikipedia.org/wiki/Joule"}
+    fit: strong
+    note: "The energy lesson teaches that the joule is the SI unit of energy."
+  ms-set11-ms-2-q13-bonus:
+    start:
+      - {title: "Wave Frequency", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/16.7/primary/lesson/wave-frequency-ms-ps/"}
+      - {title: "Wave Speed", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/16.8/primary/lesson/wave-speed-ms-ps/"}
+    deeper: []
+    wikipedia:
+      - {title: "Wavelength", url: "https://en.wikipedia.org/wiki/Wavelength"}
+      - {title: "Frequency", url: "https://en.wikipedia.org/wiki/Frequency"}
+    fit: strong
+    note: "The wave frequency lesson teaches that higher frequency means shorter wavelength."
+  ms-set11-ms-2-q14-tossup:
+    start:
+      - {title: "Mutation Causes", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/4.9/primary/lesson/mutation-causes-bio/"}
+    deeper: []
+    wikipedia:
+      - {title: "Alkylating antineoplastic agent", url: "https://en.wikipedia.org/wiki/Alkylating_antineoplastic_agent"}
+    fit: partial
+    note: "CK-12's mutation lesson teaches that some chemicals damage DNA. Wikipedia explains alkylating agents like mustard gas, which attach to DNA."
+  ms-set11-ms-2-q14-bonus:
+    start:
+      - {title: "Lecithin", source: britannica, url: "https://www.britannica.com/science/lecithin"}
+      - {title: "Phospholipid Bilayer", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/2.3/primary/lesson/phospholipid-bilayers-bio/"}
+    deeper: []
+    wikipedia:
+      - {title: "Lecithin", url: "https://en.wikipedia.org/wiki/Lecithin"}
+      - {title: "Phospholipid", url: "https://en.wikipedia.org/wiki/Phospholipid"}
+    fit: good
+    note: "Britannica defines lecithin as a phospholipid, and CK-12 teaches what phospholipids are."
+  ms-set11-ms-2-q15-tossup:
+    start:
+      - {title: "Satellites, Shuttles, and Space Stations", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/2.13/primary/lesson/satellites-shuttles-and-space-stations-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Explorer 1", url: "https://en.wikipedia.org/wiki/Explorer_1"}
+    fit: partial
+    note: "CK-12's lesson covers satellites and the start of the space age. Wikipedia covers Explorer 1, the first U.S. satellite."
+  ms-set11-ms-2-q15-bonus:
+    start:
+      - {title: "Short-Term Climate Change", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/12.13/primary/lesson/short-term-climate-change-ms-es/"}
+    deeper:
+      - {title: "La Niña", source: britannica, url: "https://www.britannica.com/science/La-Nina"}
+    wikipedia:
+      - {title: "La Niña", url: "https://en.wikipedia.org/wiki/El_Ni%C3%B1o%E2%80%93Southern_Oscillation#La_Ni%C3%B1a_phase"}
+    fit: strong
+    note: "The lesson teaches El Niño and La Niña, including La Niña's cooler waters in the eastern Pacific."
+  ms-set11-ms-2-q16-tossup:
+    start:
+      - {title: "Efficiency", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/13.5/primary/lesson/efficiency-ms-ps/"}
+    deeper: []
+    wikipedia:
+      - {title: "Thermal efficiency", url: "https://en.wikipedia.org/wiki/Thermal_efficiency"}
+      - {title: "Steam turbine", url: "https://en.wikipedia.org/wiki/Steam_turbine"}
+    fit: partial
+    note: "The efficiency lesson teaches what efficiency means. Wikipedia gives typical power plant efficiencies of around a third."
+  ms-set11-ms-2-q16-bonus:
+    start:
+      - {title: "OPEC", source: britannica, url: "https://www.britannica.com/money/OPEC"}
+    deeper: []
+    wikipedia:
+      - {title: "OPEC", url: "https://en.wikipedia.org/wiki/OPEC"}
+    fit: good
+    note: "Britannica's article covers OPEC, the Organization of the Petroleum Exporting Countries."
+  ms-set11-ms-2-q17-tossup:
+    start:
+      - {title: "Multiply & divide powers (integer exponents) (practice)", source: khan, url: "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:rational-exponents-radicals/x2f8bb11595b61c86:exponent-properties-review/e/exponent_rules"}
+    deeper: []
+    wikipedia:
+      - {title: "Exponentiation", url: "https://en.wikipedia.org/wiki/Exponentiation"}
+    fit: strong
+    note: "Khan's practice teaches dividing powers with the same base by subtracting exponents, including negative exponents."
+  ms-set11-ms-2-q17-bonus:
+    start:
+      - {title: "Statistics intro: Mean, median, & mode (video)", source: khan, url: "https://www.khanacademy.org/math/cc-sixth-grade-math/cc-6th-data-statistics/mean-and-median/v/statistics-intro-mean-median-and-mode"}
+      - {title: "Percent of a whole number (video)", source: khan, url: "https://www.khanacademy.org/math/cc-sixth-grade-math/x0267d782:cc-6th-rates-and-percentages/x0267d782:equivalent-representations-of-percent-problems/v/taking-a-percentage-example"}
+    deeper: []
+    wikipedia:
+      - {title: "Arithmetic mean", url: "https://en.wikipedia.org/wiki/Arithmetic_mean"}
+    fit: good
+    note: "Khan's videos teach finding a mean and a percent of a number. Students average the five rates (60%) and take 60% of 200."
+  ms-set11-ms-2-q18-tossup:
+    start:
+      - {title: "Star Classification", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/23.3/primary/lesson/star-classification-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Aldebaran", url: "https://en.wikipedia.org/wiki/Aldebaran"}
+    fit: good
+    note: "The star classification lesson teaches that red stars are cooler than yellow ones like the Sun. Wikipedia gives Aldebaran's temperature, about half the Sun's."
+  ms-set11-ms-2-q18-bonus:
+    start:
+      - {title: "Sedimentary Rock Classification", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/4.12/primary/lesson/sedimentary-rock-classification-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Sorting (sediment)", url: "https://en.wikipedia.org/wiki/Sorting_(sediment)"}
+    fit: partial
+    note: "CK-12's lesson teaches how sedimentary rocks are classified by grain size. Wikipedia's sorting article explains why breccia is poorly sorted."
+  ms-set11-ms-2-q19-tossup:
+    start:
+      - {title: "Microscope", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/1.6/primary/lesson/microscopes-ms-ls/"}
+    deeper:
+      - {title: "Parts of the Cell", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/2.1/primary/lesson/common-parts-of-the-cell-bio/"}
+    wikipedia:
+      - {title: "Antonie van Leeuwenhoek", url: "https://en.wikipedia.org/wiki/Antonie_van_Leeuwenhoek"}
+      - {title: "Optical microscope", url: "https://en.wikipedia.org/wiki/Optical_microscope"}
+    fit: strong
+    note: "The microscope lesson teaches that van Leeuwenhoek made simple light microscopes and was first to see single-celled life."
+  ms-set11-ms-2-q19-bonus:
+    start:
+      - {title: "Respiratory System Organs", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/11.32/primary/lesson/respiratory-system-organs-ms-ls/"}
+      - {title: "Respiratory System Organs", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/13.30/primary/lesson/respiratory-system-organs-bio/"}
+    deeper: []
+    wikipedia:
+      - {title: "Pulmonary alveolus", url: "https://en.wikipedia.org/wiki/Pulmonary_alveolus"}
+    fit: strong
+    note: "The lesson teaches that gas exchange happens in the alveoli, tiny air sacs in the lungs."
+  ms-set11-ms-2-q20-tossup:
+    start:
+      - {title: "Extensive and Intensive Properties", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-chemistry-flexbook-2.0/section/2.4/primary/lesson/extensive-and-intensive-properties-chem/"}
+    deeper: []
+    wikipedia:
+      - {title: "Intensive and extensive properties", url: "https://en.wikipedia.org/wiki/Intensive_and_extensive_properties"}
+    fit: strong
+    note: "The chemistry lesson teaches extensive properties like volume that depend on the amount, and intensive ones like density and boiling point that don't."
+  ms-set11-ms-2-q20-bonus:
+    start:
+      - {title: "Fundamental Particles", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/3.6/primary/lesson/fundamental-particles-ms-ps/"}
+      - {title: "Quarks", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-physics-flexbook-2.0/section/20.5/primary/lesson/quarks-phys/"}
+    deeper: []
+    wikipedia:
+      - {title: "Color confinement", url: "https://en.wikipedia.org/wiki/Color_confinement"}
+      - {title: "Quark", url: "https://en.wikipedia.org/wiki/Quark"}
+    fit: good
+    note: "CK-12's lessons teach that protons and neutrons are made of quarks held by gluons. Wikipedia explains color confinement."
+  ms-set11-ms-2-q21-tossup:
+    start:
+      - {title: "Van Allen radiation belt", source: britannica, url: "https://www.britannica.com/science/Van-Allen-radiation-belt"}
+      - {title: "Earth's Magnetic Field", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/3.3/primary/lesson/earths-magnetic-field-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Van Allen radiation belt", url: "https://en.wikipedia.org/wiki/Van_Allen_radiation_belt"}
+    fit: good
+    note: "Britannica covers the Van Allen belts of charged particles trapped by Earth's magnetic field. The CK-12 lesson on Earth's magnetic field is an easier start."
+  ms-set11-ms-2-q21-bonus:
+    start:
+      - {title: "Earth's Magnetic Field", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/3.3/primary/lesson/earths-magnetic-field-ms-es/"}
+      - {title: "Using Earth's Magnetic Field", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/21.6/primary/lesson/using-earths-magnetic-field-ms-ps/"}
+    deeper: []
+    wikipedia:
+      - {title: "Earth's magnetic field", url: "https://en.wikipedia.org/wiki/Earth%27s_magnetic_field"}
+    fit: strong
+    note: "Both lessons teach that Earth's magnetic field shields the planet from harmful radiation and particles from the Sun."
+  ms-set11-ms-2-q22-tossup:
+    start:
+      - {title: "Converting fractions to decimals (practice)", source: khan, url: "https://www.khanacademy.org/math/cc-seventh-grade-math/cc-7th-fractions-decimals/cc-7th-fracs-to-decimals/e/converting_fractions_to_decimals"}
+    deeper: []
+    wikipedia:
+      - {title: "Decimal", url: "https://en.wikipedia.org/wiki/Decimal"}
+    fit: strong
+    note: "Khan's practice teaches turning fractions into decimals by dividing."
+  ms-set11-ms-2-q22-bonus:
+    start:
+      - {title: "Prime factorization (practice)", source: khan, url: "https://www.khanacademy.org/math/pre-algebra/pre-algebra-factors-multiples/pre-algebra-prime-factorization-prealg/e/prime_factorization"}
+    deeper: []
+    wikipedia:
+      - {title: "Prime number", url: "https://en.wikipedia.org/wiki/Prime_number"}
+    fit: strong
+    note: "Khan's practice teaches prime factorization: 1035 = 3 × 3 × 5 × 23."
+  ms-set11-ms-2-q23-tossup:
+    start:
+      - {title: "Perihelion", source: britannica, url: "https://www.britannica.com/science/perihelion"}
+      - {title: "Earth's Revolutions", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/3.5/primary/lesson/revolutions-of-earth-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Apsis", url: "https://en.wikipedia.org/wiki/Apsis"}
+    fit: good
+    note: "Britannica defines perihelion, a planet's closest point to the Sun. The CK-12 lesson on Earth's orbit is an easier start."
+  ms-set11-ms-2-q23-bonus:
+    start:
+      - {title: "Uranus", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/22.15/primary/lesson/uranus-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Rings of Uranus", url: "https://en.wikipedia.org/wiki/Rings_of_Uranus"}
+    fit: good
+    note: "The Uranus lesson covers its rings. Wikipedia tells how they were found in 1977 when a star blinked out as Uranus passed in front of it."
+  # Round 3
+  ms-set11-ms-3a-q01-tossup:
+    start:
+      - {title: "Geothermal Energy", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/20.14/primary/lesson/geothermal-power-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Geothermal energy in the United States", url: "https://en.wikipedia.org/wiki/Geothermal_energy_in_the_United_States"}
+    fit: strong
+    note: "CK-12's geothermal lesson covers where geothermal power is used, including the large plants in California."
+  ms-set11-ms-3a-q01-bonus:
+    start:
+      - {title: "Current", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/20.5/primary/lesson/electric-current-ms-ps/"}
+    deeper: []
+    wikipedia:
+      - {title: "Volt", url: "https://en.wikipedia.org/wiki/Volt"}
+    fit: strong
+    note: "The lesson teaches voltage and that it is measured in volts."
+  ms-set11-ms-3a-q02-tossup:
+    start:
+      - {title: "Viruses", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/5.1/primary/lesson/viruses-ms-ls/"}
+      - {title: "Virus Classification", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/7.11/primary/lesson/virus-classification-bio/"}
+    deeper: []
+    wikipedia:
+      - {title: "Virus", url: "https://en.wikipedia.org/wiki/Virus"}
+    fit: strong
+    note: "The virus lessons teach that a virus carries its genes as either DNA or RNA."
+  ms-set11-ms-3a-q02-bonus:
+    start:
+      - {title: "Mitosis", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/2.21/primary/lesson/mitosis-and-cytokinesis-ms-ls/"}
+    deeper:
+      - {title: "Mitosis", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/2.34/primary/lesson/mitosis-and-cytokinesis-bio/"}
+    wikipedia:
+      - {title: "Mitosis", url: "https://en.wikipedia.org/wiki/Mitosis"}
+      - {title: "Chromatin", url: "https://en.wikipedia.org/wiki/Chromatin"}
+    fit: strong
+    note: "The mitosis lesson teaches that chromosomes condense and become visible only when the cell is dividing."
+  ms-set11-ms-3a-q03-tossup:
+    start:
+      - {title: "Area of a circle (video)", source: khan, url: "https://www.khanacademy.org/math/cc-seventh-grade-math/cc-7th-geometry/cc-7th-area-circumference/v/area-of-a-circle"}
+    deeper: []
+    wikipedia:
+      - {title: "Inscribed figure", url: "https://en.wikipedia.org/wiki/Inscribed_figure"}
+    fit: strong
+    note: "Khan's video teaches the area of a circle. A circle inside a 14 by 14 square has radius 7, so its area is 49π."
+  ms-set11-ms-3a-q03-bonus:
+    start:
+      - {title: "Dividing fractions (practice)", source: khan, url: "https://www.khanacademy.org/math/cc-sixth-grade-math/cc-6th-arithmetic-operations/cc-6th-dividing-fractions/e/dividing_fractions_1.5"}
+    deeper: []
+    wikipedia:
+      - {title: "Division (mathematics)", url: "https://en.wikipedia.org/wiki/Division_(mathematics)"}
+    fit: strong
+    note: "Khan's practice teaches dividing fractions by multiplying by the reciprocal."
+  ms-set11-ms-3a-q04-tossup:
+    start:
+      - {title: "Telescopes", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/2.11/primary/lesson/telescopes-ms-es/"}
+      - {title: "Optical Instruments", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/19.9/primary/lesson/optical-instruments-ms-ps/"}
+    deeper: []
+    wikipedia:
+      - {title: "Reflecting telescope", url: "https://en.wikipedia.org/wiki/Reflecting_telescope"}
+    fit: strong
+    note: "The telescopes lesson teaches that reflecting telescopes use mirrors while refracting telescopes use lenses."
+  ms-set11-ms-3a-q04-bonus:
+    start:
+      - {title: "Archimedes' Law", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/12.7/primary/lesson/archimedes-law-ms-ps/"}
+    deeper:
+      - {title: "Archimedes' Law", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-physics-flexbook-2.0/section/10.2/primary/lesson/archimedes-principle-and-buoyancy-phys/"}
+    wikipedia:
+      - {title: "Archimedes' principle", url: "https://en.wikipedia.org/wiki/Archimedes%27_principle"}
+    fit: strong
+    note: "The lesson teaches Archimedes' law: the buoyant force equals the weight of the fluid pushed aside."
+  ms-set11-ms-3a-q05-tossup:
+    start:
+      - {title: "Microscope", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/1.6/primary/lesson/microscopes-ms-ls/"}
+    deeper: []
+    wikipedia:
+      - {title: "Optical microscope", url: "https://en.wikipedia.org/wiki/Optical_microscope"}
+    fit: good
+    note: "CK-12's microscope lesson covers how light microscopes magnify. Bacteria are tiny, so they need several hundred times magnification."
+  ms-set11-ms-3a-q05-bonus:
+    start:
+      - {title: "Kinase", source: britannica, url: "https://www.britannica.com/science/kinase"}
+    deeper: []
+    wikipedia:
+      - {title: "Kinase", url: "https://en.wikipedia.org/wiki/Kinase"}
+      - {title: "Protein phosphorylation", url: "https://en.wikipedia.org/wiki/Protein_phosphorylation"}
+    fit: good
+    note: "Britannica defines kinases, the enzymes that add phosphate groups to proteins. It's a short reference article."
+  ms-set11-ms-3a-q06-tossup:
+    start:
+      - {title: "Mineral Groups", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/4.2/primary/lesson/mineral-groups-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Halide mineral", url: "https://en.wikipedia.org/wiki/Halide_mineral"}
+    fit: strong
+    note: "The mineral groups lesson teaches the halides, minerals made from a metal and a halogen like chlorine."
+  ms-set11-ms-3a-q06-bonus:
+    start:
+      - {title: "Hurricanes", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/11.11/primary/lesson/hurricanes-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Saffir–Simpson scale", url: "https://en.wikipedia.org/wiki/Saffir%E2%80%93Simpson_scale"}
+    fit: strong
+    note: "The hurricanes lesson teaches the Saffir-Simpson scale for rating hurricanes from 1 to 5."
+  ms-set11-ms-3a-q07-tossup:
+    start:
+      - {title: "Intro to exponents (video)", source: khan, url: "https://www.khanacademy.org/math/cc-sixth-grade-math/x0267d782:cc-6th-exponents-and-order-of-operations/cc-6th-exponents/v/introduction-to-exponents"}
+    deeper: []
+    wikipedia:
+      - {title: "Exponentiation", url: "https://en.wikipedia.org/wiki/Exponentiation"}
+    fit: strong
+    note: "Khan's video teaches what an exponent means. 50 cubed is 50 × 50 × 50."
+  ms-set11-ms-3a-q07-bonus:
+    start: []
+    deeper: []
+    wikipedia:
+      - {title: "Line–sphere intersection", url: "https://en.wikipedia.org/wiki/Line%E2%80%93sphere_intersection"}
+    fit: weak
+    note: "No lesson covers this puzzle. Wikipedia explains that a line meets a circle at most twice, so four sides give at most 8 points."
+  ms-set11-ms-3a-q08-tossup:
+    start:
+      - {title: "Proteins", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/1.11/primary/lesson/proteins-bio/"}
+    deeper: []
+    wikipedia:
+      - {title: "Protein", url: "https://en.wikipedia.org/wiki/Protein"}
+    fit: strong
+    note: "The proteins lesson teaches that proteins come in a huge variety of shapes and jobs."
+  ms-set11-ms-3a-q08-bonus:
+    start:
+      - {title: "Sex-linked Inheritance", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/3.13/primary/lesson/sex-linked-inheritance-ms-ls/"}
+    deeper:
+      - {title: "Mendelian Inheritance", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/3.11/primary/lesson/mendelian-inheritance-in-humans-bio/"}
+    wikipedia:
+      - {title: "Sex linkage", url: "https://en.wikipedia.org/wiki/Sex_linkage"}
+      - {title: "Color blindness", url: "https://en.wikipedia.org/wiki/Color_blindness"}
+    fit: strong
+    note: "The lesson teaches sex-linked traits, with color blindness as the main example."
+  ms-set11-ms-3a-q09-tossup:
+    start:
+      - {title: "Dangers and Uses of Radiation", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/8.3/primary/lesson/dangers-and-uses-of-radiation-ms-ps/"}
+      - {title: "Detection of Radioactivity", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-chemistry-flexbook-2.0/section/24.7/primary/lesson/detection-of-radioactivity-chem/"}
+    deeper: []
+    wikipedia:
+      - {title: "Geiger counter", url: "https://en.wikipedia.org/wiki/Geiger_counter"}
+    fit: strong
+    note: "Both lessons teach that a Geiger counter detects radiation."
+  ms-set11-ms-3a-q09-bonus:
+    start:
+      - {title: "Acceleration", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/9.7/primary/lesson/acceleration-ms-ps/"}
+    deeper: []
+    wikipedia:
+      - {title: "Acceleration", url: "https://en.wikipedia.org/wiki/Acceleration"}
+    fit: strong
+    note: "The lesson teaches that acceleration is any change in velocity, so a changing velocity always means non-zero acceleration."
+  ms-set11-ms-3a-q10-tossup:
+    start:
+      - {title: "Powers of fractions (video)", source: khan, url: "https://www.khanacademy.org/math/cc-sixth-grade-math/x0267d782:cc-6th-exponents-and-order-of-operations/x0267d782:powers-of-fractions-and-decimals/v/powers-of-fractions"}
+    deeper: []
+    wikipedia:
+      - {title: "Exponentiation", url: "https://en.wikipedia.org/wiki/Exponentiation"}
+    fit: good
+    note: "Khan's video teaches raising fractions to powers. Trying the choices shows that x³ ≥ x² only when x is at least 1."
+  ms-set11-ms-3a-q10-bonus:
+    start:
+      - {title: "Multiplying & dividing in scientific notation (video)", source: khan, url: "https://www.khanacademy.org/math/cc-eighth-grade-math/cc-8th-numbers-operations/cc-8th-scientific-notation-compu/v/multiplying-and-dividing-in-scientific-notation"}
+    deeper: []
+    wikipedia:
+      - {title: "Scientific notation", url: "https://en.wikipedia.org/wiki/Scientific_notation"}
+    fit: strong
+    note: "Khan's video teaches dividing numbers in scientific notation, as this question needs."
+  ms-set11-ms-3a-q11-tossup:
+    start:
+      - {title: "Chemical and Solar Cells", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/20.7/primary/lesson/chemical-and-solar-cells-ms-ps/"}
+      - {title: "Solar Energy", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/20.11/primary/lesson/solar-power-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Solar cell", url: "https://en.wikipedia.org/wiki/Solar_cell"}
+    fit: good
+    note: "CK-12's lessons teach how solar cells turn sunlight into electricity. Wikipedia explains that most are made of silicon."
+  ms-set11-ms-3a-q11-bonus:
+    start:
+      - {title: "U.S. energy facts explained", source: eia, url: "https://www.eia.gov/energyexplained/us-energy-facts/"}
+    deeper: []
+    wikipedia:
+      - {title: "Energy in the United States", url: "https://en.wikipedia.org/wiki/Energy_in_the_United_States"}
+    fit: good
+    note: "EIA's energy facts show that petroleum is the largest source of U.S. energy use."
+  ms-set11-ms-3a-q12-tossup:
+    start:
+      - {title: "Ocean Zones", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/9.3/primary/lesson/ocean-zones-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Neritic zone", url: "https://en.wikipedia.org/wiki/Neritic_zone"}
+    fit: strong
+    note: "The ocean zones lesson teaches the neritic zone, the shallow water over the continental shelf."
+  ms-set11-ms-3a-q12-bonus:
+    start:
+      - {title: "Ocean-Continent Convergent Plate Boundaries", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/5.13/primary/lesson/ocean-continent-convergent-plate-boundaries-ms-es/"}
+      - {title: "Ocean-Ocean Convergent Plate Boundaries", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/5.14/primary/lesson/ocean-ocean-convergent-plate-boundaries-hs-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Convergent boundary", url: "https://en.wikipedia.org/wiki/Convergent_boundary"}
+    fit: strong
+    note: "The lesson teaches ocean-continent convergent boundaries, with subduction, trenches, volcanoes and earthquakes from shallow to deep."
+  ms-set11-ms-3a-q13-tossup:
+    start:
+      - {title: "Angiosperm", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/7.11/primary/lesson/angiosperms-ms-ls/"}
+      - {title: "Angiosperm", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/9.10/primary/lesson/flowering-plants-bio/"}
+    deeper: []
+    wikipedia:
+      - {title: "Flowering plant", url: "https://en.wikipedia.org/wiki/Flowering_plant"}
+    fit: strong
+    note: "The angiosperm lessons teach that flowering plants (Anthophyta) are by far the largest group of plants."
+  ms-set11-ms-3a-q13-bonus:
+    start:
+      - {title: "Cytoplasm and Cytoskeleton", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/2.5/primary/lesson/cytoplasm-and-cytoskeletons-bio/"}
+    deeper: []
+    wikipedia:
+      - {title: "Cytoskeleton", url: "https://en.wikipedia.org/wiki/Cytoskeleton"}
+      - {title: "Microtubule", url: "https://en.wikipedia.org/wiki/Microtubule"}
+    fit: good
+    note: "The cytoskeleton lesson teaches microtubules, microfilaments and intermediate filaments, including that microtubules are the widest."
+  ms-set11-ms-3a-q14-tossup:
+    start:
+      - {title: "Finding the percent increase in pricing (video)", source: khan, url: "https://www.khanacademy.org/math/7th-grade-illustrative-math/unit-4-proportional-relationships-and-percentages/x16db28654a9632d7:solve-multi-step-percentage-problems/v/finding-the-percent-increase-in-pricing"}
+    deeper: []
+    wikipedia:
+      - {title: "Percentage", url: "https://en.wikipedia.org/wiki/Percentage"}
+    fit: good
+    note: "Khan's video teaches percent increase. Adding 200% to the original 100% gives 300%, so the number is multiplied by 3."
+  ms-set11-ms-3a-q14-bonus:
+    start:
+      - {title: "Quadratics by factoring (practice)", source: khan, url: "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:quadratic-functions-equations/x2f8bb11595b61c86:quadratics-solve-factoring/e/solving_quadratics_by_factoring_2"}
+    deeper: []
+    wikipedia:
+      - {title: "Quadratic equation", url: "https://en.wikipedia.org/wiki/Quadratic_equation"}
+    fit: strong
+    note: "Khan's practice teaches solving quadratic equations by factoring, as in (x − 15)(x + 8) = 0."
+  ms-set11-ms-3a-q15-tossup:
+    start:
+      - {title: "Acceleration Due to Gravity", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/10.9/primary/lesson/acceleration-due-to-gravity-ms-ps/"}
+    deeper:
+      - {title: "Acceleration Due to Gravity", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-physics-flexbook-2.0/section/2.7/primary/lesson/acceleration-due-to-gravity-phys/"}
+    wikipedia:
+      - {title: "Standard gravity", url: "https://en.wikipedia.org/wiki/Standard_gravity"}
+    fit: strong
+    note: "The lesson teaches that objects near Earth accelerate at 9.8 meters per second squared."
+  ms-set11-ms-3a-q15-bonus:
+    start:
+      - {title: "Photoelectric Effect", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-physics-flexbook-2.0/section/13.5/primary/lesson/photoelectric-effect-chem/"}
+      - {title: "Photoelectric Effect", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-chemistry-flexbook-2.0/section/5.4/primary/lesson/photoelectric-effect-chem/"}
+    deeper: []
+    wikipedia:
+      - {title: "Photoelectric effect", url: "https://en.wikipedia.org/wiki/Photoelectric_effect"}
+    fit: strong
+    note: "The lessons teach the photoelectric effect and how it showed that light comes in particles (photons)."
+  ms-set11-ms-3a-q16-tossup:
+    start:
+      - {title: "Neutron Stars and Black Holes", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/23.8/primary/lesson/neutron-stars-and-black-holes-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Black hole", url: "https://en.wikipedia.org/wiki/Black_hole"}
+    fit: strong
+    note: "The lesson teaches black holes, so massive that not even light can escape."
+  ms-set11-ms-3a-q16-bonus:
+    start:
+      - {title: "Mercury", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/22.9/primary/lesson/mercury-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "MESSENGER", url: "https://en.wikipedia.org/wiki/MESSENGER"}
+    fit: strong
+    note: "CK-12's Mercury lesson covers the MESSENGER spacecraft that mapped the whole planet."
+  ms-set11-ms-3a-q17-tossup:
+    start:
+      - {title: "Quarks", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-physics-flexbook-2.0/section/20.5/primary/lesson/quarks-phys/"}
+      - {title: "Fundamental Particles", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/3.6/primary/lesson/fundamental-particles-ms-ps/"}
+    deeper: []
+    wikipedia:
+      - {title: "Proton", url: "https://en.wikipedia.org/wiki/Proton"}
+    fit: strong
+    note: "The lessons teach that protons are made of two up quarks and one down quark."
+  ms-set11-ms-3a-q17-bonus:
+    start:
+      - {title: "SI Base Units", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-chemistry-flexbook-2.0/section/3.1/primary/lesson/si-base-units-chem/"}
+    deeper: []
+    wikipedia:
+      - {title: "SI base unit", url: "https://en.wikipedia.org/wiki/SI_base_unit"}
+    fit: strong
+    note: "The lesson lists the SI base units. The kilogram, not the gram, is the base unit of mass."
+  ms-set11-ms-3a-q18-tossup:
+    start:
+      - {title: "Petroleum Power", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/20.7/primary/lesson/petroleum-power-ms-es/"}
+      - {title: "Separating Mixtures", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-chemistry-flexbook-2.0/section/2.10/primary/lesson/methods-for-separating-mixtures-chem/"}
+    deeper: []
+    wikipedia:
+      - {title: "Fractional distillation", url: "https://en.wikipedia.org/wiki/Fractional_distillation"}
+      - {title: "Oil refinery", url: "https://en.wikipedia.org/wiki/Oil_refinery"}
+    fit: strong
+    note: "The petroleum lesson teaches that crude oil is separated into products by distillation in a refinery. The chemistry lesson explains distillation itself."
+  ms-set11-ms-3a-q18-bonus:
+    start:
+      - {title: "Energy efficiency and conservation", source: eia, url: "https://www.eia.gov/energyexplained/use-of-energy/efficiency-and-conservation.php"}
+    deeper: []
+    wikipedia:
+      - {title: "Efficient energy use", url: "https://en.wikipedia.org/wiki/Efficient_energy_use"}
+    fit: partial
+    note: "EIA's page covers energy efficiency and conservation. Students must recognize tax credits, loans and rebates as common incentives."
+  ms-set11-ms-3a-q19-tossup:
+    start:
+      - {title: "Electrolysis of Water", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-chemistry-flexbook-2.0/section/23.10/primary/lesson/electrolysis-of-water-chem/"}
+      - {title: "Mole Ratios", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-chemistry-flexbook-2.0/section/12.2/primary/lesson/mole-ratios-chem/"}
+    deeper: []
+    wikipedia:
+      - {title: "Electrolysis of water", url: "https://en.wikipedia.org/wiki/Electrolysis_of_water"}
+    fit: good
+    note: "The electrolysis lesson shows water splitting into hydrogen and oxygen: 2 H₂O gives 2 H₂, so one mole of water gives one mole of hydrogen gas. The mole ratios lesson teaches the method."
+  ms-set11-ms-3a-q19-bonus:
+    start:
+      - {title: "Chemical Formula", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/5.3/primary/lesson/chemical-formula-ms-ps/"}
+    deeper: []
+    wikipedia:
+      - {title: "Chemical formula", url: "https://en.wikipedia.org/wiki/Chemical_formula"}
+    fit: strong
+    note: "The lesson teaches how subscripts in a formula count atoms. Mg₃N₂ has 3 magnesium atoms, so two have 6."
+  ms-set11-ms-3a-q20-tossup:
+    start:
+      - {title: "Types of Volcanoes", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/7.8/primary/lesson/types-of-volcanoes-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Angle of repose", url: "https://en.wikipedia.org/wiki/Angle_of_repose"}
+      - {title: "Cinder cone", url: "https://en.wikipedia.org/wiki/Cinder_cone"}
+    fit: partial
+    note: "The volcano types lesson teaches that cinder cones have steep slopes. Wikipedia's angle of repose article gives the angle, about 30 degrees."
+  ms-set11-ms-3a-q20-bonus:
+    start:
+      - {title: "Mineral Identification", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/4.3/primary/lesson/mineral-identification-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Quartz", url: "https://en.wikipedia.org/wiki/Quartz"}
+    fit: good
+    note: "The mineral identification lesson covers quartz, which is silicon dioxide, the main ingredient of glass."
+  ms-set11-ms-3a-q21-tossup:
+    start:
+      - {title: "Bacteria Characteristics", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/5.2/primary/lesson/bacteria-characteristics-ms-ls/"}
+      - {title: "Bacteria Structure", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/7.3/primary/lesson/prokaryote-structure-bio/"}
+    deeper: []
+    wikipedia:
+      - {title: "Flagellum", url: "https://en.wikipedia.org/wiki/Flagellum"}
+    fit: strong
+    note: "The lesson teaches that many bacteria move with a flagellum."
+  ms-set11-ms-3a-q21-bonus:
+    start:
+      - {title: "Active Transport", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/2.12/primary/lesson/active-transport-ms-ls/"}
+      - {title: "Active Transport", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/2.14/primary/lesson/active-transport-bio/"}
+    deeper: []
+    wikipedia:
+      - {title: "Active transport", url: "https://en.wikipedia.org/wiki/Active_transport"}
+    fit: strong
+    note: "The lessons teach that active transport uses energy from ATP to pump substances across the membrane."
+  ms-set11-ms-3a-q22-tossup:
+    start:
+      - {title: "Inner vs. Outer Planets", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/22.8/primary/lesson/inner-versus-outer-planets-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Giant planet", url: "https://en.wikipedia.org/wiki/Giant_planet"}
+    fit: strong
+    note: "The lesson teaches that the outer planets Jupiter, Saturn, Uranus and Neptune are the Jovian planets, or gas giants."
+  ms-set11-ms-3a-q22-bonus:
+    start:
+      - {title: "Mineral Groups", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/4.2/primary/lesson/mineral-groups-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Silicate mineral", url: "https://en.wikipedia.org/wiki/Silicate_mineral"}
+    fit: strong
+    note: "The mineral groups lesson teaches the silicates, the largest group, which includes micas like muscovite."
+  ms-set11-ms-3a-q23-tossup:
+    start:
+      - {title: "Adding fractions with unlike denominators (video)", source: khan, url: "https://www.khanacademy.org/math/cc-fifth-grade-math/imp-fractions-3/imp-adding-and-subtracting-fractions-with-unlike-denominators/v/adding-small-fractions-with-unlike-denominators"}
+      - {title: "Converting fractions to decimals (practice)", source: khan, url: "https://www.khanacademy.org/math/cc-seventh-grade-math/cc-7th-fractions-decimals/cc-7th-fracs-to-decimals/e/converting_fractions_to_decimals"}
+    deeper: []
+    wikipedia:
+      - {title: "Fraction", url: "https://en.wikipedia.org/wiki/Fraction"}
+    fit: strong
+    note: "Khan's video teaches adding fractions with unlike denominators, and the practice teaches writing the result as a decimal."
+  ms-set11-ms-3a-q23-bonus:
+    start:
+      - {title: "Simplify square-root expressions (practice)", source: khan, url: "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:rational-exponents-radicals/x2f8bb11595b61c86:simplifying-square-roots/e/adding_and_subtracting_radicals"}
+    deeper: []
+    wikipedia:
+      - {title: "Rationalisation (mathematics)", url: "https://en.wikipedia.org/wiki/Rationalisation_(mathematics)"}
+    fit: partial
+    note: "Khan's practice teaches simplifying square root expressions. The key step, multiplying top and bottom by 1 − √3 to clear the root, is in Wikipedia's rationalisation article."
+  # Round 4
+  ms-set11-ms-4a-q01-tossup:
+    start:
+      - {title: "Leaves and Photosynthesis", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/2.20/primary/lesson/photosynthesis-bio/"}
+      - {title: "Plant Tissue", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/9.12/primary/lesson/plant-tissues-bio/"}
+    deeper: []
+    wikipedia:
+      - {title: "Stoma", url: "https://en.wikipedia.org/wiki/Stoma"}
+    fit: strong
+    note: "The lessons teach that stomata are tiny pores in leaves where carbon dioxide enters and oxygen and water vapor leave."
+  ms-set11-ms-4a-q01-bonus:
+    start:
+      - {title: "Mitosis", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/2.21/primary/lesson/mitosis-and-cytokinesis-ms-ls/"}
+      - {title: "Mitosis", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/2.34/primary/lesson/mitosis-and-cytokinesis-bio/"}
+    deeper: []
+    wikipedia:
+      - {title: "Sister chromatids", url: "https://en.wikipedia.org/wiki/Sister_chromatids"}
+    fit: strong
+    note: "The mitosis lesson teaches that sister chromatids are identical copies joined at the centromere, so they carry the same alleles."
+  ms-set11-ms-4a-q02-tossup:
+    start:
+      - {title: "Multi-digit subtraction (practice)", source: khan, url: "https://www.khanacademy.org/math/cc-fourth-grade-math/imp-addition-and-subtraction-2/imp-subtracting-multi-digit-numbers/e/multi-digit-subtraction"}
+    deeper: []
+    wikipedia: []
+    fit: good
+    note: "A practice set for multi-digit subtraction with hints. The question is quick mental math, so there's little to teach."
+  ms-set11-ms-4a-q02-bonus:
+    start:
+      - {title: "Triangle exterior angle example (video)", source: khan, url: "https://www.khanacademy.org/math/geometry/hs-geo-congruence/hs-geo-congruence-theorems/v/triangle-angle-example-1"}
+    deeper: []
+    wikipedia:
+      - {title: "Exterior angle theorem", url: "https://en.wikipedia.org/wiki/Exterior_angle_theorem"}
+    fit: good
+    note: "Khan's video teaches that an exterior angle equals the sum of the two remote interior angles. The two exterior angles give interior angles of 65 and 60, so the third (shared remote) angle is 55 degrees."
+  ms-set11-ms-4a-q03-tossup:
+    start:
+      - {title: "Biochemical Reactions", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/6.13/primary/lesson/biochemical-reaction-chemistry-ms-ps/"}
+      - {title: "Catabolism", source: britannica, url: "https://www.britannica.com/science/catabolism"}
+    deeper: []
+    wikipedia:
+      - {title: "Catabolism", url: "https://en.wikipedia.org/wiki/Catabolism"}
+    fit: good
+    note: "CK-12's lesson introduces breaking down molecules to release energy. Britannica defines catabolism exactly."
+  ms-set11-ms-4a-q03-bonus:
+    start:
+      - {title: "Genetic Disorders", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/3.16/primary/lesson/genetic-disorders-ms-ls/"}
+    deeper: []
+    wikipedia:
+      - {title: "Huntington's disease", url: "https://en.wikipedia.org/wiki/Huntington%27s_disease"}
+    fit: strong
+    note: "The genetic disorders lesson teaches that Huntington's disease is caused by a dominant allele, unlike the others."
+  ms-set11-ms-4a-q04-tossup:
+    start:
+      - {title: "Principle of Horizontality", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/6.2/primary/lesson/principle-of-horizontality-ms-es/"}
+      - {title: "Sedimentary Rocks", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/4.10/primary/lesson/sedimentary-rocks-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Stratum", url: "https://en.wikipedia.org/wiki/Stratum"}
+    fit: strong
+    note: "The lesson teaches that sedimentary rocks form in horizontal layers, called strata."
+  ms-set11-ms-4a-q04-bonus:
+    start:
+      - {title: "Star Constellations", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/23.1/primary/lesson/star-constellations-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Asterism (astronomy)", url: "https://en.wikipedia.org/wiki/Asterism_(astronomy)"}
+    fit: partial
+    note: "CK-12's constellation lesson teaches star patterns. Wikipedia's asterism article explains small patterns like the Big Dipper inside constellations."
+  ms-set11-ms-4a-q05-tossup:
+    start:
+      - {title: "Empirical Formula", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-chemistry-flexbook-2.0/section/7.2/primary/lesson/empirical-formula-chem/"}
+      - {title: "Determining Molecular Formulas", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-chemistry-flexbook-2.0/section/10.13/primary/lesson/determining-molecular-formulas-chem/"}
+    deeper: []
+    wikipedia:
+      - {title: "Empirical formula", url: "https://en.wikipedia.org/wiki/Empirical_formula"}
+    fit: good
+    note: "The chemistry lesson teaches empirical formulas, the simplest whole-number ratio. SiO₂ can't be reduced, so it's both the empirical and molecular formula."
+  ms-set11-ms-4a-q05-bonus:
+    start:
+      - {title: "Mass Number", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-chemistry-flexbook-2.0/section/4.17/primary/lesson/mass-number-chem/"}
+      - {title: "Isotope", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/3.10/primary/lesson/isotopes-ms-ps/"}
+    deeper: []
+    wikipedia:
+      - {title: "Isotope", url: "https://en.wikipedia.org/wiki/Isotope"}
+      - {title: "Mass number", url: "https://en.wikipedia.org/wiki/Mass_number"}
+    fit: strong
+    note: "The lesson teaches that neutrons = mass number − protons: nitrogen-14 has 7, carbon-14 has 8, oxygen-18 has 10."
+  ms-set11-ms-4a-q06-tossup:
+    start:
+      - {title: "Electricity generation, capacity, and sales in the United States", source: eia, url: "https://www.eia.gov/energyexplained/electricity/electricity-in-the-us-generation-capacity-and-sales.php"}
+    deeper:
+      - {title: "Nuclear Power", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/20.10/primary/lesson/nuclear-power-ms-es/"}
+    wikipedia:
+      - {title: "Base load", url: "https://en.wikipedia.org/wiki/Base_load"}
+    fit: good
+    note: "EIA explains power plant types, including base load plants like nuclear that run around the clock."
+  ms-set11-ms-4a-q06-bonus:
+    start:
+      - {title: "Thermal Energy", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/15.1/primary/lesson/thermal-energy-ms-ps/"}
+      - {title: "Heat, Temperature, and Thermal Energy", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-physics-flexbook-2.0/section/9.1/primary/lesson/heat-temperature-and-thermal-energy/"}
+    deeper: []
+    wikipedia:
+      - {title: "Thermal energy", url: "https://en.wikipedia.org/wiki/Thermal_energy"}
+      - {title: "Temperature", url: "https://en.wikipedia.org/wiki/Temperature"}
+    fit: strong
+    note: "The lesson teaches that adding thermal energy makes particles move faster, raising the temperature."
+  ms-set11-ms-4a-q07-tossup:
+    start:
+      - {title: "Multiply powers (practice)", source: khan, url: "https://www.khanacademy.org/math/cc-eighth-grade-math/cc-8th-numbers-operations/cc-8th-exponent-properties/e/multiply-powers"}
+    deeper: []
+    wikipedia:
+      - {title: "Exponentiation", url: "https://en.wikipedia.org/wiki/Exponentiation"}
+    fit: strong
+    note: "Khan's practice teaches multiplying powers with the same base by adding exponents."
+  ms-set11-ms-4a-q07-bonus:
+    start:
+      - {title: "Recalling percent change (article)", source: khan, url: "https://www.khanacademy.org/math/algebra-1-illustrative-math/x6418b49dfbc9d0c9:exponential-functions-intro/x6418b49dfbc9d0c9:recalling-percent-change-optional/a/recalling-percent-change-optional"}
+    deeper: []
+    wikipedia:
+      - {title: "Relative change", url: "https://en.wikipedia.org/wiki/Relative_change"}
+    fit: strong
+    note: "Khan's article teaches percent change: (68 − 63) ÷ 63 is about 7.9%."
+  ms-set11-ms-4a-q08-tossup:
+    start:
+      - {title: "Where our coal comes from", source: eia, url: "https://www.eia.gov/energyexplained/coal/where-our-coal-comes-from.php"}
+    deeper: []
+    wikipedia:
+      - {title: "Coal mining in the United States", url: "https://en.wikipedia.org/wiki/Coal_mining_in_the_United_States"}
+    fit: good
+    note: "EIA's page shows which states mine coal, including Illinois, Louisiana and North Dakota."
+  ms-set11-ms-4a-q08-bonus:
+    start:
+      - {title: "Use of coal", source: eia, url: "https://www.eia.gov/energyexplained/coal/use-of-coal.php"}
+    deeper: []
+    wikipedia:
+      - {title: "Coal", url: "https://en.wikipedia.org/wiki/Coal"}
+    fit: good
+    note: "EIA's page on coal use shows that after electricity, steelmaking is the main use."
+  ms-set11-ms-4a-q09-tossup:
+    start:
+      - {title: "Speed of Sound", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/17.2/primary/lesson/speed-of-sound-ms-ps/"}
+      - {title: "Speed of Sound", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-physics-flexbook-2.0/section/12.2/primary/lesson/speed-of-sound-ms-ps/"}
+    deeper: []
+    wikipedia:
+      - {title: "Speed of sound", url: "https://en.wikipedia.org/wiki/Speed_of_sound"}
+    fit: strong
+    note: "The lessons teach that sound travels more slowly in colder air."
+  ms-set11-ms-4a-q09-bonus:
+    start:
+      - {title: "Simple Harmonic Motion", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-physics-flexbook-2.0/section/11.1/primary/lesson/simple-harmonic-motion-phys/"}
+    deeper: []
+    wikipedia:
+      - {title: "Pendulum", url: "https://en.wikipedia.org/wiki/Pendulum"}
+    fit: good
+    note: "The physics lesson teaches the pendulum: its period depends on the length of the string, not the mass of the bob."
+  ms-set11-ms-4a-q10-tossup:
+    start:
+      - {title: "Area of right triangles (practice)", source: khan, url: "https://www.khanacademy.org/math/cc-sixth-grade-math/x0267d782:cc-6th-plane-figures/cc-6th-area-triangle/e/area-of-right-triangles"}
+    deeper: []
+    wikipedia:
+      - {title: "Right triangle", url: "https://en.wikipedia.org/wiki/Right_triangle"}
+    fit: strong
+    note: "Khan's practice teaches the area of a right triangle: half of leg times leg."
+  ms-set11-ms-4a-q10-bonus:
+    start:
+      - {title: "Linear equations word problems: earnings (video)", source: khan, url: "https://www.khanacademy.org/math/cc-eighth-grade-math/cc-8th-linear-equations-functions/8th-linear-functions-modeling/v/slope-example"}
+    deeper: []
+    wikipedia:
+      - {title: "Linear equation", url: "https://en.wikipedia.org/wiki/Linear_equation"}
+    fit: strong
+    note: "Khan's video teaches writing a linear equation for a word problem with a fixed amount and a rate, then finding the starting value."
+  ms-set11-ms-4a-q11-tossup:
+    start:
+      - {title: "Proteins", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-chemistry-flexbook-2.0/section/26.6/primary/lesson/proteins-chem/"}
+      - {title: "Protein", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/6.10/primary/lesson/protein-classification-ms-ps/"}
+    deeper: []
+    wikipedia:
+      - {title: "Myoglobin", url: "https://en.wikipedia.org/wiki/Myoglobin"}
+    fit: good
+    note: "The protein lessons teach hemoglobin and related oxygen-carrying proteins. Myoglobin is the muscle version."
+  ms-set11-ms-4a-q11-bonus:
+    start:
+      - {title: "Vertebrate Classification", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/12.4/primary/lesson/vertebrate-classification-bio/"}
+    deeper: []
+    wikipedia:
+      - {title: "Ectotherm", url: "https://en.wikipedia.org/wiki/Ectotherm"}
+    fit: strong
+    note: "The lesson teaches that ectotherms (fish, reptiles, insects) get heat from their surroundings, while mammals like otters make their own."
+  ms-set11-ms-4a-q12-tossup:
+    start:
+      - {title: "Local Winds", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/10.16/primary/lesson/local-winds-ms-es/"}
+      - {title: "Importance of the Oceans", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/9.1/primary/lesson/importance-of-the-oceans-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Sea breeze", url: "https://en.wikipedia.org/wiki/Sea_breeze"}
+    fit: good
+    note: "The local winds lesson teaches how water and land heat differently, which changes the temperature of the air above them."
+  ms-set11-ms-4a-q12-bonus:
+    start:
+      - {title: "Short-Term Climate Change", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/12.13/primary/lesson/short-term-climate-change-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "El Niño–Southern Oscillation", url: "https://en.wikipedia.org/wiki/El_Ni%C3%B1o%E2%80%93Southern_Oscillation"}
+    fit: good
+    note: "The lesson teaches El Niño and La Niña in the Pacific. Wikipedia gives the full name, El Niño–Southern Oscillation."
+  ms-set11-ms-4a-q13-tossup:
+    start:
+      - {title: "Alpha Decay", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/8.5/primary/lesson/alpha-decay-ms-ps/"}
+    deeper: []
+    wikipedia:
+      - {title: "Alpha particle", url: "https://en.wikipedia.org/wiki/Alpha_particle"}
+    fit: strong
+    note: "The alpha decay lesson teaches that an alpha particle is 2 protons and 2 neutrons, a helium nucleus."
+  ms-set11-ms-4a-q13-bonus:
+    start:
+      - {title: "Power", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/13.3/primary/lesson/power-ms-ps/"}
+    deeper: []
+    wikipedia:
+      - {title: "Watt", url: "https://en.wikipedia.org/wiki/Watt"}
+    fit: strong
+    note: "The power lesson teaches that power is measured in watts."
+  ms-set11-ms-4a-q14-tossup:
+    start: []
+    deeper: []
+    wikipedia:
+      - {title: "Cell potency", url: "https://en.wikipedia.org/wiki/Cell_potency"}
+    fit: partial
+    note: "No easy lesson covers this. Wikipedia's cell potency article explains that a zygote is totipotent: it can become every cell type."
+  ms-set11-ms-4a-q14-bonus:
+    start:
+      - {title: "Virus Replication", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/7.13/primary/lesson/virus-replication-bio/"}
+      - {title: "Virus Classification", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/7.11/primary/lesson/virus-classification-bio/"}
+    deeper: []
+    wikipedia:
+      - {title: "Bacteriophage", url: "https://en.wikipedia.org/wiki/Bacteriophage"}
+    fit: good
+    note: "The virus lessons teach bacteriophages, viruses that infect bacteria."
+  ms-set11-ms-4a-q15-tossup:
+    start:
+      - {title: "Fjord", source: britannica, url: "https://www.britannica.com/science/fjord"}
+    deeper:
+      - {title: "Erosion by Glaciers", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/14.10/primary/lesson/erosion-by-glaciers-ms-es/"}
+    wikipedia:
+      - {title: "Fjord", url: "https://en.wikipedia.org/wiki/Fjord"}
+    fit: good
+    note: "Britannica's fjord article teaches how glaciers carve deep valleys that later fill with seawater."
+  ms-set11-ms-4a-q15-bonus:
+    start:
+      - {title: "Comets", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/22.19/primary/lesson/comets-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Comet tail", url: "https://en.wikipedia.org/wiki/Comet_tail"}
+    fit: strong
+    note: "The comets lesson teaches that a comet's tail always points away from the Sun, pushed by the solar wind."
+  ms-set11-ms-4a-q16-tossup:
+    start:
+      - {title: "Forms of Energy", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/14.4/primary/lesson/forms-of-energy-ms-ps/"}
+    deeper: []
+    wikipedia:
+      - {title: "Forms of energy", url: "https://en.wikipedia.org/wiki/Energy#Forms"}
+    fit: strong
+    note: "The lesson teaches the forms of energy (chemical, nuclear, thermal and others). Petroleum is a fuel that stores chemical energy, not a form of energy itself."
+  ms-set11-ms-4a-q16-bonus:
+    start:
+      - {title: "Hydrocarbon", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/6.4/primary/lesson/hydrocarbons-ms-ps/"}
+      - {title: "Petroleum Power", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/20.7/primary/lesson/petroleum-power-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Petroleum product", url: "https://en.wikipedia.org/wiki/Petroleum_product"}
+    fit: good
+    note: "The hydrocarbon lesson teaches that crude oil is refined into products like kerosene, propane, paraffin and asphalt. The petroleum lesson covers refining."
+  ms-set11-ms-4a-q17-tossup:
+    start:
+      - {title: "Magnet", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/21.1/primary/lesson/magnets-ms-ps/"}
+    deeper: []
+    wikipedia:
+      - {title: "Magnet", url: "https://en.wikipedia.org/wiki/Magnet"}
+    fit: strong
+    note: "The magnets lesson teaches attraction, repulsion and that magnetic force gets weaker with distance."
+  ms-set11-ms-4a-q17-bonus:
+    start:
+      - {title: "Kinetic Energy", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/14.2/primary/lesson/kinetic-energy-ms-ps/"}
+      - {title: "Kinetic Energy", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-physics-flexbook-2.0/section/6.6/primary/lesson/kinetic-energy-phys/"}
+    deeper: []
+    wikipedia:
+      - {title: "Kinetic energy", url: "https://en.wikipedia.org/wiki/Kinetic_energy"}
+    fit: strong
+    note: "The lesson teaches that kinetic energy depends on speed squared, so tripling speed multiplies it by nine."
+  ms-set11-ms-4a-q18-tossup:
+    start: []
+    deeper: []
+    wikipedia:
+      - {title: "Distributive property", url: "https://en.wikipedia.org/wiki/Distributive_property"}
+    fit: weak
+    note: "No lesson covers this shortcut. Wikipedia's distributive property shows that (49² + 49) ÷ 49 = 49 + 1."
+  ms-set11-ms-4a-q18-bonus:
+    start:
+      - {title: "Slope from two points (practice)", source: khan, url: "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:linear-equations-graphs/x2f8bb11595b61c86:slope/e/slope-from-two-points"}
+    deeper: []
+    wikipedia:
+      - {title: "Slope", url: "https://en.wikipedia.org/wiki/Slope"}
+    fit: strong
+    note: "Khan's practice teaches finding slope from two points: change in y over change in x."
+  ms-set11-ms-4a-q19-tossup:
+    start:
+      - {title: "Half-Life", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/8.8/primary/lesson/radioactive-half-life-ms-ps/"}
+      - {title: "Half-Life", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-chemistry-flexbook-2.0/section/24.3/primary/lesson/half-life-chem/"}
+    deeper: []
+    wikipedia:
+      - {title: "Half-life", url: "https://en.wikipedia.org/wiki/Half-life"}
+    fit: strong
+    note: "The half-life lesson teaches that each half-life halves the amount: 1/2, 1/4, 1/8 is three half-lives."
+  ms-set11-ms-4a-q19-bonus:
+    start:
+      - {title: "Entropy Overview", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-chemistry-flexbook-2.0/section/20.1/primary/lesson/entropy-chem/"}
+    deeper: []
+    wikipedia:
+      - {title: "Entropy", url: "https://en.wikipedia.org/wiki/Entropy"}
+    fit: good
+    note: "The chemistry lesson teaches entropy as a measure of disorder. Wikipedia links it to microstates, the number of ways a system can be arranged."
+  ms-set11-ms-4a-q20-tossup:
+    start:
+      - {title: "Stellar classification", source: britannica, url: "https://www.britannica.com/science/stellar-classification"}
+    deeper:
+      - {title: "Star Classification", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/23.3/primary/lesson/star-classification-ms-es/"}
+    wikipedia:
+      - {title: "Stellar classification", url: "https://en.wikipedia.org/wiki/Stellar_classification"}
+      - {title: "Balmer series", url: "https://en.wikipedia.org/wiki/Balmer_series"}
+    fit: partial
+    note: "Britannica's stellar classification article explains how hydrogen (Balmer) lines peak in A stars and weaken in cooler G stars. It's hard reading."
+  ms-set11-ms-4a-q20-bonus:
+    start:
+      - {title: "Interstellar medium", source: britannica, url: "https://www.britannica.com/science/interstellar-medium"}
+    deeper: []
+    wikipedia:
+      - {title: "Interstellar medium", url: "https://en.wikipedia.org/wiki/Interstellar_medium"}
+    fit: partial
+    note: "Britannica's article covers the parts of the interstellar medium, including the hot, thin coronal gas. It's hard reading."
+  ms-set11-ms-4a-q21-tossup:
+    start:
+      - {title: "Cytoplasm and Cytoskeleton", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/2.5/primary/lesson/cytoplasm-and-cytoskeletons-bio/"}
+    deeper: []
+    wikipedia:
+      - {title: "Cytoskeleton", url: "https://en.wikipedia.org/wiki/Cytoskeleton"}
+    fit: strong
+    note: "The lesson teaches the cytoskeleton, built from microtubules and microfilaments."
+  ms-set11-ms-4a-q21-bonus:
+    start:
+      - {title: "Photosynthesis", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/6.14/primary/lesson/photosynthesis-reactions-ms-ps/"}
+      - {title: "Photosynthesis", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/2.13/primary/lesson/photosynthesis-ms-ls/"}
+    deeper: []
+    wikipedia:
+      - {title: "Photosynthesis", url: "https://en.wikipedia.org/wiki/Photosynthesis"}
+    fit: strong
+    note: "The photosynthesis lessons teach the balanced equation: 6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂."
+  ms-set11-ms-4a-q22-tossup:
+    start:
+      - {title: "Find angles in triangles (practice)", source: khan, url: "https://www.khanacademy.org/math/cc-eighth-grade-math/cc-8th-geometry/cc-8th-triangle-angles/e/triangle_angles_1"}
+    deeper: []
+    wikipedia:
+      - {title: "Sum of angles of a triangle", url: "https://en.wikipedia.org/wiki/Sum_of_angles_of_a_triangle"}
+    fit: strong
+    note: "Khan's practice teaches that a triangle's angles add to 180 degrees."
+  ms-set11-ms-4a-q22-bonus:
+    start:
+      - {title: "Probabilities of compound events (practice)", source: khan, url: "https://www.khanacademy.org/math/cc-seventh-grade-math/cc-7th-probability-statistics/cc-7th-compound-events/e/compound-events"}
+    deeper: []
+    wikipedia:
+      - {title: "Dice", url: "https://en.wikipedia.org/wiki/Dice"}
+    fit: good
+    note: "Khan's practice teaches probability with two events. Students list the 36 dice outcomes and find the 6 with a prime product (a 1 and a prime)."
+  ms-set11-ms-4a-q23-tossup:
+    start:
+      - {title: "Star Formation", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/23.4/primary/lesson/star-formation-ms-es/"}
+      - {title: "Formation of the Sun and Planets", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/16.1/primary/lesson/formation-of-the-sun-and-planets-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Accretion (astrophysics)", url: "https://en.wikipedia.org/wiki/Accretion_(astrophysics)"}
+    fit: strong
+    note: "The star formation lesson teaches how gas and dust collapse and pull in more material to form stars."
+  ms-set11-ms-4a-q23-bonus:
+    start:
+      - {title: "Intrusive and Extrusive Igneous Rocks", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/4.8/primary/lesson/intrusive-and-extrusive-igneous-rocks-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Extrusive rock", url: "https://en.wikipedia.org/wiki/Extrusive_rock"}
+    fit: strong
+    note: "The lesson teaches that extrusive rocks like obsidian, pumice and rhyolite cool quickly from lava."
+  # Round 5
+  ms-set11-ms-5a-q01-tossup:
+    start:
+      - {title: "Humoral Response", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/13.48/primary/lesson/humoral-immune-response-bio/"}
+      - {title: "Humoral Response", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/11.62/primary/lesson/b-and-t-cell-response-ms-ls/"}
+    deeper: []
+    wikipedia:
+      - {title: "Antibody", url: "https://en.wikipedia.org/wiki/Antibody"}
+    fit: good
+    note: "The humoral response lesson teaches antibodies, which are proteins (also called immunoglobulins)."
+  ms-set11-ms-5a-q01-bonus:
+    start:
+      - {title: "Prokaryotic and Eukaryotic Cells", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/2.4/primary/lesson/prokaryotic-and-eukaryotic-cells-ms-ls/"}
+      - {title: "Ribosomes and Mitochondria", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/2.7/primary/lesson/ribosomes-and-mitochondria-bio/"}
+    deeper: []
+    wikipedia:
+      - {title: "Mitochondria", url: "https://en.wikipedia.org/wiki/Mitochondria"}
+    fit: strong
+    note: "The lesson teaches that eukaryotic cells have membrane-bound organelles like mitochondria, which prokaryotes lack."
+  ms-set11-ms-5a-q02-tossup:
+    start:
+      - {title: "Sources of energy", source: eia, url: "https://www.eia.gov/energyexplained/what-is-energy/sources-of-energy.php"}
+    deeper: []
+    wikipedia:
+      - {title: "Primary energy", url: "https://en.wikipedia.org/wiki/Primary_energy"}
+    fit: good
+    note: "EIA explains primary sources (coal, sun, wind) and secondary sources like electricity, which are made from them."
+  ms-set11-ms-5a-q02-bonus:
+    start:
+      - {title: "Where greenhouse gases come from", source: eia, url: "https://www.eia.gov/energyexplained/energy-and-the-environment/where-greenhouse-gases-come-from.php"}
+    deeper:
+      - {title: "Global Warming", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/6.30/primary/lesson/global-climate-change-bio/"}
+    wikipedia:
+      - {title: "Greenhouse gas emissions", url: "https://en.wikipedia.org/wiki/Greenhouse_gas_emissions"}
+    fit: strong
+    note: "EIA explains that burning fossil fuels is the main source of carbon dioxide emissions."
+  ms-set11-ms-5a-q03-tossup:
+    start:
+      - {title: "Star Formation", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/23.4/primary/lesson/star-formation-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Bok globule", url: "https://en.wikipedia.org/wiki/Bok_globule"}
+      - {title: "Orion Nebula", url: "https://en.wikipedia.org/wiki/Orion_Nebula"}
+    fit: good
+    note: "The star formation lesson teaches that stars form in dense clouds of gas and dust in nebulas. Bok globules are small dark clouds of this kind."
+  ms-set11-ms-5a-q03-bonus:
+    start: []
+    deeper: []
+    wikipedia:
+      - {title: "Endorheic basin", url: "https://en.wikipedia.org/wiki/Endorheic_basin"}
+    fit: partial
+    note: "No lesson covers endorheic lakes. Wikipedia explains lakes with no outlet that become salty, like the Great Salt Lake."
+  ms-set11-ms-5a-q04-tossup:
+    start:
+      - {title: "Multiplying and dividing by powers of 10 (video)", source: khan, url: "https://www.khanacademy.org/math/cc-fifth-grade-math/powers-of-ten/imp-multiplying-and-dividing-with-powers-of-10/v/multiplying-and-dividing-by-powers-of-10"}
+    deeper: []
+    wikipedia: []
+    fit: good
+    note: "Khan's video teaches multiplying with powers of 10: 2 × 3 × 1 = 6, followed by the six zeros."
+  ms-set11-ms-5a-q04-bonus:
+    start:
+      - {title: "Vertex & axis of symmetry of a parabola (video)", source: khan, url: "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:quadratic-functions-equations/x2f8bb11595b61c86:quadratic-forms-features/v/quadratic-functions-2"}
+    deeper: []
+    wikipedia:
+      - {title: "Parabola", url: "https://en.wikipedia.org/wiki/Parabola"}
+    fit: good
+    note: "Khan's video teaches the axis of symmetry of a parabola. This parabola opens sideways, so the axis is y = −b/2a = −4."
+  ms-set11-ms-5a-q05-tossup:
+    start:
+      - {title: "Work", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/13.1/primary/lesson/work-ms-ps/"}
+      - {title: "Work", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-physics-flexbook-2.0/section/7.1/primary/lesson/work-phys/"}
+    deeper: []
+    wikipedia:
+      - {title: "Work (physics)", url: "https://en.wikipedia.org/wiki/Work_(physics)"}
+    fit: strong
+    note: "The work lessons teach that work needs the object to move. Holding a weight still does no work, however tiring."
+  ms-set11-ms-5a-q05-bonus:
+    start:
+      - {title: "Fundamental Particles", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/3.6/primary/lesson/fundamental-particles-ms-ps/"}
+    deeper:
+      - {title: "The Higgs boson", source: cern, url: "https://home.cern/science/physics/higgs-boson"}
+    wikipedia:
+      - {title: "Large Hadron Collider", url: "https://en.wikipedia.org/wiki/Large_Hadron_Collider"}
+      - {title: "Higgs boson", url: "https://en.wikipedia.org/wiki/Higgs_boson"}
+    fit: good
+    note: "CK-12's lesson covers fundamental particles, including the Higgs boson found at the Large Hadron Collider. CERN's page explains the discovery."
+  ms-set11-ms-5a-q06-tossup:
+    start:
+      - {title: "Prokaryotic and Eukaryotic Cells", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/2.4/primary/lesson/prokaryotic-and-eukaryotic-cells-ms-ls/"}
+    deeper: []
+    wikipedia:
+      - {title: "Prokaryote", url: "https://en.wikipedia.org/wiki/Prokaryote"}
+    fit: strong
+    note: "The lesson teaches that prokaryotes like bacteria have no nucleus, though they still have DNA, RNA and ribosomes."
+  ms-set11-ms-5a-q06-bonus:
+    start:
+      - {title: "Nucleic Acids", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/1.13/primary/lesson/nucleic-acids-bio/"}
+    deeper: []
+    wikipedia:
+      - {title: "Pyrimidine", url: "https://en.wikipedia.org/wiki/Pyrimidine"}
+    fit: partial
+    note: "CK-12's nucleic acids lesson teaches the bases in DNA and RNA. Wikipedia explains that cytosine, thymine and uracil are all pyrimidines."
+  ms-set11-ms-5a-q07-tossup:
+    start:
+      - {title: "Multiply binomials (practice)", source: khan, url: "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:quadratics-multiplying-factoring/x2f8bb11595b61c86:multiply-binomial/e/multiply-binomials-coefficient"}
+    deeper: []
+    wikipedia:
+      - {title: "Binomial (polynomial)", url: "https://en.wikipedia.org/wiki/Binomial_(polynomial)"}
+    fit: strong
+    note: "Khan's practice teaches multiplying two binomials."
+  ms-set11-ms-5a-q07-bonus:
+    start:
+      - {title: "Divide decimals by whole numbers (practice)", source: khan, url: "https://www.khanacademy.org/math/cc-fifth-grade-math/divide-decimals/imp-dividing-decimals/e/dividing-decimals-without-the-standard-algorithm-3"}
+    deeper: []
+    wikipedia: []
+    fit: good
+    note: "Khan's practice teaches dividing decimals. 471 ÷ 12.7 is about 37.1, so the player made 37 catches."
+  ms-set11-ms-5a-q08-tossup:
+    start:
+      - {title: "Biomass Energy", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/20.15/primary/lesson/energy-from-biomass-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Biofuel", url: "https://en.wikipedia.org/wiki/Biofuel"}
+    fit: good
+    note: "The biomass lesson teaches biofuels like ethanol made from corn. Wikipedia lists the main crops, which don't include wheat in the Americas."
+  ms-set11-ms-5a-q08-bonus:
+    start:
+      - {title: "Hydroelectric Power", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/20.12/primary/lesson/hydroelectric-power-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Hoover Dam", url: "https://en.wikipedia.org/wiki/Hoover_Dam"}
+      - {title: "Hydropower", url: "https://en.wikipedia.org/wiki/Hydropower"}
+    fit: strong
+    note: "The hydroelectric lesson teaches how dams like Hoover Dam use moving water to make electricity."
+  ms-set11-ms-5a-q09-tossup:
+    start:
+      - {title: "Organelles", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/2.7/primary/lesson/organelles-ms-ls/"}
+      - {title: "Cell Structure", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/2.8/primary/lesson/other-cell-organelles-bio/"}
+    deeper: []
+    wikipedia:
+      - {title: "Endoplasmic reticulum", url: "https://en.wikipedia.org/wiki/Endoplasmic_reticulum"}
+    fit: strong
+    note: "The organelle lessons teach that rough endoplasmic reticulum is studded with ribosomes."
+  ms-set11-ms-5a-q09-bonus:
+    start:
+      - {title: "Blood Vessels", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/11.24/primary/lesson/blood-vessels-ms-ls/"}
+    deeper:
+      - {title: "Circulatory System", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/13.26/primary/lesson/circulatory-system-bio/"}
+    wikipedia:
+      - {title: "Pulmonary artery", url: "https://en.wikipedia.org/wiki/Pulmonary_artery"}
+    fit: strong
+    note: "The blood vessels lesson teaches that the pulmonary arteries carry blood from the heart to the lungs."
+  ms-set11-ms-5a-q10-tossup:
+    start:
+      - {title: "Sedimentary Rock Classification", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/4.12/primary/lesson/sedimentary-rock-classification-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Limestone", url: "https://en.wikipedia.org/wiki/Limestone"}
+    fit: strong
+    note: "The sedimentary rocks lesson teaches that limestone forms from shells and skeletons of sea creatures."
+  ms-set11-ms-5a-q10-bonus:
+    start:
+      - {title: "Earthquakes", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/6.6/primary/lesson/earthquake-characteristics-ms-es/"}
+      - {title: "Locating Earthquake Epicenters", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/6.15/primary/lesson/locating-earthquake-epicenters-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Epicenter", url: "https://en.wikipedia.org/wiki/Epicenter"}
+    fit: strong
+    note: "The lesson teaches the epicenter, the point on the surface above an earthquake's focus."
+  ms-set11-ms-5a-q11-tossup:
+    start:
+      - {title: "Electromagnetic Spectrum", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/18.3/primary/lesson/electromagnetic-spectrum-ms-ps/"}
+      - {title: "Electromagnetic Spectrum", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-physics-flexbook-2.0/section/13.2/primary/lesson/electromagnetic-spectrum/"}
+    deeper: []
+    wikipedia:
+      - {title: "Electromagnetic spectrum", url: "https://en.wikipedia.org/wiki/Electromagnetic_spectrum"}
+    fit: strong
+    note: "The spectrum lessons teach that higher-frequency waves like ultraviolet carry more energy than visible light, microwaves or radio."
+  ms-set11-ms-5a-q11-bonus:
+    start:
+      - {title: "Ionic Bond", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/5.4/primary/lesson/ionic-bonding-ms-ps/"}
+      - {title: "Ionic Bond", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-chemistry-flexbook-2.0/section/8.6/primary/lesson/ionic-bonding-chem/"}
+    deeper: []
+    wikipedia:
+      - {title: "Ionic bonding", url: "https://en.wikipedia.org/wiki/Ionic_bonding"}
+    fit: strong
+    note: "The lesson teaches that ionic bonds form between a metal and a nonmetal, like magnesium and bromine."
+  ms-set11-ms-5a-q12-tossup:
+    start:
+      - {title: "Special right triangles review (article)", source: khan, url: "https://www.khanacademy.org/math/geometry/hs-geo-trig/hs-geo-special-right-triangles/a/special-right-triangles-review"}
+    deeper: []
+    wikipedia:
+      - {title: "Special right triangle", url: "https://en.wikipedia.org/wiki/Special_right_triangle"}
+    fit: strong
+    note: "Khan's review teaches 45-45-90 triangles: the hypotenuse is a leg times √2."
+  ms-set11-ms-5a-q12-bonus:
+    start:
+      - {title: "What is the better deal? (video)", source: khan, url: "https://www.khanacademy.org/math/7th-grade-math-eureka-squared-aligned/x314834f71a55c568:percent-and-applications-of-percent/x314834f71a55c568:what-is-the-best-deal/v/unit-pricing-to-figure-out-the-better-deal"}
+    deeper: []
+    wikipedia:
+      - {title: "Unit price", url: "https://en.wikipedia.org/wiki/Unit_price"}
+    fit: good
+    note: "Khan's video teaches using unit prices to find the better deal. Buy 2 get 1 free is a third off each item, the biggest discount here."
+  ms-set11-ms-5a-q13-tossup:
+    start:
+      - {title: "Intrusive and Extrusive Igneous Rocks", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/4.8/primary/lesson/intrusive-and-extrusive-igneous-rocks-ms-es/"}
+      - {title: "Igneous Rocks", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/4.7/primary/lesson/igneous-rocks-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Igneous rock", url: "https://en.wikipedia.org/wiki/Igneous_rock"}
+    fit: strong
+    note: "The igneous rocks lesson teaches that rocks formed from lava at volcanoes are extrusive igneous rocks."
+  ms-set11-ms-5a-q13-bonus:
+    start: []
+    deeper: []
+    wikipedia:
+      - {title: "Hyperbolic trajectory", url: "https://en.wikipedia.org/wiki/Hyperbolic_trajectory"}
+      - {title: "Escape velocity", url: "https://en.wikipedia.org/wiki/Escape_velocity"}
+    fit: partial
+    note: "No lesson teaches orbit shapes beyond ellipses. Wikipedia explains that a body moving faster than escape velocity follows a hyperbolic path and leaves the Solar System."
+  ms-set11-ms-5a-q14-tossup:
+    start:
+      - {title: "Isotope", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/3.10/primary/lesson/isotopes-ms-ps/"}
+      - {title: "Isotope", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-chemistry-flexbook-2.0/section/4.18/primary/lesson/isotopes-chem/"}
+    deeper: []
+    wikipedia:
+      - {title: "Carbon-13", url: "https://en.wikipedia.org/wiki/Carbon-13"}
+    fit: strong
+    note: "The isotope lessons teach naming isotopes by mass number: 6 protons + 7 neutrons is carbon-13."
+  ms-set11-ms-5a-q14-bonus:
+    start:
+      - {title: "Alpha Decay", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/8.5/primary/lesson/alpha-decay-ms-ps/"}
+    deeper: []
+    wikipedia:
+      - {title: "Alpha decay", url: "https://en.wikipedia.org/wiki/Alpha_decay"}
+    fit: strong
+    note: "The alpha decay lesson teaches that alpha decay lowers the mass number by 4: 260 − 4 = 256."
+  ms-set11-ms-5a-q15-tossup:
+    start:
+      - {title: "Mitosis", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/2.21/primary/lesson/mitosis-and-cytokinesis-ms-ls/"}
+    deeper: []
+    wikipedia:
+      - {title: "Heterochromatin", url: "https://en.wikipedia.org/wiki/Heterochromatin"}
+    fit: partial
+    note: "No lesson covers heterochromatin. The mitosis lesson teaches that DNA coils tightly into chromosomes during division, and Wikipedia explains heterochromatin."
+  ms-set11-ms-5a-q15-bonus:
+    start:
+      - {title: "Vascular Plants", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/7.6/primary/lesson/vascular-seedless-plants-ms-ls/"}
+      - {title: "Nonvascular Plants", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/7.5/primary/lesson/nonvascular-plants-ms-ls/"}
+    deeper: []
+    wikipedia:
+      - {title: "Bryophyte", url: "https://en.wikipedia.org/wiki/Bryophyte"}
+    fit: strong
+    note: "The lessons teach that ferns are seedless vascular plants, unlike mosses, liverworts and hornworts."
+  ms-set11-ms-5a-q16-tossup:
+    start:
+      - {title: "Order of operations (practice)", source: khan, url: "https://www.khanacademy.org/math/cc-sixth-grade-math/x0267d782:cc-6th-exponents-and-order-of-operations/x0267d782:more-on-order-of-operations/e/order_of_operations_2"}
+    deeper: []
+    wikipedia:
+      - {title: "Order of operations", url: "https://en.wikipedia.org/wiki/Order_of_operations"}
+    fit: strong
+    note: "Khan's practice teaches order of operations: multiply first, then subtract."
+  ms-set11-ms-5a-q16-bonus:
+    start:
+      - {title: "Evaluating exponent expressions with variables (video)", source: khan, url: "https://www.khanacademy.org/math/cc-sixth-grade-math/cc-6th-expressions-and-variables/cc-6th-substitution/v/evaluating-exponent-expressions-with-variables"}
+    deeper: []
+    wikipedia: []
+    fit: good
+    note: "Khan's video teaches evaluating expressions with exponents by substituting values: (8 − 12)³ = −64."
+  ms-set11-ms-5a-q17-tossup:
+    start:
+      - {title: "Mirrors", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/19.6/primary/lesson/mirrors-ms-ps/"}
+      - {title: "Plane Mirrors", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-physics-flexbook-2.0/section/14.4/primary/lesson/images-in-a-plane-mirror-phys/"}
+    deeper: []
+    wikipedia:
+      - {title: "Plane mirror", url: "https://en.wikipedia.org/wiki/Plane_mirror"}
+    fit: strong
+    note: "The lessons teach that a plane mirror makes a virtual, upright image."
+  ms-set11-ms-5a-q17-bonus:
+    start:
+      - {title: "15.2 The First Law of Thermodynamics and Some Simple Processes", source: openstax, url: "https://openstax.org/books/college-physics-2e/pages/15-2-the-first-law-of-thermodynamics-and-some-simple-processes"}
+    deeper: []
+    wikipedia:
+      - {title: "Adiabatic process", url: "https://en.wikipedia.org/wiki/Adiabatic_process"}
+    fit: partial
+    note: "No lesson covers adiabatic processes. OpenStax's free textbook section explains them alongside isobaric and other processes. It's high school physics."
+  ms-set11-ms-5a-q18-tossup:
+    start:
+      - {title: "Energy Conversion", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/14.5/primary/lesson/energy-conversion-ms-ps/"}
+    deeper: []
+    wikipedia:
+      - {title: "Kinetic energy", url: "https://en.wikipedia.org/wiki/Kinetic_energy"}
+    fit: strong
+    note: "The lesson teaches that potential energy turns into kinetic energy as an object moves downhill."
+  ms-set11-ms-5a-q18-bonus:
+    start:
+      - {title: "Types of Air Pollution", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/10.19/primary/lesson/types-of-air-pollution-ms-es/"}
+      - {title: "Causes Of Air Pollution", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/10.21/primary/lesson/causes-of-air-pollution-hs-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Health and environmental impact of the coal industry", url: "https://en.wikipedia.org/wiki/Health_and_environmental_impact_of_the_coal_industry"}
+    fit: good
+    note: "The air pollution lessons teach that burning coal releases mercury."
+  ms-set11-ms-5a-q19-tossup:
+    start:
+      - {title: "Weight", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-physics-flexbook-2.0/section/3.1/primary/lesson/mass-versus-weight-phys/"}
+      - {title: "Weight", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/11.5/primary/lesson/mass-vs-weight-ms-ps/"}
+    deeper: []
+    wikipedia:
+      - {title: "Mass versus weight", url: "https://en.wikipedia.org/wiki/Mass_versus_weight"}
+    fit: strong
+    note: "The physics lesson teaches that mass stays the same everywhere, while weight changes with gravity."
+  ms-set11-ms-5a-q19-bonus:
+    start:
+      - {title: "Strong and Weak Bases and Base Ionization Constant (Kb)", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-chemistry-flexbook-2.0/section/21.13/primary/lesson/strong-and-weak-bases-and-base-ionization-constant-kb-chem/"}
+    deeper: []
+    wikipedia:
+      - {title: "Potassium acetate", url: "https://en.wikipedia.org/wiki/Potassium_acetate"}
+    fit: good
+    note: "The chemistry lesson teaches weak bases. Potassium acetate is the salt of a weak acid, so it acts as a weak base."
+  ms-set11-ms-5a-q20-tossup:
+    start:
+      - {title: "Earth's Mantle", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/3.16/primary/lesson/earths-mantle-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Peridotite", url: "https://en.wikipedia.org/wiki/Peridotite"}
+    fit: strong
+    note: "The mantle lesson teaches that the upper mantle is mostly peridotite."
+  ms-set11-ms-5a-q20-bonus:
+    start:
+      - {title: "Neptune", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/22.16/primary/lesson/neptune-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Triton (moon)", url: "https://en.wikipedia.org/wiki/Triton_(moon)"}
+    fit: good
+    note: "CK-12's Neptune lesson covers its moon Triton. Wikipedia explains its thin, very cold atmosphere."
+  ms-set11-ms-5a-q21-tossup:
+    start:
+      - {title: "Organelles", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/2.7/primary/lesson/organelles-ms-ls/"}
+      - {title: "Cell Structure", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/2.8/primary/lesson/other-cell-organelles-bio/"}
+    deeper: []
+    wikipedia:
+      - {title: "Lysosome", url: "https://en.wikipedia.org/wiki/Lysosome"}
+    fit: strong
+    note: "The organelle lessons teach that lysosomes are sacs of digestive enzymes."
+  ms-set11-ms-5a-q21-bonus:
+    start:
+      - {title: "Translation", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/3.9/primary/lesson/translation-of-rna-to-protein-ms-ls/"}
+      - {title: "Genetic Code", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/4.6/primary/lesson/genetic-code-bio/"}
+    deeper: []
+    wikipedia:
+      - {title: "Genetic code", url: "https://en.wikipedia.org/wiki/Genetic_code"}
+    fit: strong
+    note: "The lessons teach that each amino acid is coded by a three-base codon, plus a stop codon: 21 × 3 = 63."
+  ms-set11-ms-5a-q22-tossup:
+    start:
+      - {title: "Star Power", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/23.2/primary/lesson/star-power-ms-es/"}
+      - {title: "Nuclear Fusion", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/8.11/primary/lesson/nuclear-fusion-ms-ps/"}
+    deeper: []
+    wikipedia:
+      - {title: "Proton–proton chain", url: "https://en.wikipedia.org/wiki/Proton%E2%80%93proton_chain"}
+    fit: strong
+    note: "The lessons teach that the Sun makes energy by fusing hydrogen into helium in its core."
+  ms-set11-ms-5a-q22-bonus:
+    start:
+      - {title: "Sedimentary Rock Classification", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/4.12/primary/lesson/sedimentary-rock-classification-ms-es/"}
+      - {title: "Lithification of Sedimentary Rocks", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/4.11/primary/lesson/lithification-of-sedimentary-rocks-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Limestone", url: "https://en.wikipedia.org/wiki/Limestone"}
+    fit: good
+    note: "The sedimentary rock lesson teaches chemical sedimentary rocks, including limestone."
+  ms-set11-ms-5a-q23-tossup:
+    start:
+      - {title: "Intro to inverse functions (video)", source: khan, url: "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:functions/x2f8bb11595b61c86:inverse-functions-intro/v/introduction-to-function-inverses"}
+    deeper: []
+    wikipedia:
+      - {title: "Inverse function", url: "https://en.wikipedia.org/wiki/Inverse_function"}
+    fit: strong
+    note: "Khan's video teaches inverse functions: if f(−3) = 5, then f⁻¹(5) = −3."
+  ms-set11-ms-5a-q23-bonus:
+    start:
+      - {title: "Counting faces and edges of 3D shapes (video)", source: khan, url: "https://www.khanacademy.org/math/cc-sixth-grade-math/cc-6th-geometry-topic/geometric-solids/v/counting-faces-and-edges-of-3d-shapes"}
+    deeper: []
+    wikipedia:
+      - {title: "Prism (geometry)", url: "https://en.wikipedia.org/wiki/Prism_(geometry)"}
+    fit: good
+    note: "Khan's video teaches counting faces, edges and vertices. A prism with 30 edges has 10-sided bases, so it has 20 vertices."
+  # Round 6
+  ms-set11-ms-6a-q01-tossup:
+    start:
+      - {title: "Cardiovascular System", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/11.21/primary/lesson/cardiovascular-system-ms-ls/"}
+      - {title: "Blood Vessels", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/11.24/primary/lesson/blood-vessels-ms-ls/"}
+    deeper: []
+    wikipedia:
+      - {title: "Vein", url: "https://en.wikipedia.org/wiki/Vein"}
+    fit: good
+    note: "The cardiovascular system lesson covers the heart's valves, and the blood vessels lesson teaches arteries and veins. Veins carry blood back at low pressure, so they also need valves to stop it flowing backward."
+  ms-set11-ms-6a-q01-bonus:
+    start:
+      - {title: "Evolution Evidence", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/4.5/primary/lesson/structural-evidence-for-evolution-ms-ls/"}
+    deeper: []
+    wikipedia:
+      - {title: "Homology (biology)", url: "https://en.wikipedia.org/wiki/Homology_(biology)"}
+    fit: strong
+    note: "The lesson teaches homologous structures, like the bones in a human hand and a cat's paw, which come from a shared ancestor."
+  ms-set11-ms-6a-q02-tossup:
+    start:
+      - {title: "Coal Power", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/20.6/primary/lesson/coal-power-ms-es/"}
+      - {title: "Fossil Fuel Formation", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/20.5/primary/lesson/fossil-fuel-formation-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Coal", url: "https://en.wikipedia.org/wiki/Coal"}
+    fit: strong
+    note: "The coal lesson teaches that coal formed from the remains of ancient swamp plants."
+  ms-set11-ms-6a-q02-bonus:
+    start:
+      - {title: "Electric Power and Electrical Energy Use", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/20.13/primary/lesson/electric-power-and-electrical-energy-use-ms-ps/"}
+    deeper: []
+    wikipedia:
+      - {title: "Units of energy", url: "https://en.wikipedia.org/wiki/Units_of_energy"}
+    fit: good
+    note: "The lesson teaches the kilowatt-hour as a unit of energy. Wikipedia explains the joule and Btu, and that horsepower measures power, not energy."
+  ms-set11-ms-6a-q03-tossup:
+    start:
+      - {title: "Mars", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/22.12/primary/lesson/mars-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Curiosity (rover)", url: "https://en.wikipedia.org/wiki/Curiosity_(rover)"}
+      - {title: "Gale (crater)", url: "https://en.wikipedia.org/wiki/Gale_(crater)"}
+    fit: good
+    note: "CK-12's Mars lesson covers the Curiosity rover. Wikipedia names its landing site, Gale Crater."
+  ms-set11-ms-6a-q03-bonus:
+    start: []
+    deeper: []
+    wikipedia:
+      - {title: "Derecho", url: "https://en.wikipedia.org/wiki/Derecho"}
+    fit: partial
+    note: "No lesson covers derechos. Wikipedia explains these long-lived straight-line windstorms."
+  ms-set11-ms-6a-q04-tossup:
+    start:
+      - {title: "Find angles in triangles (practice)", source: khan, url: "https://www.khanacademy.org/math/cc-eighth-grade-math/cc-8th-geometry/cc-8th-triangle-angles/e/triangle_angles_1"}
+    deeper: []
+    wikipedia:
+      - {title: "Sum of angles of a triangle", url: "https://en.wikipedia.org/wiki/Sum_of_angles_of_a_triangle"}
+    fit: strong
+    note: "Khan's practice teaches that the angles of a triangle add to 180 degrees: 180 − 90 − 52 = 38."
+  ms-set11-ms-6a-q04-bonus:
+    start: []
+    deeper: []
+    wikipedia:
+      - {title: "Senary", url: "https://en.wikipedia.org/wiki/Senary"}
+      - {title: "Positional notation", url: "https://en.wikipedia.org/wiki/Positional_notation"}
+    fit: partial
+    note: "No approved lesson covers other number bases. Wikipedia's senary article explains base six: 4 × 36 + 4 × 6 + 3 = 171."
+  ms-set11-ms-6a-q05-tossup:
+    start:
+      - {title: "Position vs. Time Graphs", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/9.5/primary/lesson/position-time-graphs-ms-ps/"}
+    deeper: []
+    wikipedia:
+      - {title: "Position (geometry)", url: "https://en.wikipedia.org/wiki/Position_(geometry)"}
+    fit: strong
+    note: "The lesson teaches that a straight line on a position-time graph means steady velocity, so acceleration is zero."
+  ms-set11-ms-6a-q05-bonus:
+    start:
+      - {title: "Elastic and Inelastic Collisions", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-physics-flexbook-2.0/section/6.4/primary/lesson/elastic-and-inelastic-collisions-phys/"}
+    deeper: []
+    wikipedia:
+      - {title: "Elastic collision", url: "https://en.wikipedia.org/wiki/Elastic_collision"}
+    fit: good
+    note: "The physics lesson teaches elastic collisions. When a heavier ball hits a lighter one, both move forward at different speeds."
+  ms-set11-ms-6a-q06-tossup:
+    start:
+      - {title: "Prokaryotic and Eukaryotic Cells", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/2.4/primary/lesson/prokaryotic-and-eukaryotic-cells-ms-ls/"}
+      - {title: "Ribosomes and Mitochondria", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/2.7/primary/lesson/ribosomes-and-mitochondria-bio/"}
+    deeper: []
+    wikipedia:
+      - {title: "Ribosome", url: "https://en.wikipedia.org/wiki/Ribosome"}
+    fit: strong
+    note: "The lesson teaches that ribosomes are found in all cells, while organelles like mitochondria and the Golgi are only in eukaryotes."
+  ms-set11-ms-6a-q06-bonus:
+    start:
+      - {title: "Diabetes", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/11.57/primary/lesson/diabetes-ms-ls/"}
+    deeper:
+      - {title: "Hormone", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/13.21/primary/lesson/hormones-bio/"}
+    wikipedia:
+      - {title: "Insulin", url: "https://en.wikipedia.org/wiki/Insulin"}
+    fit: strong
+    note: "The diabetes lesson teaches that the pancreas releases insulin so cells can take in sugar."
+  ms-set11-ms-6a-q07-tossup:
+    start:
+      - {title: "Hydropower explained", source: eia, url: "https://www.eia.gov/energyexplained/hydropower/"}
+    deeper: []
+    wikipedia:
+      - {title: "Hydroelectric power in the United States", url: "https://en.wikipedia.org/wiki/Hydroelectric_power_in_the_United_States"}
+    fit: partial
+    note: "EIA's hydropower page covers hydropower's share of U.S. renewable electricity. Wind has since passed hydropower, so today's numbers no longer match the answer."
+  ms-set11-ms-6a-q07-bonus:
+    start:
+      - {title: "Energy units and calculators explained", source: eia, url: "https://www.eia.gov/energyexplained/units-and-calculators/"}
+    deeper: []
+    wikipedia:
+      - {title: "Therm", url: "https://en.wikipedia.org/wiki/Therm"}
+    fit: good
+    note: "EIA's units page explains energy units, including the therm (100,000 Btu) used for natural gas."
+  ms-set11-ms-6a-q08-tossup:
+    start:
+      - {title: "Two-step equations (practice)", source: khan, url: "https://www.khanacademy.org/math/cc-seventh-grade-math/cc-7th-variables-expressions/cc-7th-2-step-equations-intro/e/linear_equations_2"}
+    deeper: []
+    wikipedia: []
+    fit: strong
+    note: "Khan's practice teaches solving two-step equations."
+  ms-set11-ms-6a-q08-bonus:
+    start:
+      - {title: "Distance formula (video)", source: khan, url: "https://www.khanacademy.org/math/cc-eighth-grade-math/cc-8th-geometry/pythagorean-distance/v/distance-formula"}
+    deeper: []
+    wikipedia:
+      - {title: "Euclidean distance", url: "https://en.wikipedia.org/wiki/Euclidean_distance"}
+    fit: strong
+    note: "Khan's video teaches the distance formula. Comparing squared distances shows (10, −9) is closest."
+  ms-set11-ms-6a-q09-tossup:
+    start:
+      - {title: "Skeletal System", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/11.6/primary/lesson/human-skeletal-system-ms-ls/"}
+    deeper: []
+    wikipedia:
+      - {title: "Cartilage", url: "https://en.wikipedia.org/wiki/Cartilage"}
+    fit: strong
+    note: "The skeletal system lesson teaches that cartilage covers the ends of bones at joints."
+  ms-set11-ms-6a-q09-bonus:
+    start:
+      - {title: "Fungi Classification", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/6.10/primary/lesson/fungi-classification-ms-ls/"}
+      - {title: "Fungi", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/8.8/primary/lesson/fungi-bio/"}
+    deeper: []
+    wikipedia:
+      - {title: "Fungus", url: "https://en.wikipedia.org/wiki/Fungus"}
+    fit: strong
+    note: "The fungi lessons teach that fungi have cell walls made of chitin but no chlorophyll."
+  ms-set11-ms-6a-q10-tossup:
+    start:
+      - {title: "Jupiter", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/22.13/primary/lesson/jupiter-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Ganymede (moon)", url: "https://en.wikipedia.org/wiki/Ganymede_(moon)"}
+    fit: good
+    note: "CK-12's Jupiter lesson introduces its moon Ganymede. Wikipedia notes it's the largest moon in the solar system."
+  ms-set11-ms-6a-q10-bonus:
+    start:
+      - {title: "Universe", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/23.12/primary/lesson/universe-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Edwin Hubble", url: "https://en.wikipedia.org/wiki/Edwin_Hubble"}
+    fit: strong
+    note: "The universe lesson teaches how Edwin Hubble showed that other galaxies exist beyond the Milky Way."
+  ms-set11-ms-6a-q11-tossup:
+    start:
+      - {title: "Gamma Rays", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/18.9/primary/lesson/gamma-rays-ms-ps/"}
+      - {title: "Gamma Decay", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/8.7/primary/lesson/gamma-decay-ms-ps/"}
+    deeper: []
+    wikipedia:
+      - {title: "Gamma ray", url: "https://en.wikipedia.org/wiki/Gamma_ray"}
+    fit: strong
+    note: "The lesson teaches that gamma rays are the highest-energy photons."
+  ms-set11-ms-6a-q11-bonus:
+    start:
+      - {title: "Physical Change", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/2.8/primary/lesson/physical-change-ms-ps/"}
+      - {title: "Chemical Change", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/2.9/primary/lesson/chemical-change-ms-ps/"}
+    deeper: []
+    wikipedia:
+      - {title: "Physical change", url: "https://en.wikipedia.org/wiki/Physical_change"}
+    fit: strong
+    note: "The physical change lesson teaches changes like boiling and cutting, which don't make new substances. The chemical change lesson shows why cooking, which makes new substances, is different."
+  ms-set11-ms-6a-q12-tossup:
+    start:
+      - {title: "Rounding whole numbers to nearest hundred (video)", source: khan, url: "https://www.khanacademy.org/math/cc-fourth-grade-math/imp-addition-and-subtraction-2/imp-rounding-whole-numbers/v/rounding-whole-numbers-1"}
+    deeper: []
+    wikipedia: []
+    fit: good
+    note: "Khan's video teaches rounding to the nearest hundred. 415 × 7 = 2,905, which rounds to 2,900."
+  ms-set11-ms-6a-q12-bonus:
+    start:
+      - {title: "Volume of prisms and pyramids (practice)", source: khan, url: "https://www.khanacademy.org/math/geometry/hs-geo-solids/xff63fac4:hs-geo-cavalieri-s-principle/e/volume-of-prisms-and-pyramids"}
+    deeper: []
+    wikipedia:
+      - {title: "Pyramid (geometry)", url: "https://en.wikipedia.org/wiki/Pyramid_(geometry)"}
+    fit: strong
+    note: "Khan's practice teaches the volume of a pyramid: one third of base area times height."
+  ms-set11-ms-6a-q13-tossup:
+    start:
+      - {title: "Atoll", source: britannica, url: "https://www.britannica.com/science/atoll"}
+    deeper:
+      - {title: "Ocean Ecosystems", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/18.9/primary/lesson/ocean-ecosystems-ms-es/"}
+    wikipedia:
+      - {title: "Atoll", url: "https://en.wikipedia.org/wiki/Atoll"}
+      - {title: "Lagoon", url: "https://en.wikipedia.org/wiki/Lagoon"}
+    fit: good
+    note: "Britannica defines atolls as rings of coral around a lagoon."
+  ms-set11-ms-6a-q13-bonus:
+    start:
+      - {title: "Formation of the Sun and Planets", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/16.1/primary/lesson/formation-of-the-sun-and-planets-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Protoplanet", url: "https://en.wikipedia.org/wiki/Protoplanet"}
+    fit: good
+    note: "The solar system formation lesson teaches how dust and rock clumped into larger bodies that grew into planets."
+  ms-set11-ms-6a-q14-tossup:
+    start:
+      - {title: "U.S. energy facts explained", source: eia, url: "https://www.eia.gov/energyexplained/us-energy-facts/"}
+    deeper: []
+    wikipedia:
+      - {title: "Energy in the United States", url: "https://en.wikipedia.org/wiki/Energy_in_the_United_States"}
+    fit: good
+    note: "EIA's energy facts show that fossil fuels and nuclear supply most U.S. energy, around 90 percent when this question was written."
+  ms-set11-ms-6a-q14-bonus:
+    start:
+      - {title: "Potential Energy", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/14.3/primary/lesson/potential-energy-ms-ps/"}
+      - {title: "Hydroelectric Power", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/20.12/primary/lesson/hydroelectric-power-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Gravitational energy", url: "https://en.wikipedia.org/wiki/Gravitational_energy"}
+    fit: strong
+    note: "The potential energy lesson teaches gravitational potential energy, like water stored high behind a dam."
+  ms-set11-ms-6a-q15-tossup:
+    start:
+      - {title: "Viruses", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-life-science-2.0/section/5.1/primary/lesson/viruses-ms-ls/"}
+    deeper: []
+    wikipedia:
+      - {title: "Prophage", url: "https://en.wikipedia.org/wiki/Prophage"}
+      - {title: "Lysogenic cycle", url: "https://en.wikipedia.org/wiki/Lysogenic_cycle"}
+    fit: partial
+    note: "CK-12's virus lesson introduces viruses that hide inside the host's DNA. Wikipedia explains the prophage."
+  ms-set11-ms-6a-q15-bonus:
+    start:
+      - {title: "Social Behavior", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/10.6/primary/lesson/social-behavior-of-animals-bio/"}
+    deeper: []
+    wikipedia:
+      - {title: "Chemoreceptor", url: "https://en.wikipedia.org/wiki/Chemoreceptor"}
+      - {title: "Pheromone", url: "https://en.wikipedia.org/wiki/Pheromone"}
+    fit: good
+    note: "The social behavior lesson teaches that animals communicate with chemicals called pheromones, sensed by smell."
+  ms-set11-ms-6a-q16-tossup:
+    start:
+      - {title: "Wheel and Axle", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/13.11/primary/lesson/wheel-and-axle-ms-ps/"}
+    deeper: []
+    wikipedia:
+      - {title: "Wheel and axle", url: "https://en.wikipedia.org/wiki/Wheel_and_axle"}
+    fit: strong
+    note: "The lesson teaches the mechanical advantage of a wheel and axle: wheel radius divided by axle radius."
+  ms-set11-ms-6a-q16-bonus:
+    start:
+      - {title: "Types of Friction", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/10.5/primary/lesson/types-of-friction-ms-ps/"}
+    deeper:
+      - {title: "Friction", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-physics-flexbook-2.0/section/3.2/primary/lesson/friction-phys/"}
+    wikipedia:
+      - {title: "Friction", url: "https://en.wikipedia.org/wiki/Friction"}
+    fit: strong
+    note: "The friction lesson teaches static friction, which acts on objects that aren't moving."
+  ms-set11-ms-6a-q17-tossup:
+    start:
+      - {title: "Reflecting points in the coordinate plane (practice)", source: khan, url: "https://www.khanacademy.org/math/6th-engage-ny/engage-6th-module-3/6th-module-3-topic-c/e/reflecting-points"}
+    deeper: []
+    wikipedia:
+      - {title: "Cartesian coordinate system", url: "https://en.wikipedia.org/wiki/Cartesian_coordinate_system"}
+    fit: strong
+    note: "Khan's practice teaches reflecting points across the axes. Reflecting (−4, −8) over the y-axis gives (4, −8), in the fourth quadrant."
+  ms-set11-ms-6a-q17-bonus:
+    start:
+      - {title: "Rational exponents (practice)", source: khan, url: "https://www.khanacademy.org/math/algebra2/x2ec2f6f830c9fb89:exp/x2ec2f6f830c9fb89:rational-exp/e/exponents_3"}
+    deeper: []
+    wikipedia:
+      - {title: "Exponentiation", url: "https://en.wikipedia.org/wiki/Exponentiation"}
+    fit: good
+    note: "Khan's practice teaches fractional exponents: 8^(2/3) = 4, so f(2/3) = −8."
+  ms-set11-ms-6a-q18-tossup:
+    start:
+      - {title: "Lever", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/13.10/primary/lesson/lever-ms-ps/"}
+      - {title: "Mechanical Advantage", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/13.6/primary/lesson/mechanical-advantage-ms-ps/"}
+    deeper: []
+    wikipedia:
+      - {title: "Lever", url: "https://en.wikipedia.org/wiki/Lever"}
+    fit: strong
+    note: "The lever lesson teaches mechanical advantage: here the lever multiplies the force 3 times."
+  ms-set11-ms-6a-q18-bonus:
+    start:
+      - {title: "Potential Energy", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/14.3/primary/lesson/potential-energy-ms-ps/"}
+      - {title: "Energy Conversion", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/14.5/primary/lesson/energy-conversion-ms-ps/"}
+    deeper: []
+    wikipedia:
+      - {title: "Potential energy", url: "https://en.wikipedia.org/wiki/Potential_energy"}
+    fit: strong
+    note: "The lesson teaches that potential energy is greatest at the highest point."
+  ms-set11-ms-6a-q19-tossup:
+    start:
+      - {title: "Sedimentary Rock Classification", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/4.12/primary/lesson/sedimentary-rock-classification-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Shale", url: "https://en.wikipedia.org/wiki/Shale"}
+    fit: strong
+    note: "The sedimentary rocks lesson teaches that shale forms from the smallest particles, clay."
+  ms-set11-ms-6a-q19-bonus:
+    start:
+      - {title: "Lithification of Sedimentary Rocks", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/4.11/primary/lesson/lithification-of-sedimentary-rocks-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Dry lake", url: "https://en.wikipedia.org/wiki/Dry_lake"}
+      - {title: "Evaporite", url: "https://en.wikipedia.org/wiki/Evaporite"}
+    fit: partial
+    note: "CK-12's lesson covers rock salt from evaporating water. Wikipedia explains playas, dry lake beds where salt is left behind."
+  ms-set11-ms-6a-q20-tossup:
+    start:
+      - {title: "Scientific notation examples (video)", source: khan, url: "https://www.khanacademy.org/math/cc-eighth-grade-math/cc-8th-numbers-operations/cc-8th-scientific-notation/v/scientific-notation"}
+    deeper: []
+    wikipedia:
+      - {title: "Scientific notation", url: "https://en.wikipedia.org/wiki/Scientific_notation"}
+    fit: strong
+    note: "Khan's video teaches writing numbers in scientific notation."
+  ms-set11-ms-6a-q20-bonus:
+    start:
+      - {title: "Inscribed angles (video)", source: khan, url: "https://www.khanacademy.org/math/geometry/hs-geo-circles/hs-geo-inscribed-angles/v/inscribed-angles-exercise-example"}
+    deeper: []
+    wikipedia:
+      - {title: "Inscribed angle", url: "https://en.wikipedia.org/wiki/Inscribed_angle"}
+    fit: good
+    note: "Khan's video teaches inscribed angles: the intercepted arc is twice the angle (70 degrees), so arc ABC is the rest of the circle, 290."
+  ms-set11-ms-6a-q21-tossup:
+    start:
+      - {title: "Ionic Bond", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/5.4/primary/lesson/ionic-bonding-ms-ps/"}
+      - {title: "Ionic Compound", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/5.5/primary/lesson/ionic-compounds-ms-ps/"}
+    deeper: []
+    wikipedia:
+      - {title: "Sodium chloride", url: "https://en.wikipedia.org/wiki/Sodium_chloride"}
+    fit: strong
+    note: "The lesson teaches that table salt, sodium chloride, is held together by ionic bonds."
+  ms-set11-ms-6a-q21-bonus:
+    start:
+      - {title: "X-rays", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-physical-science-flexbook-2.0/section/18.8/primary/lesson/x-rays-ms-ps/"}
+    deeper: []
+    wikipedia:
+      - {title: "Photon", url: "https://en.wikipedia.org/wiki/Photon"}
+    fit: partial
+    note: "CK-12's lesson teaches that x-rays are electromagnetic waves. Wikipedia explains that photons have no charge, so electric and magnetic fields don't bend them."
+  ms-set11-ms-6a-q22-tossup:
+    start:
+      - {title: "Proteins", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-chemistry-flexbook-2.0/section/26.6/primary/lesson/proteins-chem/"}
+    deeper: []
+    wikipedia:
+      - {title: "Protein structure", url: "https://en.wikipedia.org/wiki/Protein_structure"}
+    fit: good
+    note: "The chemistry lesson teaches the levels of protein structure. A single chain has primary, secondary and tertiary structure, but quaternary needs more than one chain."
+  ms-set11-ms-6a-q22-bonus:
+    start:
+      - {title: "Eukaryote Evolution", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/5.5/primary/lesson/evolution-of-eukaryotes-bio/"}
+    deeper:
+      - {title: "Protist Evolution", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-biology-flexbook-2.0/section/8.2/primary/lesson/protist-evolution-bio/"}
+    wikipedia:
+      - {title: "Symbiogenesis", url: "https://en.wikipedia.org/wiki/Symbiogenesis"}
+    fit: strong
+    note: "The lessons teach the endosymbiotic theory: mitochondria and chloroplasts were once free-living bacteria."
+  ms-set11-ms-6a-q23-tossup:
+    start:
+      - {title: "Star Formation", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/23.4/primary/lesson/star-formation-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Emission nebula", url: "https://en.wikipedia.org/wiki/Emission_nebula"}
+    fit: partial
+    note: "The star formation lesson teaches nebulas. Wikipedia explains emission nebulas, clouds of ionized gas that glow."
+  ms-set11-ms-6a-q23-bonus:
+    start:
+      - {title: "Springs and Geysers", source: ck12, url: "https://flexbooks.ck12.org/cbook/ck-12-middle-school-earth-science-flexbook-2.0/section/8.14/primary/lesson/springs-and-geysers-ms-es/"}
+    deeper: []
+    wikipedia:
+      - {title: "Artesian well", url: "https://en.wikipedia.org/wiki/Artesian_well"}
+    fit: good
+    note: "The springs and geysers lesson teaches artesian wells, where water trapped between layers rises on its own."
   # Round 7
   ms-set11-ms-7a-q01-tossup:
     start:

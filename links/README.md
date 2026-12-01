@@ -28,7 +28,7 @@ questions:
     note: "Why these links, and how well they teach it; review only, not published"
 ```
 
-- Every question listed needs at least one Start here link; rows hold at most three links, Wikipedia at most two, and a link can't appear twice.
+- Every question listed needs at least one Start here link, or only Wikipedia when no approved page teaches it (Go deeper needs a Start here link); rows hold at most three links, Wikipedia at most two, and a link can't appear twice.
 - Store the final address of each page (after redirects). QB-43 will recheck them monthly.
 
 ## How links are picked

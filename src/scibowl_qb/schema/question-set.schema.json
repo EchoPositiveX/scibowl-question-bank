@@ -147,7 +147,7 @@
       "required": ["start", "deeper", "wikipedia", "source", "reviewed"],
       "additionalProperties": false,
       "properties": {
-        "start": { "type": "array", "items": { "$ref": "#/$defs/link" }, "minItems": 1, "maxItems": 3 },
+        "start": { "type": "array", "items": { "$ref": "#/$defs/link" }, "maxItems": 3 },
         "deeper": { "type": "array", "items": { "$ref": "#/$defs/link" }, "maxItems": 3 },
         "wikipedia": {
           "type": "array", "maxItems": 2,

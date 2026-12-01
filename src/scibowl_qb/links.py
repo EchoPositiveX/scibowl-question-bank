@@ -16,7 +16,8 @@ and the hosts its links may point to. links/<level>/<set>.yaml gives questions o
         fit: good              # for review only, not published
         note: Why these links  # for review only, not published
 
-A question in the file needs at least one Start here link. A link to a host outside the approved
+A question in the file needs at least one Start here or Wikipedia link (a few questions have no
+teaching page, only Wikipedia). A link to a host outside the approved
 sources, an unknown source, or an ID that matches no question stops the parse. Questions not in a
 links file have no `links` field, and the website falls back to a search.
 """
@@ -159,8 +160,10 @@ def load_set(path: Path, sources: dict[str, Source]) -> SetLinks:
         if not isinstance(wiki, list) or len(wiki) > MAX_WIKIPEDIA:
             raise LinksError(f"{where}: wikipedia must be a list of at most {MAX_WIKIPEDIA} links")
         links["wikipedia"] = [_link(f"{where} wikipedia", i, sources, "wikipedia") for i in wiki]
-        if not links["start"]:
-            raise LinksError(f"{where}: needs at least one Start here link")
+        if not links["start"] and not links["wikipedia"]:
+            raise LinksError(f"{where}: needs at least one Start here or Wikipedia link")
+        if links["deeper"] and not links["start"]:
+            raise LinksError(f"{where}: has Go deeper links but no Start here link")
         urls = [link["url"] for row in links.values() for link in row]
         if len(set(urls)) != len(urls):
             raise LinksError(f"{where}: lists the same link twice")
