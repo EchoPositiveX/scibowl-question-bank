@@ -9,7 +9,7 @@ How this file works:
 
 ## Now
 
-- QB-42 Chosen article links: each question gets Start here links (the pages that most directly explain the answer, easiest first), Go deeper links (high school level or beyond the question) and one or two Wikipedia articles, picked by Claude from an approved source list and checked to open and match; stored in `links/<level>/<set>.yaml`, published as an optional `links` field; Set 11 first, reviewed by John (sample: https://claude.ai/artifact/Y4V1BbJ3ChkmN68GhtzhKy)
+(nothing right now)
 
 ## Later
 
@@ -18,6 +18,7 @@ How this file works:
 - QB-40 Study guide per topic, written by AI from that topic's questions (key ideas, most-asked answers, common mix-ups, worked methods for math), a pilot of two topics first, each batch reviewed by John
 - QB-41 Flashcard export per topic: a CSV of question and answer that imports into Anki or Quizlet, for studying away from the site
 
+- QB-44 Chosen links for the other middle school sets, one or two sets at a time, each reviewed by John before the next
 - QB-43 Monthly link check: a scheduled GitHub Action reopens every chosen link, updates redirected ones to their final address and flags broken ones for replacement in the next release
 
 ## Parked
@@ -27,6 +28,7 @@ How this file works:
 
 ## Done
 
+- QB-42 Chosen article links: `links/` format, validator and the optional `links` field; all 782 Set 11 questions have Start here, Go deeper and Wikipedia links (90 have only Wikipedia because no approved page teaches them), every link opened and checked
 - QB-12 AI topic tags on every question: all 16 middle school sets tagged with one or more of 66 topics, which give each question its 2022 subjects (#32 to #40), published in v1.1.0 and used by the website's Review by Topic (WEB-07)
 - QB-11 Topic list drafted with AI and edited by John: `tags/topics.yaml`, six subjects and 66 topics, done as part of QB-12
 - QB-17 Dropped (roadmap review 2026-11-30): near-duplicate detection isn't needed now
