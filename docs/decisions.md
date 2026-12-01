@@ -4,7 +4,8 @@ Newest first. Each entry: date, decision, and why if it isn't obvious.
 
 ## 2026-11-30: Roadmap review
 
-- John reviewed every Now and Later item. QB-12 and QB-11 were already done. QB-17, QB-18, QB-20, QB-03, QB-14 and QB-15 are dropped (reasons in the roadmap's Done list). QB-13 (high school) and QB-30 (smaller images) are parked.
+- John reviewed every Now and Later item. QB-12 and QB-11 were already done. QB-17, QB-18, QB-20, QB-03, QB-14, QB-15 and QB-33 are dropped (reasons in the roadmap's Done list). QB-13 (high school) and QB-30 (smaller images) are parked.
+- QB-16 is reworded: difficulty comes first from where a round sits in its set (early rounds are round robin, middle rounds early elimination, the last rounds championship). Positions are scaled by each set's round count, since sets have from 10 to 17 rounds.
 - New Later items: QB-39 (split the largest topics into subtopics), QB-40 (study guide per topic) and QB-41 (flashcard export per topic).
 - Study guides follow the tagging approach: written by Claude in a session with no API, a couple of topics at a time, every fact traceable to a question's answer, and John reviews each batch before the next.
 

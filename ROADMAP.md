@@ -13,8 +13,7 @@ How this file works:
 
 ## Later
 
-- QB-33 Publish the printed "(Solution: ...)" working as its own answer field (schema change) instead of only keeping it in answer.raw
-- QB-16 Difficulty estimates, first from tags, later from real usage
+- QB-16 Difficulty from the round: each round gets a stage from its place in its set (round robin, early elimination, championship), scaled by the set's own number of rounds (or read from round names) so sets with 10 and 17 rounds line up; later refined from real usage
 - QB-39 Split the 11 topics with 300+ questions into subtopics (about 4,200 questions re-tagged) and merge a few tiny ones (trigonometry into plane geometry, animal behavior into ecology, logic and sets into math misc, re-tag the 9 physics misc questions); analysis: https://claude.ai/artifact/GXL9Ej9qcKK8kML6uYUGU8
 - QB-40 Study guide per topic, written by AI from that topic's questions (key ideas, most-asked answers, common mix-ups, worked methods for math), a pilot of two topics first, each batch reviewed by John
 - QB-41 Flashcard export per topic: a CSV of question and answer that imports into Anki or Quizlet, for studying away from the site
@@ -33,6 +32,7 @@ How this file works:
 - QB-20 Dropped: the 50-question golden set (QB-05) is the test set, and the website loads real releases
 - QB-03 Dropped: a full text parse is under a minute with `--jobs`, so caching isn't needed
 - QB-14 Dropped: the transcription review page (QB-10, QB-34) did this job, no question is flagged, and problems now come in through the website's Report button
+- QB-33 Dropped: the printed (Solution: ...) working (177 answers) stays only in answer.raw; it lost its exponents in the PDF text, so each would need a reviewed transcription
 - QB-15 Dropped: printed ACCEPT answers are already published, and self-check has the student mark themselves
 - QB-38 Fixed six answer letters misprinted in the source packets (the answer's text is one choice, its letter another, e.g. set 01 Round 18 toss-up 7 "X) LAVA DOMES" is W); new `answer_choice_mismatch` content check stops a release if it happens again
 - QB-34 Review pages now carry KaTeX 0.16.47 (the website's version) with its script, styles and woff2 fonts inside the HTML, so math renders the same offline and in any viewer
