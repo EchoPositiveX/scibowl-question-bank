@@ -2,6 +2,12 @@
 
 Newest first. Each entry: date, decision, and why if it isn't obvious.
 
+## 2026-11-30: Roadmap review
+
+- John reviewed every Now and Later item. QB-12 and QB-11 were already done. QB-17, QB-18, QB-20, QB-03, QB-14 and QB-15 are dropped (reasons in the roadmap's Done list). QB-13 (high school) and QB-30 (smaller images) are parked.
+- New Later items: QB-39 (split the largest topics into subtopics), QB-40 (study guide per topic) and QB-41 (flashcard export per topic).
+- Study guides follow the tagging approach: written by Claude in a session with no API, a couple of topics at a time, every fact traceable to a question's answer, and John reviews each batch before the next.
+
 ## 2026-11-29: Misprinted answer letters (QB-38)
 
 - When the printed answer's text is exactly one of the choices but its letter is another (set 01 Round 18 toss-up 7 prints "X) LAVA DOMES" when lava domes is W), the text is trusted and the letter is fixed in `corrections.yaml`. All six found so far are typos in the DOE packets, and the science agrees with the text each time. `answer.raw` keeps the printed line.

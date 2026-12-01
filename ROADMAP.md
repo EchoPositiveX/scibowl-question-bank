@@ -9,28 +9,31 @@ How this file works:
 
 ## Now
 
-- QB-12 AI-tag questions, a set or two at a time with John's review. First goal: give every question one of the 2022 subjects (biology, chemistry, physics, earth and space, energy, math) in `tags.disciplines`, so older Life, Physical and General Science questions can be studied with the new grouping (website WEB-07)
+(nothing yet: pick the next items from Later)
 
 ## Later
 
-- QB-11 Draft a topic list (disciplines and sub-topics) with AI help, for John to edit, then tag sub-topics (QB-12's second step)
-- QB-20 Grow the sample file into the golden test set (feeds QB-05) and share it with the website for WEB-01
-- QB-03 Cache per-round results so a full run only re-parses PDFs that changed
 - QB-33 Publish the printed "(Solution: ...)" working as its own answer field (schema change) instead of only keeping it in answer.raw
-- QB-30 Smaller images: 150–200 dpi or palette PNGs would cut images.zip (331 MB) to well under half, which matters for hosting
-- QB-13 High school question sets
-- QB-14 Local review tool: question image next to rendered text, approve or fix with one click
-- QB-15 Accepted alternate answers, for self-check in study mode
 - QB-16 Difficulty estimates, first from tags, later from real usage
-- QB-17 Detect near-duplicate questions across sets
-- QB-18 Pronunciation hints for the moderator
+- QB-39 Split the 11 topics with 300+ questions into subtopics (about 4,200 questions re-tagged) and merge a few tiny ones (trigonometry into plane geometry, animal behavior into ecology, logic and sets into math misc, re-tag the 9 physics misc questions); analysis: https://claude.ai/artifact/GXL9Ej9qcKK8kML6uYUGU8
+- QB-40 Study guide per topic, written by AI from that topic's questions (key ideas, most-asked answers, common mix-ups, worked methods for math), a pilot of two topics first, each batch reviewed by John
+- QB-41 Flashcard export per topic: a CSV of question and answer that imports into Anki or Quizlet, for studying away from the site
 
 ## Parked
 
-(nothing yet)
+- QB-13 High school question sets
+- QB-30 Smaller images: 150–200 dpi or palette PNGs would cut images.zip (331 MB) to well under half; the site already copies only the images it shows and caches them, so this waits until hosting needs it
 
 ## Done
 
+- QB-12 AI topic tags on every question: all 16 middle school sets tagged with one or more of 66 topics, which give each question its 2022 subjects (#32 to #40), published in v1.1.0 and used by the website's Review by Topic (WEB-07)
+- QB-11 Topic list drafted with AI and edited by John: `tags/topics.yaml`, six subjects and 66 topics, done as part of QB-12
+- QB-17 Dropped (roadmap review 2026-11-30): near-duplicate detection isn't needed now
+- QB-18 Dropped: the packets' own pronunciation notes are already published; AI-written hints aren't worth the effort
+- QB-20 Dropped: the 50-question golden set (QB-05) is the test set, and the website loads real releases
+- QB-03 Dropped: a full text parse is under a minute with `--jobs`, so caching isn't needed
+- QB-14 Dropped: the transcription review page (QB-10, QB-34) did this job, no question is flagged, and problems now come in through the website's Report button
+- QB-15 Dropped: printed ACCEPT answers are already published, and self-check has the student mark themselves
 - QB-38 Fixed six answer letters misprinted in the source packets (the answer's text is one choice, its letter another, e.g. set 01 Round 18 toss-up 7 "X) LAVA DOMES" is W); new `answer_choice_mismatch` content check stops a release if it happens again
 - QB-34 Review pages now carry KaTeX 0.16.47 (the website's version) with its script, styles and woff2 fonts inside the HTML, so math renders the same offline and in any viewer
 - QB-25 Found the missing questions in sets 02–04: four had misprinted labels (no ")" after the number, "TOSS- UP" with a space) and now parse; the other two are set 3 Round 7C question 8, which the source omits
