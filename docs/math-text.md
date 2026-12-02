@@ -29,9 +29,9 @@ in its notes). The work is done when no question carries that note.
 | Batch | Kind | Status |
 |---|---|---|
 | 1 | Exponents and ion charges, written as Unicode superscripts (2³, 10⁻⁴, PO₄³⁻'s ³⁻) | Reviewed by John 2026-12-02: 334 of 370 match; the rest are below |
-| 2 | Math subscripts (log₃ 10) | Next |
-| 3 | Chemistry subscripts (H₂O): about 200 questions | |
-| 4 | Square roots, including roots drawn as lines | |
+| 2 | Math subscripts (log₃ 10, x₁) | Reviewed with batch 3 by John 2026-12-02: 235 of 259 match after one round of fixes; the rest are below |
+| 3 | Chemistry subscripts (H₂O, SO₄(aq)), reviewed together with batch 2 so both read the same way | Same review as batch 2 |
+| 4 | Square roots, including roots drawn as lines | Next |
 | 5 | Reaction arrows (Wingdings "à") and symbol codes | |
 | 6 | Fractions, pictures pasted into the text and other leftovers | |
 | 7 | Reviewed transcriptions that write powers as x^2 | |
@@ -40,6 +40,12 @@ Superscripts use the Unicode characters that exist (digits, + − = ( ), and mos
 letters). A raised run with no Unicode form, such as 5 raised to n/k (Set 8 Round 9 toss-up 21),
 leaves the question flagged. Ordinals after a number ("5th") stay plain text; after a letter
 ("the nᵗʰ term") they are superscripts like any other.
+
+Subscripts work the same way, with the characters that exist (digits, + − = ( ) and some
+lowercase letters). A state symbol after them stays plain, as chemistry writes it: SO₄(aq),
+H₂O(l). A lowered capital, such as P_T in Dalton's law or NOₓ printed with a capital X, has no
+Unicode form, so its question stays flagged. Two small numbers stacked one over the other are a
+fraction, not a subscript, and are left for batch 6.
 
 ## Marked wrong in batch 1, waiting for a later batch
 
@@ -81,3 +87,37 @@ until its batch fixes it.
 | `ms-set08-round-3-a-q21-bonus` | flagged | 6 fractions, pictures and leftovers | The answer wasn't updated |
 | `ms-set08-round-9-a-q15-bonus` | flagged | 6 fractions, pictures and leftovers | Lots of issues with this one |
 | `ms-set08-round-9-a-q21-tossup` | flagged | 6 fractions, pictures and leftovers | why does this need review as the flag? |
+
+## Marked wrong in batches 2 and 3, waiting for a later batch
+
+The subscripts in these are right, but something else in them isn't yet. Each shows its PDF
+image on the site (flagged) or its reviewed transcription (verified) until its batch fixes it.
+Four had no flag and are flagged in `corrections.yaml` until then. The stacked fractions (Sets 6
+and 7) are for a separate fractions pass, as John asked on 2026-12-02.
+
+| Question | Shown as | Batch | John's note |
+|---|---|---|---|
+| `ms-set01-m-round09-q19-bonus` | flagged | 5 arrows and symbol codes | This has a box instead of an arrow. The subscripts look good |
+| `ms-set01-m-round15-q20-tossup` | flagged | 5 arrows and symbol codes | This has a box instead of an arrow. The subscripts look good |
+| `ms-set01-m-round18-q15-bonus` | flagged | 5 arrows and symbol codes | This has a box instead of an arrow. The subscripts look good |
+| `ms-set02-sample-questions-r8-q01-tossup` | flagged | 5 arrows and symbol codes | Less than or equal to is wrong. The fix does improve, but only partially |
+| `ms-set03-round-13c-ms-q03-bonus` | flagged | 5 arrows and symbol codes | Fixes the subscript but not the arrow |
+| `ms-set03-round-13c-ms-q15-bonus` | flagged | 6 fractions, pictures and leftovers | Fixes subscript, but still issues with the rest |
+| `ms-set03-round-15c-ms-q01-tossup` | flagged | 5 arrows and symbol codes | Fixes the subscript but not the arrow |
+| `ms-set05-round1-q21-tossup` | flagged | 5 arrows and symbol codes | Fixes one issue, still has the box problem |
+| `ms-set05-round8-q20-bonus` | flagged | 4 square roots | Still has a square root issue |
+| `ms-set06-round10-q03-bonus` | flagged | 5 arrows and symbol codes | Fixes some but not the arrow |
+| `ms-set06-round12-q12-tossup` | flagged | 6 fractions, pictures and leftovers | fixes the minus, but teh function fraction is not shown correctly |
+| `ms-set06-round14-q05-bonus` | flagged | 5 arrows and symbol codes | subscripts are fixed, issues with arrows (one added, one dropped) |
+| `ms-set06-round16-q06-tossup` | flagged | 6 fractions, pictures and leftovers | Wrong, should just be a fraction |
+| `ms-set06-round16-q12-tossup` | verified (transcribed) | 7 transcriptions | Wrong, should just be a fraction |
+| `ms-set06-round2-q04-bonus` | flagged | 6 fractions, pictures and leftovers | This should be a fraction, 1/4, not a sub / superscript issue |
+| `ms-set06-round2-q10-tossup` | flagged | 6 fractions, pictures and leftovers | This should be a fraction, 1/6, not a sub / superscript issue |
+| `ms-set06-round7-q02-tossup` | flagged | 6 fractions, pictures and leftovers | I don't see the answer updated or some of the choices |
+| `ms-set06-round8-q21-bonus` | flagged | 5 arrows and symbol codes | Fixed the subscript, has an arrow issue |
+| `ms-set06-round9-q04-bonus` | verified (transcribed) | 7 transcriptions | This is not correct at all. Needs different parsing |
+| `ms-set07-ms-round-11-q19-bonus` | flagged | 6 fractions, pictures and leftovers | These are parsing the fractions wrong |
+| `ms-set07-ms-round-14-q15-tossup` | flagged | 6 fractions, pictures and leftovers | These are parsing the fraction wrong |
+| `ms-set07-ms-round-7-q09-tossup` | flagged | 5 arrows and symbol codes | Fixes sub script, still has an arrow issue |
+| `ms-set07-ms-round-8-q09-bonus` | flagged | 6 fractions, pictures and leftovers | The answer is totally wrong, the parenthesis are meesed up |
+| `ms-set08-round-10-a-q01-tossup` | flagged | 5 arrows and symbol codes | This has theta issues, but the subscripts are good |

@@ -8,6 +8,7 @@ Newest first. Each entry: date, decision, and why if it isn't obvious.
 - Fixed one kind of math at a time across all 16 sets rather than one set at a time, because each parser fix covers every set. QB-45 to QB-51 are folded into QB-52: a scan of every PDF found the same problems in Sets 6 to 16.
 - Every batch: parse old and new, diff every question, treat any change outside the kind being fixed as a bug, then John reviews only the changed questions beside their PDF images. Approved questions become regression tests. Each batch is released on its own.
 - Math the text can't show yet (drawn roots, pictures, symbol codes, equation-editor fractions) is flagged needs_review now, so the site shows the image until its batch lands. Details and the waiting list: `docs/math-text.md`.
+- Math and chemistry subscripts (batches 2 and 3) were fixed and reviewed together, so the same rule covers log₃, x₁, V₁/n₁ and H₂O. Stacked fractions are left for their own pass (John, 2026-12-02); until then they stay flagged.
 
 ## 2026-12-02: Answer keys that look wrong
 

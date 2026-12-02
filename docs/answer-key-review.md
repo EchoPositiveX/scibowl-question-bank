@@ -2,7 +2,7 @@
 
 Questions whose printed answer, or the question itself, looks wrong. We keep every question exactly as the source PDF prints it; this list is only for John to review and check against other sources. Nothing here changes the released data.
 
-**Running total: 160** (100 answers, 60 wording)
+**Running total: 161** (100 answers, 61 wording)
 
 ## How to add one
 
@@ -180,3 +180,4 @@ If John decides a key should change, the fix goes in `corrections.yaml` with a r
 | 158 | `ms-set01-m-round17-q06-bonus` | Set 1, Round 17, bonus 6 | Mass of a solvent with density "600 grams per milliliter" in a 3 × 4 × 10 cm container? | 72 | 600 g/mL is far too dense for a solvent (about 0.6 g/mL is realistic, which would give 72 grams); the key of 72 kg follows the printed number. Wording only. | #61 | Open |
 | 159 | `ms-set01-m-round17-q24-bonus` | Set 1, Round 17, bonus 24 | Radius of a sphere whose volume is 36π "centimeters"? | 3 | A volume should be in cubic centimeters, not centimeters. Wording only. | #61 | Open |
 | 160 | `ms-set01-m-round18-q21-bonus` | Set 1, Round 18, bonus 21 | Phase of an inferior planet at inferior conjunction? | CRESCENT | At inferior conjunction the planet's lit side faces away from Earth, so it is in its "new" phase; crescent is only the closest of the offered choices. Wording only. | #61 | Open |
+| 161 | `ms-set07-ms-round-7-q18-tossup` | Set 7, Round 7, toss-up 18 | Which is NOT required for photosynthesis? | Y) C₆H₁₂O₂ | Glucose is C₆H₁₂O₆, and choice Y and the answer both print C₆H₁₂O₂. Glucose is still the right answer (it is a product, not a requirement), but the formula is misprinted. Wording only. | QB-52 batches 2 and 3 | Open |

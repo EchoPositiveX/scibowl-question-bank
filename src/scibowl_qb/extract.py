@@ -23,7 +23,7 @@ import pdfplumber
 from PIL import Image
 
 from .corrections import Corrections, apply_extract_corrections
-from .marks import SUPERSCRIPTS, Mark, find_drawn, find_images, find_marks, is_plain_raised, marks_in, script_runs, to_superscript
+from .marks import SUBSCRIPTS, SUPERSCRIPTS, subscript_form, Mark, find_drawn, find_images, find_marks, is_plain_raised, marks_in, script_runs, to_superscript
 
 log = logging.getLogger(__name__)
 
@@ -129,6 +129,7 @@ def normalize_chars(chars: list[dict]) -> list[dict]:
     """
     out = [dict(c) for c in chars]
     _raise_superscripts(out)  # first, while subscripts are still below their line
+    _lower_subscripts(out)
     moved = None  # (last moved run's last char as it was, shift), to carry the shift on to "(l" + ")"
     i = 0
     while i < len(out):
@@ -183,6 +184,21 @@ def _raise_superscripts(chars: list[dict]) -> None:
                 c[key] = base[key]
 
 
+def _lower_subscripts(chars: list[dict]) -> None:
+    """Write small lowered characters as Unicode subscripts on their base's line, so "log3 10"
+    reads "log₃ 10" and "H2O" reads "H₂O" (QB-52 batches 2 and 3). A state symbol after them
+    stays plain ("SO₄(aq)"). Runs with no subscript form are left for the question to be flagged."""
+    for kind, run, base, _before in script_runs(chars):
+        form = subscript_form("".join(c["text"] for c in run)) if kind == "sub" else None
+        if form is None:
+            continue
+        letters = [c for c in run if c["text"].strip()]
+        for c, ch in zip(letters, form.replace(" ", "")):
+            c["text"] = ch
+            for key in ("top", "bottom", "doctop"):
+                c[key] = base[key]
+
+
 def group_words_into_lines(words: list[dict], y_tolerance: float = 3) -> list[dict]:
     """Group pdfplumber words into text lines with bounding boxes (same logic as the old parser)."""
     lines: list[dict] = []
@@ -200,8 +216,8 @@ def group_words_into_lines(words: list[dict], y_tolerance: float = 3) -> list[di
             parts.append(w["text"])
         text = re.sub(r"\s+", " ", "".join(parts)).strip()
         # "21)MATH" -> "21) MATH" for question numbers, but not inside math: "(4r-7)/3", "(PO4)³⁻"
-        text = re.sub(r"(?:^|(?<=\s))\*?(\d+)\)\s*", r"\1) ", text)
-        text = re.sub(f"\\s+(?=[{''.join(sorted(SUPERSCRIPTS))}])", "", text)
+        text = re.sub(r"(?:^|(?<=\s))\*?(\d+)\)\s*(?=[A-Za-z])", r"\1) ", text)
+        text = re.sub(f"\\s+(?=[{''.join(sorted(SUPERSCRIPTS | SUBSCRIPTS))}])", "", text)
         return {
             "text": text,
             "x0": min(w["x0"] for w in wlist),
