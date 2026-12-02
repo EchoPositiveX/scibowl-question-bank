@@ -15,6 +15,10 @@ This repo turns National Science Bowl PDFs into a clean, versioned question data
 
 Follow `docs/fixing-questions.md`: one-off fixes go in `corrections.yaml` with a reason, patterns get a parser fix, and every fixed issue gets a case in `tests/test_reported_issues.py`. Use `Fixes #N` in the PR.
 
+## Answer keys that look wrong
+
+When you find a question whose printed answer (or wording) looks wrong, add it to `docs/answer-key-review.md` and update the running total there, in the same PR, and mention it in the PR description. Keep the question as the PDF prints it; the list is for John's review only.
+
 ## Ground rules
 
 - Middle school only for now (`data/raw/ms`). High school is a later item.
