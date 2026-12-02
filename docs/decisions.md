@@ -2,6 +2,10 @@
 
 Newest first. Each entry: date, decision, and why if it isn't obvious.
 
+## 2026-12-02: Answer keys that look wrong
+
+- Questions whose printed answer or wording looks wrong stay exactly as the PDF prints them. Each one goes in `docs/answer-key-review.md`, a running list with a total, for John to review. Only if he decides a key should change does it get a `corrections.yaml` entry. Misprinted answer letters (2026-11-29) are still fixed directly.
+
 ## 2026-12-01: Chosen article links (QB-42, website WEB-92)
 
 - Each question can carry chosen links for the website's Look it up box, in three rows: **Start here** (one or two pages that most directly explain why the answer is right, at about a grade 10 reading level or easier; ties go to the page that teaches better, a lesson over a reference article, then the easier read), **Go deeper** (pages that go beyond the question, or good matches that are harder to read; only when they add something) and **Wikipedia** (one or two articles). Links are sorted by fit, not by source.
