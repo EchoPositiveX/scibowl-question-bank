@@ -2,7 +2,7 @@
 
 Questions whose printed answer, or the question itself, looks wrong. We keep every question exactly as the source PDF prints it; this list is only for John to review and check against other sources. Nothing here changes the released data.
 
-**Running total: 49** (28 answers, 21 wording)
+**Running total: 63** (39 answers, 24 wording)
 
 ## How to add one
 
@@ -69,3 +69,17 @@ If John decides a key should change, the fix goes in `corrections.yaml` with a r
 | 47 | `ms-set07-ms-round-14-q24-bonus` | Set 7, Round 14, bonus 24 | "In 1986, Lynn Margulis proposed the endosymbiont theory." Which is NOT evidence for it? | Y) PEPTIDOGLYCAN IN OUTER MEMBRANES | The answer is right, but Margulis proposed the theory in 1967. Wording only. | #55 | Open |
 | 48 | `ms-set07-ms-round-15-q16-bonus` | Set 7, Round 15, bonus 16 | Cylinder base circumference 7π, "volume is 98 pi units squared". Height? | 8 | The answer is right, but volume is in cubic units. Wording only. | #55 | Open |
 | 49 | `ms-set07-ms-round-15-q24-tossup` | Set 7, Round 15, toss-up 24 | What makes grasses "different from, and more successful than, flowering plants"? | W) CONTINUOUS GROWTH FROM THE BOTTOM | The answer is right, but grasses are flowering plants. Wording only. | #55 | Open |
+| 50 | `ms-set06-round4-q11-bonus` | Set 6, Round 4, bonus 11 | What plant hormone causes tree leaves to fall in the autumn? | ABSCISIC ACID | Ethylene. Despite its name, abscisic acid is not the main signal for leaf drop; ethylene (with falling auxin) triggers abscission. | #56 | Open |
+| 51 | `ms-set06-round6-q01-bonus` | Set 6, Round 6, bonus 1 | Bright spots 22° beside the Sun, "caused by the diffraction of light by ice crystals"? | PARHELION | The answer is right, but sun dogs come from refraction, not diffraction. Wording only. | #56 | Open |
+| 52 | `ms-set06-round9-q06-tossup` | Set 6, Round 9, toss-up 6 | Hydroelectric share of "the total energy consumed annually in the United States"? | X) 8% | Hydropower is about 6 to 8% of U.S. electricity but only about 2 to 3% of total energy, which is closer to W) 1%. The question likely meant electricity. | #56 | Open |
+| 53 | `ms-set06-round9-q23-bonus` | Set 6, Round 9, bonus 23 | Which is NOT a type of vascular tissue in plants? | W) SCLERENCHYMA | X) Parenchyma is not vascular tissue either (both are ground tissue), so two choices fit. | #56 | Open |
+| 54 | `ms-set06-round10-q08-tossup` | Set 6, Round 10, toss-up 8 | Which country "produces over 90% of its energy through geothermal resources"? | W) ICELAND | The intended choice, but geothermal heats about 90% of Iceland's homes and is only about a quarter of its electricity, well under 90% of its energy. Wording only. | #56 | Open |
+| 55 | `ms-set06-round11-q23-bonus` | Set 6, Round 11, bonus 23 | Which will NOT conduct electricity well in liquid form? | Y) CARBON TETRACHLORIDE | X) Titanium tetrachloride is also a covalent liquid that does not conduct, and molten aluminum chloride conducts poorly too, so more than one choice fits. | #56 | Open |
+| 56 | `ms-set06-round12-q22-tossup` | Set 6, Round 12, toss-up 22 | What planet in our solar system has retrograde rotation? | VENUS | Uranus also rotates retrograde (axial tilt about 98°), so it should be accepted. | #56 | Open |
+| 57 | `ms-set06-round13-q09-tossup` | Set 6, Round 13, toss-up 9 | Binary pulsars "can be best observed on Earth" through which radiation? | W) X-RAYS | Y) Radio waves. Pulsars, including the famous binary pulsar, are found and timed with radio telescopes, and X-rays do not reach the ground. | #56 | Open |
+| 58 | `ms-set06-round14-q14-tossup` | Set 6, Round 14, toss-up 14 | Which is used to focus sunlight to a specific point in solar panels? | W) HELIOSTATS | Heliostats are tracking mirrors that redirect sunlight; X) concave mirrors are what bring light to a focus, so they fit at least as well. | #56 | Open |
+| 59 | `ms-set06-round16-q01-bonus` | Set 6, Round 16, bonus 1 | Probability three dice sum to 4, "as a fraction in lowest terms"? | 3/216 | 1/72. 3/216 is not in lowest terms. | #56 | Open |
+| 60 | `ms-set06-round16-q10-bonus` | Set 6, Round 16, bonus 10 | What is the effect of a low pass filter on the output power of a circuit? | X) THE POWER IS HALVED | True only at the cutoff frequency (-3 dB); below it power passes, above it power drops further. Wording only. | #56 | Open |
+| 61 | `ms-set06-round16-q14-tossup` | Set 6, Round 16, toss-up 14 | Which vitamin is produced by bacteria in the human colon? | Z) K | Gut bacteria also make several B vitamins (biotin, B12, folate), so X) B fits too. | #56 | Open |
+| 62 | `ms-set06-round17-q08-tossup` | Set 6, Round 17, toss-up 8 | Dune "at right angles to the wind" with abundant sand, no vegetation and constant wind? | W) BARCHAN | X) Transverse. That description fits transverse dunes; barchans form where sand is scarce. | #56 | Open |
+| 63 | `ms-set06-round17-q24-bonus` | Set 6, Round 17, bonus 24 | For fixed a > 1, how many b give a^x + a^-x = b a unique real solution? | Y) INFINITELY MANY | X) Exactly one. a^x + a^-x has its minimum 2 at x = 0 and takes every larger value twice, so only b = 2 works (as toss-up 24 of the same round). | #56 | Open |
