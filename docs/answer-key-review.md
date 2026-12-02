@@ -2,7 +2,7 @@
 
 Questions whose printed answer, or the question itself, looks wrong. We keep every question exactly as the source PDF prints it; this list is only for John to review and check against other sources. Nothing here changes the released data.
 
-**Running total: 6** (5 answers, 1 wording)
+**Running total: 7** (6 answers, 1 wording)
 
 ## How to add one
 
@@ -26,3 +26,4 @@ If John decides a key should change, the fix goes in `corrections.yaml` with a r
 | 4 | `ms-set13-rr5-for-web-q24-tossup` | Set 13, RR5, toss-up 24 | The only blood vessel that carries oxygen-rich blood away from the heart? | PULMONARY VEIN | The pulmonary veins carry oxygen-rich blood to the heart. The answer fits if the question meant toward. | #47 | Open |
 | 5 | `ms-set14-2020-ms-rd16-q11-bonus` | Set 14, Round 16, bonus 11 | The smallest 5-digit number with 5 different digits that is divisible by 9? | 10,278 | 10,269. Its digits 1, 0, 2, 6, 9 are all different and add to 18. | #48 | Open |
 | 6 | `ms-set14-2020-ms-rd14-q21-tossup` | Set 14, Round 14, toss-up 21 | Thigmotropism... "This form of taxis" responds to which stimulus? | Y) TOUCH | The answer is right, but thigmotropism is a tropism, not a taxis. Wording only. | #48 | Open |
+| 7 | `ms-set16-2022-ms-8-q16-bonus` | Set 16, 2022-MS-8, bonus 16 | Which of solar flares, coronal mass ejections and the aurora borealis are caused by magnetic reconnection? | 1, 2 | Possibly all three. Reconnection in Earth's magnetotail is widely described as what triggers auroral substorms. | #51 | Open |
