@@ -14,6 +14,7 @@ See `ROADMAP.md` for what is planned.
 | `transcriptions/` | Text and LaTeX read from the images for questions the parser gets wrong (QB-10); see `transcriptions/README.md` |
 | `tests/` | Tests (`pytest`) |
 | `docs/decisions.md` | Decisions made so far |
+| `docs/answer-key-review.md` | Running list of answer keys that look wrong, kept as printed, for review |
 | `ROADMAP.md` | To-do and nice-to-have lists |
 | `CLAUDE.md` | How AI sessions should work in this repo |
 
