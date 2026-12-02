@@ -23,6 +23,7 @@ import pdfplumber
 from PIL import Image
 
 from .corrections import Corrections, apply_extract_corrections
+from .marks import Mark, find_drawn, find_marks, marks_in
 
 log = logging.getLogger(__name__)
 
@@ -97,6 +98,9 @@ class RawQuestion:
     # Where a fraction or root bar (a short rule with characters just above and below it) is printed:
     # "question" and/or "answer". Its text comes apart in the PDF, so the question needs review.
     stacked_fractions: list[str] = field(default_factory=list)
+    # Printed math that flat text can lose (superscripts, subscripts, roots, arrows, symbol codes),
+    # found from character positions and fonts, by part: {"question": [...], "answer": [...]}.
+    marks: dict[str, list[Mark]] = field(default_factory=dict)
 
     @property
     def round_number(self) -> int | None:
@@ -379,6 +383,7 @@ def extract_round(
             lines = group_words_into_lines(pdfplumber.utils.extract_words(normalize_chars(page.chars)))
             render = _PageImage(page, resolution)
             bars = find_fraction_bars(page)
+            page_marks = find_marks(page.chars) + find_drawn(page)
             i = 0
             while i < len(lines):
                 part = _is_header(lines[i]["text"])
@@ -517,6 +522,8 @@ def extract_round(
                     rq.stacked_fractions.append("question")
                 if abox and _has_bar(bars, abox):
                     rq.stacked_fractions.append("answer")
+                rq.marks["question"] = marks_in(page_marks, qbox.x0, qbox.y0, qbox.x1, q_end)
+                rq.marks["answer"] = marks_in(page_marks, entire.x0, abox.y0, entire.x1, abox.y1) if abox else []
 
                 if images_dir is not None:
                     base = f"{level}/{set_name}/{round_name}/q{rq.number:02d}-{rq.part}"
