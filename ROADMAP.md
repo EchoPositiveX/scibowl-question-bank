@@ -9,7 +9,7 @@ How this file works:
 
 ## Now
 
-- QB-44 Chosen links for the other middle school sets, one set at a time, each reviewed by John and released before the next (order: 12 to 16, then 10 down to 1); Sets 10 and 12 to 16 released (v1.3.0 to v1.6.0); Sets 9, 8, 7, 6 and 5 in review
+- QB-44 Chosen links for the other middle school sets, one set at a time, each reviewed by John and released before the next (order: 12 to 16, then 10 down to 1); Sets 10 and 12 to 16 released (v1.3.0 to v1.6.0); Sets 9, 8, 7, 6, 5 and 4 in review
 
 ## Later
 
@@ -21,6 +21,7 @@ How this file works:
 - QB-45 Fix garbled math in 17 questions (10 in Set 5, 7 in Set 8) where PDF extraction left "(cid:NNNN)" codes in place of symbols, for example Set 8 Round 6 bonus 2 and Round 9 bonus 15; restore the text with corrections or a font mapping fix
 - QB-46 Math questions whose equation text landed in the answer field (at least 21, mostly in sets 6 and 7, e.g. Set 7 Round 14 bonus 21 reads "x y and xy" with answer "16 – = 4 = 60,"; the PDF says x – y = 4 and xy = 60, answer 16); flag them needs_review so the site shows the image, then fix the parser or transcribe
 - QB-47 Square root signs lost in PDF extraction (at least 8 questions in Set 5, e.g. Round 5 bonus 12's answer reads "41" where the PDF means √41, and Round 8 bonus 1's reads "9 5" for 9√5); flag them needs_review so the site shows the image, then transcribe
+- QB-48 Garbled math in 16 Set 4 questions that are not flagged needs_review: lost roots, exponents, fractions and π (e.g. Round 13 toss-up 15's answer reads "5 , -5" for ±5√2), and three expressions that are images in the PDF (Round 2 toss-up 16, Round 8 bonus 11, Round 13 toss-up 18); flag them needs_review so the site shows the image, then transcribe
 - QB-43 Monthly link check: a scheduled GitHub Action reopens every chosen link, updates redirected ones to their final address and flags broken ones for replacement in the next release
 
 ## Parked
