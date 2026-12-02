@@ -80,6 +80,30 @@ questions:
       quality.notes: ["The x's and exponents are printed in a math font apart from the rest of the line, so the flat text loses where they go; see the image"]
     reason: "The PDF asks to factor x³ + 3x² – 4x – 12 (answer (x – 2)(x + 2)(x + 3)), but the x's are set apart from the rest, so the text reads 'x x x 3 2 / x x x + 3 – 4 – 12.' and '( - 2)( + 2)( + 3)'. Flagged until batch 6 (QB-52) fixes it. Found by John on 2026-12-02."
 
+  - id: ms-set02-sample-questions-r8-q01-tossup
+    set:
+      quality.flags: [needs_review]
+      quality.notes: ["The text shows the less-than-or-equal sign as '<'; see the image"]
+    reason: "The PDF prints 'numbers ≤ 10', which the text reads as 'numbers < 10'. Flagged until batch 5 (QB-52) fixes symbols. Found by John on 2026-12-02."
+
+  - id: ms-set06-round10-q03-bonus
+    set:
+      quality.flags: [needs_review]
+      quality.notes: ["The reaction arrow prints a little off the line, so the text puts it at the end; see the image"]
+    reason: "The PDF prints 2C₄H₁₀ + 13O₂ → 8CO₂ + 10H₂O, but the arrow sits off the text line and the text adds it after the question mark. Flagged until batch 5 (QB-52) fixes arrows. Found by John on 2026-12-02."
+
+  - id: ms-set06-round14-q05-bonus
+    set:
+      quality.flags: [needs_review]
+      quality.notes: ["The reaction arrow prints a little off the line, so the text puts it at the end; see the image"]
+    reason: "The PDF prints AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq), but the arrow sits off the text line and the text moves it after the note. Flagged until batch 5 (QB-52) fixes arrows. Found by John on 2026-12-02."
+
+  - id: ms-set07-ms-round-7-q09-tossup
+    set:
+      quality.flags: [needs_review]
+      quality.notes: ["The reaction arrow prints a little off the line, so the text puts it in choice W; see the image"]
+    reason: "The PDF prints N₂ + 3H₂ → 2NH₃ with the arrow off the text line, so the text reads '[yields]' in the question and adds '→' to choice W (Decomposition). Flagged until batch 5 (QB-52) fixes arrows. Found by John on 2026-12-02."
+
   # Answer letters misprinted in the source packets: the answer text names one
   # choice, but the letter in front of it is another. Found by the
   # answer_choice_mismatch content check (QB-38). The answer text is right in

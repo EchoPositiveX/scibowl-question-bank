@@ -736,6 +736,10 @@ questions:
   question: 'The radius of the Earth is approximately 6.4 x 10⁶ meters (read as: 6.4 times 10 to the sixth). Giving your answer in scientific notation with one significant digit, what is the surface area
     of Earth in square meters?'
   answer: 5 × 10¹⁴
+- id: ms-set04-round13-q15-bonus
+  pdf: ms/set04/Round13.pdf
+  question: 'Factor completely over the integers: 15y² - y – 6.'
+  answer: (5y + 3) (3y – 2)
 - id: ms-set04-round13-q15-tossup
   pdf: ms/set04/Round13.pdf
   question: 'Solve for x in simplest form: x² = 50.'
@@ -906,6 +910,17 @@ questions:
   pdf: ms/set05/Round14.pdf
   question: What is the oxidation state of tin in (NH₄)₂SnCl₆?
   answer: '+4'
+- id: ms-set05-round14-q12-tossup
+  pdf: ms/set05/Round14.pdf
+  question: Which of the following reactions is NOT an example of oxidation-reduction?
+  answer: 'W) CUSO₄(AQ) + 2NAOH(AQ) → CU(OH)₂(S) +NA₂SO₄(AQ)
+
+    [NOTE: AQ = AQUEOUS; S = SOLID; L = LIQUID]'
+  choices:
+    W: 'CuSO₄(aq) + 2NaOH(aq) → (read as: yields) Cu(OH)₂(s) +Na₂SO₄(aq)'
+    X: 3CuS(s) + 8HNO₃(aq) → 3CuSO₄(aq) + 8NO(g) + 4H₂O(l)
+    Y: Fe(s) + CuSO₄(aq) → FeSO₄(aq) + Cu(s)
+    Z: Cu(s) + HNO₃(aq) → Cu(NO₃)₂(aq) + NO₂(g)
 - id: ms-set05-round14-q16-tossup
   pdf: ms/set05/Round14.pdf
   question: What is the degree of the polynomial 6x²y + 3yx⁴ – 2x?
@@ -982,6 +997,13 @@ questions:
   pdf: ms/set05/Round3.pdf
   question: What is the oxidation state of chromium in K₂Cr₂O₇?
   answer: '+6'
+- id: ms-set05-round3-q13-bonus
+  pdf: ms/set05/Round3.pdf
+  question: Using proper chemical nomenclature and indicating the state of each substance, such as solid, liquid, aqueous, or gas, what is the balanced chemical equation for the reaction of solid potassium
+    with water?
+  answer: '2K(s) + 2H₂O(l) → 2KOH(aq) + H₂(g)
+
+    (NOTE: S = SOLID; L = LIQUID; AQ = AQUEOUS; G = GAS)'
 - id: ms-set05-round4-q14-tossup
   pdf: ms/set05/Round4.pdf
   question: How many lone pairs of electrons are in NH₃?
@@ -1235,6 +1257,10 @@ questions:
     X: Donates H⁺ that will be used to generate a proton gradient to drive the synthesis of ATP from ADP
     Y: Provides H⁺ to reduce NADPH to NADP⁺
     Z: Generates oxygen through hydrolysis
+- id: ms-set07-ms-round-7-q18-bonus
+  pdf: ms/set07/MS_Round-7.pdf
+  question: Suppose a chemical reaction occurs, and a reddish brown gas is released. Which of the following could possibly be this gas?
+  answer: X) BROMINE
 - id: ms-set07-ms-round-7-q18-tossup
   pdf: ms/set07/MS_Round-7.pdf
   question: Which of the following is NOT required for photosynthesis to occur?
