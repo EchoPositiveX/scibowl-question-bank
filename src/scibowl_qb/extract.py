@@ -23,7 +23,7 @@ import pdfplumber
 from PIL import Image
 
 from .corrections import Corrections, apply_extract_corrections
-from .marks import Mark, find_drawn, find_marks, marks_in
+from .marks import SUPERSCRIPTS, Mark, find_drawn, find_images, find_marks, is_plain_raised, marks_in, script_runs, to_superscript
 
 log = logging.getLogger(__name__)
 
@@ -101,6 +101,8 @@ class RawQuestion:
     # Printed math that flat text can lose (superscripts, subscripts, roots, arrows, symbol codes),
     # found from character positions and fonts, by part: {"question": [...], "answer": [...]}.
     marks: dict[str, list[Mark]] = field(default_factory=dict)
+    # Parts with raised text that has no Unicode superscript form (a raised "q"), so the text is flat.
+    unreadable_superscripts: list[str] = field(default_factory=list)
 
     @property
     def round_number(self) -> int | None:
@@ -126,6 +128,7 @@ def normalize_chars(chars: list[dict]) -> list[dict]:
       ("100oC"), and becomes "°".
     """
     out = [dict(c) for c in chars]
+    _raise_superscripts(out)  # first, while subscripts are still below their line
     moved = None  # (last moved run's last char as it was, shift), to carry the shift on to "(l" + ")"
     i = 0
     while i < len(out):
@@ -165,6 +168,21 @@ def normalize_chars(chars: list[dict]) -> list[dict]:
     return out
 
 
+def _raise_superscripts(chars: list[dict]) -> None:
+    """Write small raised characters as Unicode superscripts on their base's line, so 2³ reads
+    "2³" instead of "23" (QB-49 to QB-51). Ordinals ("5th") and degree "o" stay as they are, and
+    runs with no superscript form (a raised "q") are left for the question to be flagged."""
+    for kind, run, base, before in script_runs(chars):
+        if kind != "sup" or is_plain_raised("".join(c["text"] for c in run), before):
+            continue
+        if to_superscript("".join(c["text"] for c in run)) is None:
+            continue
+        for c in run:
+            c["text"] = to_superscript(c["text"])
+            for key in ("top", "bottom", "doctop"):
+                c[key] = base[key]
+
+
 def group_words_into_lines(words: list[dict], y_tolerance: float = 3) -> list[dict]:
     """Group pdfplumber words into text lines with bounding boxes (same logic as the old parser)."""
     lines: list[dict] = []
@@ -181,6 +199,7 @@ def group_words_into_lines(words: list[dict], y_tolerance: float = 3) -> list[di
                 parts.append(" ")
             parts.append(w["text"])
         text = re.sub(r"\s+", " ", "".join(parts)).strip()
+        text = re.sub(f"\\s+(?=[{''.join(sorted(SUPERSCRIPTS))}])", "", text)
         text = re.sub(r"\*?(\d+)\)\s*", r"\1) ", text)
         return {
             "text": text,
@@ -383,7 +402,7 @@ def extract_round(
             lines = group_words_into_lines(pdfplumber.utils.extract_words(normalize_chars(page.chars)))
             render = _PageImage(page, resolution)
             bars = find_fraction_bars(page)
-            page_marks = find_marks(page.chars) + find_drawn(page)
+            page_marks = find_marks(page.chars) + find_drawn(page) + find_images(page)
             i = 0
             while i < len(lines):
                 part = _is_header(lines[i]["text"])
@@ -524,6 +543,10 @@ def extract_round(
                     rq.stacked_fractions.append("answer")
                 rq.marks["question"] = marks_in(page_marks, qbox.x0, qbox.y0, qbox.x1, q_end)
                 rq.marks["answer"] = marks_in(page_marks, entire.x0, abox.y0, entire.x1, abox.y1) if abox else []
+                rq.unreadable_superscripts = [
+                    where for where, ms in rq.marks.items()
+                    if any(m.kind == "sup" and not is_plain_raised(m.text, m.before) and to_superscript(m.text) is None
+                           for m in ms)]
 
                 if images_dir is not None:
                     base = f"{level}/{set_name}/{round_name}/q{rq.number:02d}-{rq.part}"

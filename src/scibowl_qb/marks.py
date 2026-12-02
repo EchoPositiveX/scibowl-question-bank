@@ -50,43 +50,77 @@ def _center(c: dict) -> float:
     return (c["top"] + c["bottom"]) / 2
 
 
-def _base_for(chars: list[dict], i: int) -> dict | None:
-    """The nearest larger character on the same printed line, looking left first then right."""
-    c = chars[i]
-    for step in (-1, 1):
-        j = i + step
-        while 0 <= j < len(chars) and abs(j - i) <= 6:
-            nb = chars[j]
-            if abs(nb["x0"] - c["x0"]) > 40:
-                break
-            if (nb["text"].strip() and nb["size"] >= c["size"] * 1.2
-                    and nb["top"] - 6 <= c["top"] <= nb["bottom"] + 2):
-                return nb
-            j += step
-    return None
+def _bigger_beside(c: dict, nb: dict) -> bool:
+    return (bool(nb["text"].strip()) and nb["size"] >= c["size"] * 1.2
+            and nb["top"] - 6 <= c["top"] <= nb["bottom"] + 2)
+
+
+def _chain_end(chars: list[dict], i: int) -> int:
+    """Index after the run of same-size, same-height characters printed side by side from chars[i]."""
+    j = i + 1
+    while (j < len(chars) and abs(chars[j]["size"] - chars[i]["size"]) <= 0.1
+           and abs(chars[j]["top"] - chars[j - 1]["top"]) <= 1 and -1 <= chars[j]["x0"] - chars[j - 1]["x1"] <= 3):
+        j += 1
+    return j
+
+
+def script_runs(page_chars: list[dict]):
+    """Yield (kind, chars, base, before) for each run of small characters printed above ("sup")
+    or below ("sub") a larger character right beside them: after it (2³, H₂O) or before it (¹⁴C).
+    Characters merely near a larger one, like a stacked fraction under a choice letter, don't count.
+    The chars are the same dicts as in page_chars, so callers can change them."""
+    chars = [c for c in page_chars if c["text"] and c["text"] != " "]
+    i = 0
+    while i < len(chars):
+        j = _chain_end(chars, i)
+        run = chars[i:j]
+        first, last = run[0], run[-1]
+        base = None
+        if i > 0 and _bigger_beside(first, chars[i - 1]) and -1 <= first["x0"] - chars[i - 1]["x1"] <= 4:
+            base = chars[i - 1]
+        elif j < len(chars) and _bigger_beside(last, chars[j]) and -1 <= chars[j]["x0"] - last["x1"] <= 2:
+            base = chars[j]
+        if base is not None and first["size"] <= base["size"] * 0.85:
+            kind = None
+            if _center(first) < _center(base) - 1 and not set("".join(c["text"] for c in run)) <= _HARMLESS_RAISED:
+                kind = "sup"
+            elif _center(first) > _center(base) + 1:
+                kind = "sub"
+            if kind:
+                yield kind, run, base, "".join(x["text"] for x in chars[max(0, i - 3):i])
+        i = j
+
+
+# Superscript letters ordinals use ("5th", "1st"), and a raised "o" after a digit (a degree sign,
+# handled in extract.normalize_chars): plain text already reads right without them raised.
+ORDINALS = {"th", "st", "nd", "rd"}
+
+_SUP = dict(zip("0123456789+-−–=()nixyabcdefghjklmoprstuvwz",
+                "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁻⁻⁼⁽⁾ⁿⁱˣʸᵃᵇᶜᵈᵉᶠᵍʰʲᵏˡᵐᵒᵖʳˢᵗᵘᵛʷᶻ"))
+SUPERSCRIPTS = set(_SUP.values())
+
+
+def is_plain_raised(text: str, before: str) -> bool:
+    """A raised run that needs no superscript: an ordinal suffix or a degree "o"."""
+    return text.lower() in ORDINALS or (text in ("o", "O") and before[-1:].isdigit())
+
+
+def to_superscript(text: str) -> str | None:
+    """Text in Unicode superscript characters, or None if any character has none (q, A, ...)."""
+    text = text.replace(" ", "")
+    if not text or any(ch not in _SUP for ch in text):
+        return None
+    return "".join(_SUP[ch] for ch in text)
 
 
 def find_marks(page_chars: list[dict]) -> list[Mark]:
-    """Every mark on one page, in reading order of the characters."""
+    """Every mark on one page."""
     chars = [c for c in page_chars if c["text"] and c["text"] != " "]
     marks: list[Mark] = []
-    run: list[dict] = []
-    run_kind: str | None = None
-    run_before = ""
-
-    def flush():
-        nonlocal run, run_kind
-        if run:
-            marks.append(Mark(run_kind, "".join(c["text"] for c in run), run_before,
-                              min(c["x0"] for c in run), min(c["top"] for c in run),
-                              max(c["x1"] for c in run), max(c["bottom"] for c in run)))
-        run, run_kind = [], None
-
     for i, c in enumerate(chars):
         t = c["text"]
-        before = "".join(x["text"] for x in chars[max(0, i - 3):i])
         kind = None
-        if t.startswith("(cid:") or "�" in t or (_is_private(t) and not set(t) & _WINGDINGS_ARROWS):
+        if t.startswith("(cid:") or "\ufffd" in t or (_is_private(t) and not set(t) & _WINGDINGS_ARROWS):
             kind = "symbol"
         elif set(t) & _WINGDINGS_ARROWS and "Wingdings" in c.get("fontname", ""):
             kind = "arrow"
@@ -94,24 +128,13 @@ def find_marks(page_chars: list[dict]) -> list[Mark]:
             kind = "arrow"
         elif t == "√":
             kind = "root"
-        elif t.strip():
-            base = _base_for(chars, i)
-            if base is not None and c["size"] <= base["size"] * 0.85:
-                if _center(c) < _center(base) - 1 and t not in _HARMLESS_RAISED:
-                    kind = "sup"
-                elif _center(c) > _center(base) + 1:
-                    kind = "sub"
-        if kind in ("sup", "sub"):
-            if run and run_kind == kind and abs(run[-1]["top"] - c["top"]) <= 1 and -1 <= c["x0"] - run[-1]["x1"] <= 3:
-                run.append(c)
-                continue
-            flush()
-            run, run_kind, run_before = [c], kind, before
-            continue
-        flush()
         if kind:
+            before = "".join(x["text"] for x in chars[max(0, i - 3):i])
             marks.append(Mark(kind, t, before, c["x0"], c["top"], c["x1"], c["bottom"]))
-    flush()
+    for kind, run, _base, before in script_runs(chars):
+        marks.append(Mark(kind, "".join(c["text"] for c in run), before,
+                          min(c["x0"] for c in run), min(c["top"] for c in run),
+                          max(c["x1"] for c in run), max(c["bottom"] for c in run)))
     return marks
 
 
@@ -153,4 +176,19 @@ def find_drawn(page) -> list[Mark]:
         before = "".join(c["text"] for c in chars if x0 - 20 <= c["x1"] <= x0 + 1
                          and abs(c["top"] - top) < 12)[-3:]
         marks.append(Mark("drawn", under, before, x0, top, x1, bottom))
+    return marks
+
+
+def find_images(page) -> list[Mark]:
+    """Pictures placed in the text, such as an equation pasted as an image (π, √150, 10⁷ in Set 4).
+    Text extraction can't see them at all, so the text just skips them."""
+    chars = [c for c in page.chars if c["text"].strip()]
+    marks = []
+    for im in page.images:
+        x0, top, x1, bottom = im["x0"], im["top"], im["x1"], im["bottom"]
+        if x1 - x0 > 400 or bottom - top > 200:
+            continue  # a full-width picture or diagram is not inline math
+        before = "".join(c["text"] for c in chars if x0 - 20 <= c["x1"] <= x0 + 1
+                         and abs(c["top"] - top) < 12)[-3:]
+        marks.append(Mark("image", "", before, x0, top, x1, bottom))
     return marks
