@@ -9,7 +9,7 @@ How this file works:
 
 ## Now
 
-- QB-44 Chosen links for the other middle school sets, one set at a time, each reviewed by John and released before the next (order: 12 to 16, then 10 down to 1); Sets 10 and 12 to 16 released (v1.3.0 to v1.6.0); Sets 9, 8, 7, 6, 5 and 4 in review
+- QB-44 Chosen links for the other middle school sets, one set at a time, each reviewed by John and released before the next (order: 12 to 16, then 10 down to 1); Sets 10 and 12 to 16 released (v1.3.0 to v1.6.0); Sets 9, 8, 7, 6, 5, 4 and 3 in review
 
 ## Later
 
@@ -22,6 +22,7 @@ How this file works:
 - QB-46 Math questions whose equation text landed in the answer field (at least 21, mostly in sets 6 and 7, e.g. Set 7 Round 14 bonus 21 reads "x y and xy" with answer "16 – = 4 = 60,"; the PDF says x – y = 4 and xy = 60, answer 16); flag them needs_review so the site shows the image, then fix the parser or transcribe
 - QB-47 Square root signs lost in PDF extraction (at least 8 questions in Set 5, e.g. Round 5 bonus 12's answer reads "41" where the PDF means √41, and Round 8 bonus 1's reads "9 5" for 9√5); flag them needs_review so the site shows the image, then transcribe
 - QB-48 Garbled math in 16 Set 4 questions that are not flagged needs_review: lost roots, exponents, fractions and π (e.g. Round 13 toss-up 15's answer reads "5 , -5" for ±5√2), and three expressions that are images in the PDF (Round 2 toss-up 16, Round 8 bonus 11, Round 13 toss-up 18); flag them needs_review so the site shows the image, then transcribe
+- QB-49 Lost exponents, roots, subscripts and reaction arrows in 29 Set 3 questions that are not flagged needs_review (e.g. Round 3 bonus 17 reads "3.14 and 93" for 3.14 × 9³, Round 9 toss-up 24 reads "log 2(x + 1)" for log 2^(x+1), and three equations show "à" for →); flag them needs_review so the site shows the image, or fix the parser's superscript handling for this set
 - QB-43 Monthly link check: a scheduled GitHub Action reopens every chosen link, updates redirected ones to their final address and flags broken ones for replacement in the next release
 
 ## Parked
