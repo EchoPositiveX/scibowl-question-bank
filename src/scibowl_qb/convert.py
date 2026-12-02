@@ -20,7 +20,7 @@ from __future__ import annotations
 import re
 
 from .extract import RawQuestion
-from .marks import is_plain_raised, squash, to_superscript
+from .marks import is_plain_raised, squash, subscript_form, to_superscript
 from .validate import SCHEMA_VERSION, slugify
 
 STYLE_PREFIX = re.compile(r"^\s*[–—-]?\s*(short answer|multiple choice)\s*:?\s*", re.IGNORECASE)
@@ -155,6 +155,11 @@ def _missing_marks(rq: RawQuestion, question_text: str, choices: dict | None, an
             if m.kind in UNREADABLE_KINDS or (m.kind == "arrow" and m.text != "→"):
                 # Drawn math (a root sign), a pasted picture or a symbol-font code: the text can't show it.
                 missing.append(f"{where}: {m.describe()}")
+                continue
+            if m.kind == "sub":
+                sub = subscript_form(m.text)
+                if sub is None or squash(sub) not in texts[where]:
+                    missing.append(f"{where}: {m.describe()}")
                 continue
             if m.kind != "sup" or is_plain_raised(m.text, m.before):
                 continue

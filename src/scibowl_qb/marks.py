@@ -107,6 +107,35 @@ _SUP = dict(zip("0123456789+-−–=()nixyabcdefghjklmoprstuvwz",
 SUPERSCRIPTS = set(_SUP.values())
 
 
+_SUB = dict(zip("0123456789+-−–=()aehijklmnoprstuvx",
+                "₀₁₂₃₄₅₆₇₈₉₊₋₋₋₌₍₎ₐₑₕᵢⱼₖₗₘₙₒₚᵣₛₜᵤᵥₓ"))
+SUBSCRIPTS = set(_SUB.values())
+
+
+def to_subscript(text: str) -> str | None:
+    """Text in Unicode subscript characters, or None if any character has none (q, A, ...)."""
+    text = text.replace(" ", "")
+    if not text or any(ch not in _SUB for ch in text):
+        return None
+    return "".join(_SUB[ch] for ch in text)
+
+
+_STATE = re.compile(r"\((aq|g|s|l)\)$", re.IGNORECASE)
+
+
+def subscript_form(text: str) -> str | None:
+    """How a lowered run reads as text: Unicode subscripts (H₂O, log₃, x₁), with a state symbol
+    left as plain text after them, as chemistry writes it (SO₄(aq)). None if any other character
+    has no subscript form (a lowered T or A), so the question is flagged instead."""
+    text = text.replace(" ", "")
+    state = _STATE.search(text)
+    head, tail = (text[:state.start()], state.group(0)) if state else (text, "")
+    if not head:
+        return tail or None
+    sub = to_subscript(head)
+    return None if sub is None else sub + tail
+
+
 def is_plain_raised(text: str, before: str) -> bool:
     """A raised run that needs no superscript: an ordinal suffix after a number ("5th") or a degree
     "o". After a letter, "th" is a superscript like any other ("the nᵗʰ term")."""
