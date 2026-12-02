@@ -160,9 +160,10 @@ def test_normalize_chars_subscripts_and_degree_sign():
            _char("o", 31.6, 99, 8, bottom=105), _char("C", 36.4, 100, 12)]
     assert "".join(c["text"] for c in normalize_chars(deg)) == "100°C"
 
-    # A small letter that is not raised, or not after a digit, is left alone.
+    # A raised "o" that is not after a digit is not a degree sign: it is a superscript like any
+    # other raised letter (QB-51).
     plain = [_char("x", 10, 100, 12), _char("o", 17.2, 99, 8, bottom=105)]
-    assert "".join(c["text"] for c in normalize_chars(plain)) == "xo"
+    assert "".join(c["text"] for c in normalize_chars(plain)) == "xᵒ"
 
 
 @pytest.mark.parametrize(

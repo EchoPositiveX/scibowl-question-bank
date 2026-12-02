@@ -2,6 +2,13 @@
 
 Newest first. Each entry: date, decision, and why if it isn't obvious.
 
+## 2026-12-02: Printed math in question text (QB-52)
+
+- Question text must read exactly as the PDF prints it. Exponents, charges and subscripts are written with Unicode superscript and subscript characters (2³, PO₄³⁻), not ^ or LaTeX, so plain text stays readable everywhere.
+- Fixed one kind of math at a time across all 16 sets rather than one set at a time, because each parser fix covers every set. QB-45 to QB-51 are folded into QB-52: a scan of every PDF found the same problems in Sets 6 to 16.
+- Every batch: parse old and new, diff every question, treat any change outside the kind being fixed as a bug, then John reviews only the changed questions beside their PDF images. Approved questions become regression tests. Each batch is released on its own.
+- Math the text can't show yet (drawn roots, pictures, symbol codes, equation-editor fractions) is flagged needs_review now, so the site shows the image until its batch lands. Details and the waiting list: `docs/math-text.md`.
+
 ## 2026-12-02: Answer keys that look wrong
 
 - Questions whose printed answer or wording looks wrong stay exactly as the PDF prints them. Each one goes in `docs/answer-key-review.md`, a running list with a total, for John to review. Only if he decides a key should change does it get a `corrections.yaml` entry. Misprinted answer letters (2026-11-29) are still fixed directly.

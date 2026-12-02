@@ -9,7 +9,7 @@ How this file works:
 
 ## Now
 
-- QB-44 Chosen links for the other middle school sets, one set at a time, each reviewed by John and released before the next (order: 12 to 16, then 10 down to 1); Sets 10 and 12 to 16 released (v1.3.0 to v1.6.0); Sets 9 to 1 in review
+- QB-52 Printed math reads exactly as the PDF prints it in all 16 sets, fixed one kind at a time across every set; each batch is reviewed by John next to the PDF images, becomes regression tests and is released: 1 exponents (done), 2 math subscripts (log₃), 3 chemistry subscripts (H₂O), 4 square roots, 5 reaction arrows and symbol codes, 6 fractions, pasted pictures and other leftovers, 7 the x^2 notation in reviewed transcriptions to x²; until its batch lands, every question with math the text can't show is flagged needs_review so the site shows its image (plan and open questions: `docs/math-text.md`)
 
 ## Later
 
@@ -18,13 +18,6 @@ How this file works:
 - QB-40 Study guide per topic, written by AI from that topic's questions (key ideas, most-asked answers, common mix-ups, worked methods for math), a pilot of two topics first, each batch reviewed by John
 - QB-41 Flashcard export per topic: a CSV of question and answer that imports into Anki or Quizlet, for studying away from the site
 
-- QB-45 Fix garbled math in 17 questions (10 in Set 5, 7 in Set 8) where PDF extraction left "(cid:NNNN)" codes in place of symbols, for example Set 8 Round 6 bonus 2 and Round 9 bonus 15; restore the text with corrections or a font mapping fix
-- QB-46 Math questions whose equation text landed in the answer field (at least 21, mostly in sets 6 and 7, e.g. Set 7 Round 14 bonus 21 reads "x y and xy" with answer "16 – = 4 = 60,"; the PDF says x – y = 4 and xy = 60, answer 16); flag them needs_review so the site shows the image, then fix the parser or transcribe
-- QB-47 Square root signs lost in PDF extraction (at least 8 questions in Set 5, e.g. Round 5 bonus 12's answer reads "41" where the PDF means √41, and Round 8 bonus 1's reads "9 5" for 9√5); flag them needs_review so the site shows the image, then transcribe
-- QB-48 Garbled math in 16 Set 4 questions that are not flagged needs_review: lost roots, exponents, fractions and π (e.g. Round 13 toss-up 15's answer reads "5 , -5" for ±5√2), and three expressions that are images in the PDF (Round 2 toss-up 16, Round 8 bonus 11, Round 13 toss-up 18); flag them needs_review so the site shows the image, then transcribe
-- QB-49 Lost exponents, roots, subscripts and reaction arrows in 29 Set 3 questions that are not flagged needs_review (e.g. Round 3 bonus 17 reads "3.14 and 93" for 3.14 × 9³, Round 9 toss-up 24 reads "log 2(x + 1)" for log 2^(x+1), and three equations show "à" for →); flag them needs_review so the site shows the image, or fix the parser's superscript handling for this set
-- QB-50 Lost exponents and roots in 12 Set 2 questions that are not flagged needs_review (e.g. Round 1 bonus 4 reads "105 divided by 103" for 10⁵ ÷ 10³, Round 3 bonus 25 reads "2 25" for 2√25, and Round 8 bonus 21's answer reads "5 3" for 5√3); flag them needs_review so the site shows the image, or fix the parser's superscript handling for this set
-- QB-51 Lost exponents, roots and reaction arrows in 35 Set 1 questions that are not flagged needs_review (e.g. Round 9 toss-up 1 reads "23 × 32" for 2³ × 3², Round 14 toss-up 16 reads "792" for 79², and Round 13 toss-up 7 reads "3 3" for 3√3); flag them needs_review so the site shows the image, or fix the parser's superscript handling for this set
 - QB-43 Monthly link check: a scheduled GitHub Action reopens every chosen link, updates redirected ones to their final address and flags broken ones for replacement in the next release
 
 ## Parked
@@ -34,6 +27,8 @@ How this file works:
 
 ## Done
 
+- QB-44 Chosen links for the other middle school sets, one set at a time, each reviewed by John: all 16 sets released (v1.3.0 to v1.7.0)
+- QB-45 to QB-51 Garbled math found set by set (cid codes in Sets 5 and 8, equations in the answer field, lost roots, exponents, subscripts and arrows in Sets 1 to 5) folded into QB-52, which fixes each kind across all 16 sets; a scan of every PDF found the same problems in Sets 6 to 16
 - QB-42 Chosen article links: `links/` format, validator and the optional `links` field; all 782 Set 11 questions have Start here, Go deeper and Wikipedia links (90 have only Wikipedia because no approved page teaches them), every link opened and checked
 - QB-12 AI topic tags on every question: all 16 middle school sets tagged with one or more of 66 topics, which give each question its 2022 subjects (#32 to #40), published in v1.1.0 and used by the website's Review by Topic (WEB-07)
 - QB-11 Topic list drafted with AI and edited by John: `tags/topics.yaml`, six subjects and 66 topics, done as part of QB-12

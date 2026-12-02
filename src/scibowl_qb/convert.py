@@ -20,6 +20,7 @@ from __future__ import annotations
 import re
 
 from .extract import RawQuestion
+from .marks import is_plain_raised, squash, to_superscript
 from .validate import SCHEMA_VERSION, slugify
 
 STYLE_PREFIX = re.compile(r"^\s*[–—-]?\s*(short answer|multiple choice)\s*:?\s*", re.IGNORECASE)
@@ -139,6 +140,30 @@ def split_answer(raw: str, is_mc: bool) -> dict:
     return answer
 
 
+# Marks plain text never shows (QB-45, QB-47, QB-48): the question shows its image until fixed.
+UNREADABLE_KINDS = {"drawn", "image", "symbol"}
+
+
+def _missing_marks(rq: RawQuestion, question_text: str, choices: dict | None, answer_raw: str) -> list[str]:
+    """Printed math the final text doesn't show, as "question: 2^3": superscripts it lost, and
+    drawn math, pictures and symbol codes it can't hold."""
+    texts = {"question": squash(question_text + "".join(c["text"] for c in (choices or {}).values())),
+             "answer": squash(answer_raw)}
+    missing = []
+    for where, marks in rq.marks.items():
+        for m in marks:
+            if m.kind in UNREADABLE_KINDS or (m.kind == "arrow" and m.text != "→"):
+                # Drawn math (a root sign), a pasted picture or a symbol-font code: the text can't show it.
+                missing.append(f"{where}: {m.describe()}")
+                continue
+            if m.kind != "sup" or is_plain_raised(m.text, m.before):
+                continue
+            sup = to_superscript(m.text)
+            if sup is not None and squash(sup) not in texts[where]:
+                missing.append(f"{where}: {m.describe()}")
+    return missing
+
+
 def to_question(rq: RawQuestion) -> dict:
     is_mc = rq.style == "Multiple Choice"
     flags: list[str] = []
@@ -160,6 +185,11 @@ def to_question(rq: RawQuestion) -> dict:
         # Fractions and roots come apart in the PDF text (1/3 can read as "3"), so the text can't be
         # trusted. The website shows the image until a transcription is reviewed.
         notes.append(f"Fraction or root bar in the {' and '.join(rq.stacked_fractions)}; the text may be wrong, see the image")
+        flags.append("needs_review")
+
+    if rq.unreadable_superscripts:
+        # Raised text with no Unicode superscript (a raised "q") reads as flat text, so show the image.
+        notes.append(f"Raised text with no superscript form in the {' and '.join(rq.unreadable_superscripts)}; see the image")
         flags.append("needs_review")
 
     question_text = clean_question_text(rq.question_lines)
@@ -201,6 +231,12 @@ def to_question(rq: RawQuestion) -> dict:
         is_mc = False
         choices = None
     answer["latex"] = None
+
+    missing = _missing_marks(rq, question_text, choices, answer.get("raw") or answer["text"])
+    if missing:
+        # Printed math the text doesn't show (QB-45 to QB-51): show the image rather than wrong text.
+        notes.append(f"Printed math missing from the text: {', '.join(missing)}; see the image")
+        flags.append("needs_review")
 
     has_images = bool(rq.images.get("question"))
     status = "auto"

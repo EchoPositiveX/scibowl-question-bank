@@ -71,7 +71,7 @@ def test_question_start_above_the_number_line():
     # A superscript (10^-4) pushes the first line of the question above "20) PHYSICAL SCIENCE".
     q = _round("ms/set07/MS_Round-3.pdf")["ms-set07-ms-round-3-q20-bonus"]
     assert q["category"] == "physical_science"
-    assert q["question"]["text"].startswith("Electromagnetic radiation that has a wavelength of 10-4 meters")
+    assert q["question"]["text"].startswith("Electromagnetic radiation that has a wavelength of 10⁻⁴ meters")
 
 
 def test_question_text_after_a_glued_subject():
