@@ -1,5 +1,6 @@
 # Questions whose printed math a batch of the QB-45 to QB-51 fix changed, checked by John
-# against their PDF images on the review page (batch 1: exponents, 2026-12-02).
+# against their PDF images on the review page (batch 1: exponents, 2026-12-02;
+# batches 2 and 3: subscripts, 2026-12-02).
 # The text is exactly what the parser must keep producing. `flagged: true` means the question
 # also has math the text can't show yet (a root, fraction or symbol), so the site shows its image.
 questions:
@@ -17,10 +18,18 @@ questions:
   answer: '13
 
     (Solution: 5² + 12² = c²; c = 13)'
+- id: ms-set01-m-round01-q20-bonus
+  pdf: ms/set01/m_round01.pdf
+  question: What is the chemical formula for hydrogen peroxide?
+  answer: H₂O₂
 - id: ms-set01-m-round02-q09-bonus
   pdf: ms/set01/m_round02.pdf
   question: How many grams are in 1 metric ton?
   answer: '1 MILLION (ACCEPT: 1 × 10⁶)'
+- id: ms-set01-m-round02-q22-tossup
+  pdf: ms/set01/m_round02.pdf
+  question: What molecular substance is believed to be the most basic requirement or signature for life to exist on a planet?
+  answer: 'WATER (ACCEPT: H₂O)'
 - id: ms-set01-m-round02-q23-bonus
   pdf: ms/set01/m_round02.pdf
   question: 'Find the area, in meters squared, of a parallelogram whose base measures 8 meters and height measures 10 meters:'
@@ -67,6 +76,10 @@ questions:
   answer: '5
 
     (Solution: A = F/M; A = 1000/200; A = 5 m/sec²)'
+- id: ms-set01-m-round06-q23-bonus
+  pdf: ms/set01/m_round06.pdf
+  question: What unstable substance does the stratosphere contain that functions to protect life on Earth?
+  answer: 'OZONE (ACCEPT: OZONE LAYER or O₃)'
 - id: ms-set01-m-round07-q03-tossup
   pdf: ms/set01/m_round07.pdf
   question: 'Divide x⁵ by x³ and simplify:'
@@ -77,10 +90,22 @@ questions:
   answer: '250,000 (ACCEPT: 2.5 × 10⁵)
 
     (Solution: PS = 10,000 N × 25 m = 250,000 J)'
+- id: ms-set01-m-round07-q16-bonus
+  pdf: ms/set01/m_round07.pdf
+  question: 'How many total atoms are in any one molecule of Epsom salts, or MgSO₄•7H₂O (read as: Mg, S, O, 4, dot, 7, H, 2, O)'
+  answer: '27'
+- id: ms-set01-m-round07-q18-bonus
+  pdf: ms/set01/m_round07.pdf
+  question: 'Evaluate the following expression: 10 + [8 + (2 – 10)] (read as: 10 plus, open bracket, 8 plus, open parenthesis, 2 minus 10, close parenthesis, close bracket)'
+  answer: '10'
 - id: ms-set01-m-round08-q17-tossup
   pdf: ms/set01/m_round08.pdf
   question: 'How many terms are in the following variable expression and what is the coefficient of the second term: 5x² – x – 12yz² + 9'
   answer: TERMS = 4; COEFFICIENT = –1
+- id: ms-set01-m-round08-q20-tossup
+  pdf: ms/set01/m_round08.pdf
+  question: What is the most commonly used scientific name for the compound with the chemical formula C₆H₁₂O₆, which is a product of photosynthesis?
+  answer: 'GLUCOSE (ACCEPT: D-GLUCOSE or DEXTROSE)'
 - id: ms-set01-m-round09-q01-bonus
   pdf: ms/set01/m_round09.pdf
   question: 'Arrange the following 4 choices in INCREASING order: 200¹; 5³; 3⁵; 20²'
@@ -89,12 +114,30 @@ questions:
   pdf: ms/set01/m_round09.pdf
   question: 'Find the product of 2³ × 3²:'
   answer: '72'
+- id: ms-set01-m-round09-q04-bonus
+  pdf: ms/set01/m_round09.pdf
+  question: 'Which of the following chemical names is NOT correctly matched with its chemical formula:'
+  answer: Y) BeCL₂ AND BORON DICHLORIDE
+  choices:
+    W: H₂SO₄ and sulfuric acid
+    X: HCl and hydrochloric acid
+    Y: BeCl₂ and boron dichloride
+    Z: SO₂ and sulfur dioxide
+- id: ms-set01-m-round09-q11-tossup
+  pdf: ms/set01/m_round09.pdf
+  question: 'Which of the following is NOT true:'
+  answer: X) IF A ≤ 0 THEN THE ABSOLUTE VALUE OF A EQUALS A
+  choices:
+    W: a line that intersects 2 other lines at different points is called a transversal
+    X: 'if a ≤ 0 (read as: if a is less than or equal to 0), then the absolute value of a equals a'
+    Y: the square of an integer is called a perfect square
+    Z: the real numbers include all rational and irrational numbers
 - id: ms-set01-m-round09-q19-tossup
   pdf: ms/set01/m_round09.pdf
-  question: Giving your answer in scientific notation to the second decimal place, how many molecules are in 10 moles of H2O?
+  question: Giving your answer in scientific notation to the second decimal place, how many molecules are in 10 moles of H₂O?
   answer: '6.02 × 10²⁴
 
-    (Solution: (10 mol H2O)(6.023 × 10²³ molecules/mole) = 6.023 × 10²⁴ molecules)'
+    (Solution: (10 mol H₂O)(6.023 × 10²³ molecules/mole) = 6.023 × 10²⁴ molecules)'
 - id: ms-set01-m-round09-q24-bonus
   pdf: ms/set01/m_round09.pdf
   question: If a wave has a frequency of 2,000 hertz, what is its period, in seconds?
@@ -135,6 +178,25 @@ questions:
   pdf: ms/set01/m_round12.pdf
   question: 'Find the prime factorization of 90:'
   answer: '2 × 3 × 3 × 5 (ACCEPT: 2 × 3² × 5)'
+- id: ms-set01-m-round12-q16-tossup
+  pdf: ms/set01/m_round12.pdf
+  question: 'Which of the following molecules is considered the most polar:'
+  answer: X) HF
+  choices:
+    W: CH₄
+    X: HF
+    Y: F₂
+    Z: CO₂
+- id: ms-set01-m-round12-q18-tossup
+  pdf: ms/set01/m_round12.pdf
+  question: 'Find the sum of 7 times 23, and 3 times 23:'
+  answer: '230
+
+    (Solution: (7 + 3)(23) = 230)'
+- id: ms-set01-m-round12-q21-tossup
+  pdf: ms/set01/m_round12.pdf
+  question: When aluminum filings are added to a beaker containing concentrated sulfuric acid, what gas is produced?
+  answer: 'HYDROGEN (ACCEPT: H₂)'
 - id: ms-set01-m-round12-q23-bonus
   pdf: ms/set01/m_round12.pdf
   question: 'Provide the prime factors over the integers for the following expression: 25x⁴ – 16y²'
@@ -164,9 +226,13 @@ questions:
   pdf: ms/set01/m_round14.pdf
   question: 'Knowing that carbon is in group 4 and period 2 on the Periodic Table, give the electron configuration of the carbon atom:'
   answer: '1s²2s²2p² (ACCEPT: [He]2s²2p²)'
+- id: ms-set01-m-round15-q14-bonus
+  pdf: ms/set01/m_round15.pdf
+  question: 'Which of the following is the name for the mineral with the chemical composition Fe₃O₄:'
+  answer: W) MAGNETITE
 - id: ms-set01-m-round15-q21-bonus
   pdf: ms/set01/m_round15.pdf
-  question: 'What is the exact value of the log10 10²⁰? (read as: log base 10, of 10 to the 20th power)'
+  question: 'What is the exact value of the log₁₀ 10²⁰? (read as: log base 10, of 10 to the 20th power)'
   answer: '20'
 - id: ms-set01-m-round15-q25-bonus
   pdf: ms/set01/m_round15.pdf
@@ -180,7 +246,7 @@ questions:
     (Solution: A = 900 ft²; (900 ft²)(1 yd²/9 ft²)($20/ yd²) = $2000)'
 - id: ms-set01-m-round16-q09-bonus
   pdf: ms/set01/m_round16.pdf
-  question: 'Find the following product, giving your answer in simplified form: (9xy² + 4) (5xy² – 3)'
+  question: 'Find the following product, giving your answer in simplified form: (9xy² + 4)(5xy² – 3)'
   answer: 45x²y⁴ – 7xy² – 12
 - id: ms-set01-m-round16-q24-tossup
   pdf: ms/set01/m_round16.pdf
@@ -220,6 +286,15 @@ questions:
     X: y = x²
     Y: x = 5y
     Z: y + 3 = 0
+- id: ms-set01-m-round17-q16-tossup
+  pdf: ms/set01/m_round17.pdf
+  question: 'Which of the following is a strong acid since it ionizes almost completely in water:'
+  answer: Z) H₂SO₄
+  choices:
+    W: NaCl
+    X: LiOH
+    Y: H₂CO₃
+    Z: H₂SO₄
 - id: ms-set01-m-round17-q24-bonus
   pdf: ms/set01/m_round17.pdf
   question: 'If the volume of a sphere is 36π centimeters, find its radius, in centimeters:'
@@ -252,10 +327,15 @@ questions:
   question: How many combinations are there of 8 things taken 6 at a time?
   answer: '28
 
-    (Solution:⁸C6 = (8·7·6·5·4·3)/(6·5·4·3 ·2·1) = 28)'
+    (Solution:⁸C₆ = (8·7·6·5·4·3)/(6·5·4·3 ·2·1) = 28)'
+- id: ms-set01-m-round18-q13-tossup
+  pdf: ms/set01/m_round18.pdf
+  question: What substance is the most common moderator used in nuclear reactors world-wide?
+  answer: 'WATER (ACCEPT: H₂O)'
 - id: ms-set01-m-round18-q22-bonus
   pdf: ms/set01/m_round18.pdf
-  question: A 20-centimeter long straw in the shape of an open right circular cylinder has a diameter of 2 centimeters. If the straw is exactly one-quarter filled with water, how many cubic centimeters, rounded to the first decimal place and using π = 3.14, of water are in the straw?
+  question: A 20-centimeter long straw in the shape of an open right circular cylinder has a diameter of 2 centimeters. If the straw is exactly one-quarter filled with water, how many cubic centimeters,
+    rounded to the first decimal place and using π = 3.14, of water are in the straw?
   answer: '15.7
 
     (Solution: V = πr²h = π(1²)(20) = 62.8; 62.8/4 = 15.7 cm³)'
@@ -263,6 +343,11 @@ questions:
   pdf: ms/set01/m_round18.pdf
   question: 'Classify the graph of, y = x² – 6x – 2, as a circle, parabola, straight line, or ellipse:'
   answer: PARABOLA
+- id: ms-set01-m-round18-q25-bonus
+  pdf: ms/set01/m_round18.pdf
+  question: 'Using proper chemical formulas, finish balancing the following equation: Ba(OH)₂ + 2HCl  what?'
+  answer: BaCl₂ + 2H₂O
+  flagged: true
 - id: ms-set02-sample-questions-r1-q04-bonus
   pdf: ms/set02/sample_questions_r1.pdf
   question: What is the integer value of 10⁵ divided by 10³?
@@ -275,6 +360,10 @@ questions:
   pdf: ms/set02/sample_questions_r2.pdf
   question: 'Find the value of x² – y² when x = -5 and y = -2:'
   answer: '21'
+- id: ms-set02-sample-questions-r4-q08-bonus
+  pdf: ms/set02/sample_questions_r4.pdf
+  question: What is the chemical formula for hydrogen peroxide?
+  answer: H₂O₂
 - id: ms-set02-sample-questions-r4-q13-bonus
   pdf: ms/set02/sample_questions_r4.pdf
   question: 'Find the area of a circle when the radius equals 10:'
@@ -289,6 +378,10 @@ questions:
   pdf: ms/set02/sample_questions_r5.pdf
   question: 'Give the product of (x + 7)² in standard form:'
   answer: x² + 14 x + 49
+- id: ms-set02-sample-questions-r5-q22-tossup
+  pdf: ms/set02/sample_questions_r5.pdf
+  question: What is the name of the form of oxygen that is present in the atmosphere that protects life on Earth by absorbing much of the ultraviolet radiation from the sun?
+  answer: 'OZONE (ACCEPT: O₃)'
 - id: ms-set02-sample-questions-r6-q18-tossup
   pdf: ms/set02/sample_questions_r6.pdf
   question: 'Convert the decimal fraction 0.055 into its common fraction:'
@@ -302,7 +395,16 @@ questions:
 - id: ms-set02-sample-questions-r8-q01-bonus
   pdf: ms/set02/sample_questions_r8.pdf
   question: 'Factor the expression: x² + 3x – 10'
-  answer: (x + 5) (x – 2)
+  answer: (x + 5)(x – 2)
+- id: ms-set02-sample-questions-r8-q02-tossup
+  pdf: ms/set02/sample_questions_r8.pdf
+  question: 'A summary reaction for photosynthesis is:'
+  answer: X) CO₂ + H₂O AND LIGHT YIELDS CARBOHYDRATE + O₂
+  choices:
+    W: CO₂ + O₂ + H₂O and light yields carbohydrate + O₂
+    X: CO₂ + H₂O and light yields carbohydrate + O₂
+    Y: CO₂ + H₂O and light yields carbohydrate + H₂O
+    Z: CO₂ + O₂ + H₂O and light yields carbohydrate + H₂O
 - id: ms-set02-sample-questions-r8-q08-bonus
   pdf: ms/set02/sample_questions_r8.pdf
   question: 'Factor the following equation: x² – 6x + 5 = 0'
@@ -311,10 +413,39 @@ questions:
   pdf: ms/set02/sample_questions_r8.pdf
   question: 'In standard form, give the product of (a + b)²:'
   answer: a² + 2ab + b²
+- id: ms-set03-round-10c-ms-q03-bonus
+  pdf: ms/set03/Round-10C-MS.pdf
+  question: 'Find the sum of all interior angles, in degrees, in a regular hexagon:'
+  answer: '720
+
+    (Solution: (6 – 2)(180) = 720º)'
+- id: ms-set03-round-10c-ms-q06-bonus
+  pdf: ms/set03/Round-10C-MS.pdf
+  question: 'Name all of the following 4 choices that contain ionic bonds: NaCl; O₂; KBr; CO₂'
+  answer: NaCl; KBr
+- id: ms-set03-round-10c-ms-q18-tossup
+  pdf: ms/set03/Round-10C-MS.pdf
+  question: 'Find the value of the following logarithmic expression: log₂₅ 5'
+  answer: '½ (ACCEPT: 0.5)'
+- id: ms-set03-round-10c-ms-q23-bonus
+  pdf: ms/set03/Round-10C-MS.pdf
+  question: Today, Ted is 3-times as old than Alice. In 6 years from now, Ted will be twice as old as Alice will be. How many years old, respectively, are Alice and Ted today?
+  answer: 'ALICE = 6; TED = 18
+
+    (Solution: 3x + 6 = 2(x + 6); x = 6 (Alice); 3x = 18 (Ted))'
+- id: ms-set03-round-10c-ms-q24-tossup
+  pdf: ms/set03/Round-10C-MS.pdf
+  question: If solid dry ice is placed in a sealed sandwich bag at room temperature, the bag quickly expands because of the release of what gas?
+  answer: 'CARBON DIOXIDE (ACCEPT: CO₂)'
 - id: ms-set03-round-11c-ms-q02-tossup
   pdf: ms/set03/Round-11C-MS.pdf
   question: 'Add and simplify the following 2 polynomials, giving your answer in standard form: (9x3 +6x2 +10x)+(!3x3 +9x!10x2)'
   answer: 6x³ – 4x² + 19x
+  flagged: true
+- id: ms-set03-round-11c-ms-q05-tossup
+  pdf: ms/set03/Round-11C-MS.pdf
+  question: 'Which of the following BEST describes the following reaction: 2CaO à 2Ca + O₂'
+  answer: X) DECOMPOSITION
   flagged: true
 - id: ms-set03-round-11c-ms-q17-bonus
   pdf: ms/set03/Round-11C-MS.pdf
@@ -323,11 +454,23 @@ questions:
 - id: ms-set03-round-11c-ms-q22-tossup
   pdf: ms/set03/Round-11C-MS.pdf
   question: 'Factor the following polynomial over the integers: 49x² – 64'
-  answer: (7x + 8) (7x – 8)
+  answer: (7x + 8)(7x – 8)
+- id: ms-set03-round-12c-ms-q01-tossup
+  pdf: ms/set03/Round-12C-MS.pdf
+  question: Three points on a graph are connected by lines to form a triangle. If the center of dilation is the origin and one of the points is (4, 6), what is the new point for a dilation factor of 2?
+  answer: (8, 12)
+- id: ms-set03-round-12c-ms-q04-bonus
+  pdf: ms/set03/Round-12C-MS.pdf
+  question: 'Name all of the following 4 substances that are bases: MgCl; NaOH; HCl; H₂SO₄'
+  answer: 'NaOH (ACCEPT: SODIUM HYDROXIDE)'
 - id: ms-set03-round-12c-ms-q11-bonus
   pdf: ms/set03/Round-12C-MS.pdf
   question: 'Expand the following expression, giving your answer in standard binomial form: (4x⁴y² + 3)²'
   answer: 16x⁸y⁴ + 24x⁴y² + 9
+- id: ms-set03-round-13c-ms-q02-tossup
+  pdf: ms/set03/Round-13C-MS.pdf
+  question: Oxygen released by plants during photosynthesis originates from what substance?
+  answer: 'WATER (ACCEPT: H₂O)'
 - id: ms-set03-round-13c-ms-q15-tossup
   pdf: ms/set03/Round-13C-MS.pdf
   question: 'Which of the following equations has a graph that is a circle:'
@@ -341,6 +484,10 @@ questions:
   pdf: ms/set03/Round-13C-MS.pdf
   question: 'Expand the following expression, giving your answer in standard binomial form: (4x + 3y)²'
   answer: 16x² + 24xy + 9y²
+- id: ms-set03-round-14c-ms-q03-bonus
+  pdf: ms/set03/Round-14C-MS.pdf
+  question: When sulfur dioxide combines with atmospheric water, what acid is ultimately produced that has greatly contributed to the formation of acid rain?
+  answer: 'SULFURIC ACID (ACCEPT: AQUEOUS SULFURIC ACID OR H₂SO₄)'
 - id: ms-set03-round-14c-ms-q04-bonus
   pdf: ms/set03/Round-14C-MS.pdf
   question: 'Find the lateral surface area, in square meters, of a right circular cylinder with radius 4 meters and height 10 meters. Use π = 3.14 and give your answer rounded to the nearest whole number:'
@@ -358,7 +505,8 @@ questions:
     Z: circle
 - id: ms-set03-round-14c-ms-q12-bonus
   pdf: ms/set03/Round-14C-MS.pdf
-  question: Consider a 2.0 kilogram rock that falls vertically from a ledge and strikes the ground with a velocity of 50 meters per second. If friction is ignored, what was the gravitational potential energy, in joules, of the rock when it was on the ledge in relation to the place where it struck the ground?
+  question: Consider a 2.0 kilogram rock that falls vertically from a ledge and strikes the ground with a velocity of 50 meters per second. If friction is ignored, what was the gravitational potential energy,
+    in joules, of the rock when it was on the ledge in relation to the place where it struck the ground?
   answer: '2500
 
     (Solution: ½mv² = ½(2)(50)² = ½ × 2 × 2500 = 2500 J)'
@@ -374,6 +522,12 @@ questions:
   answer: '6
 
     (Solution: the degree of the term with the largest degree, 3 + 3)'
+- id: ms-set03-round-14c-ms-q19-bonus
+  pdf: ms/set03/Round-14C-MS.pdf
+  question: 'Find the number of sides in a regular polygon if each interior angle measures 135 degrees:'
+  answer: '8
+
+    (Solution: (n – 2)180º = 135n; n = 8)'
 - id: ms-set03-round-14c-ms-q24-bonus
   pdf: ms/set03/Round-14C-MS.pdf
   question: 'In simplest terms, give the 6th term of the geometric sequence whose second term is −3 and whose third term is 3/2:'
@@ -383,17 +537,23 @@ questions:
 
     1 3
 
-    (Solution: ax = a(r)ˣ⁻¹; a6 = 6(! )⁵; a = – )
+    (Solution: aₓ = a(r)ˣ⁻¹; a₆ = 6(! )⁵; a = – )
 
     2 16'
 - id: ms-set03-round-14c-ms-q24-tossup
   pdf: ms/set03/Round-14C-MS.pdf
   question: If the fourth term in the binomial expansion of (x + y)⁷ is 35x⁴y³, what is the 5th term?
   answer: '35x³y⁴ (ACCEPT: 35y⁴x³)'
+- id: ms-set03-round-15c-ms-q03-bonus
+  pdf: ms/set03/Round-15C-MS.pdf
+  question: In how many different ways can a team of 6 students be selected from a group of 10 students?
+  answer: '210
+
+    (Solution:ₙCᵣ = n!/[r!(n-r)!] = 10!/[6!(10 – 6)!] = 210)'
 - id: ms-set03-round-15c-ms-q03-tossup
   pdf: ms/set03/Round-15C-MS.pdf
   question: 'Provide the prime factors over the integers for the following expression: x³ + 8'
-  answer: (x + 2) and (x² – 2x + 4) (DO NOT ACCEPT (x + 2) times (x² – 2x + 4) )
+  answer: (x + 2) and (x² – 2x + 4) (DO NOT ACCEPT (x + 2) times (x² – 2x + 4))
 - id: ms-set03-round-15c-ms-q13-bonus
   pdf: ms/set03/Round-15C-MS.pdf
   question: 'Find the surface area, in terms of pi in inches squared, of a closed right circular cylinder given that its radius is 3 inches and its length or height is 10 inches:'
@@ -402,7 +562,8 @@ questions:
     (Solution: SA = 2πr² + 2πrh; SA = 2(π)(3²) + 2(π)(3)(10) = 78π)'
 - id: ms-set03-round-15c-ms-q18-bonus
   pdf: ms/set03/Round-15C-MS.pdf
-  question: A rectangular water storage tank measures 30 meters long, 10 meters wide and 12 meters deep. If water is leaking out at a constant rate of 0.5 cubic meters per minute, how many hours will it take for the water level to drop one meter?
+  question: A rectangular water storage tank measures 30 meters long, 10 meters wide and 12 meters deep. If water is leaking out at a constant rate of 0.5 cubic meters per minute, how many hours will it
+    take for the water level to drop one meter?
   answer: '10
 
     (Solution: 300m³/(0.5m³/min) = 600 min/(60 min/hr) = 10 hrs)'
@@ -415,6 +576,14 @@ questions:
     X: y = x³
     Y: y = x² + 2
     Z: y = x² – 2
+- id: ms-set03-round-15c-ms-q21-bonus
+  pdf: ms/set03/Round-15C-MS.pdf
+  question: 'Name all of the following 3 chemical compounds that are substituted hydrocarbons: CH₄; CO₂; CH₃Br'
+  answer: CH₃Br
+- id: ms-set03-round-1c-ms-q21-bonus
+  pdf: ms/set03/Round-1C-MS.pdf
+  question: What molecule is released from muscles as a waste product, transported to the lungs in blood, and exhaled as a gas?
+  answer: 'CARBON DIOXIDE (ACCEPT: CO₂)'
 - id: ms-set03-round-2c-ms-q14-tossup
   pdf: ms/set03/Round-2C-MS.pdf
   question: 'Convert the following value into standard scientific notation: 0.00634 × 10⁸'
@@ -423,6 +592,10 @@ questions:
   pdf: ms/set03/Round-3C-MS.pdf
   question: 'Simplify the following: (x³y⁴z²) × (2y³)⁰'
   answer: x³y⁴z²
+- id: ms-set03-round-3c-ms-q05-tossup
+  pdf: ms/set03/Round-3C-MS.pdf
+  question: The bubbles in boiling water are composed of what molecules?
+  answer: 'WATER (ACCEPT: H₂O)'
 - id: ms-set03-round-3c-ms-q17-bonus
   pdf: ms/set03/Round-3C-MS.pdf
   question: 'Which of the following is the product of 3.14 and 9³:'
@@ -432,10 +605,23 @@ questions:
     X: '729.14'
     Y: '2289.06'
     Z: '2742.04'
+- id: ms-set03-round-3c-ms-q18-tossup
+  pdf: ms/set03/Round-3C-MS.pdf
+  question: 'Vinegar reacts with which of the following kitchen ingredients to release bubbles of CO₂:'
+  answer: W) BAKING SODA
 - id: ms-set03-round-4c-ms-q01-bonus
   pdf: ms/set03/Round-4C-MS.pdf
   question: 'Arrange the following in increasing order: (–3)²; –(4)²; (–1)⁴; –(–3)³'
   answer: –(4)²; (–1)⁴; (–3)²; –(–3)³
+- id: ms-set03-round-4c-ms-q04-tossup
+  pdf: ms/set03/Round-4C-MS.pdf
+  question: 'In a modern optimally functioning internal combustion engine, most of the energy is lost as:'
+  answer: W) HEAT
+  choices:
+    W: heat
+    X: unburnt fuel
+    Y: CO₂
+    Z: carbon monoxide
 - id: ms-set03-round-4c-ms-q07-bonus
   pdf: ms/set03/Round-4C-MS.pdf
   question: 'Giving your answer in proper scientific notation with the correct number of significant digits, convert 800 kilometers per hour into meters per hour:'
@@ -446,6 +632,10 @@ questions:
   answer: '35
 
     (Solution: A = F/M; A = 700/20; A = 35 m/sec²)'
+- id: ms-set03-round-4c-ms-q22-tossup
+  pdf: ms/set03/Round-4C-MS.pdf
+  question: What gaseous molecule is produced from the burning of fossil fuels and is believed to be the primary cause of the greenhouse warming effect on Earth?
+  answer: 'CARBON DIOXIDE (ACCEPT: CO₂)'
 - id: ms-set03-round-6c-ms-q19-bonus
   pdf: ms/set03/Round-6C-MS.pdf
   question: Rounded to the nearest meter, if side A of a right triangle measures 6 meters and side B measures 9 meters, what is the length of the hypotenuse?
@@ -455,7 +645,11 @@ questions:
 - id: ms-set03-round-7c-ms-q01-bonus
   pdf: ms/set03/Round-7C-MS.pdf
   question: If a solution has a low pH, what ion predominates in the solution?
-  answer: 'HYDRONIUM (ACCEPT: HYDROGEN or H3O⁺ or H⁺)'
+  answer: 'HYDRONIUM (ACCEPT: HYDROGEN or H₃O⁺ or H⁺)'
+- id: ms-set03-round-7c-ms-q07-tossup
+  pdf: ms/set03/Round-7C-MS.pdf
+  question: Human-induced global climate change is believed to be caused primarily by the release of what gas into the atmosphere?
+  answer: 'CARBON DIOXIDE (ACCEPT: CO₂)'
 - id: ms-set03-round-7c-ms-q13-bonus
   pdf: ms/set03/Round-7C-MS.pdf
   question: 'Using π = 3.14, give the integer value, in square centimeters, for the area of a circle whose diameter is 200 centimeters:'
@@ -466,6 +660,25 @@ questions:
   pdf: ms/set03/Round-7C-MS.pdf
   question: 'Solve the following equation for x over the real number: (64)² = 16x²'
   answer: 16 and -16
+- id: ms-set03-round-7c-ms-q18-tossup
+  pdf: ms/set03/Round-7C-MS.pdf
+  question: 'Solve the following equation for x: ⏐(x – 3)⏐ = –7 (read as: the absolute value of, parenthesis, x – 3, close parenthesis, equals negative 7)'
+  answer: 'NO SOLUTION (ACCEPT: EMPTY SET)'
+  flagged: true
+- id: ms-set03-round-8c-ms-q15-bonus
+  pdf: ms/set03/Round-8C-MS.pdf
+  question: 'If one endpoint of a given line segment is at point (-2, 1) and the midpoint is at (8, 1), find the other endpoint:'
+  answer: (18, 1)
+- id: ms-set03-round-8c-ms-q15-tossup
+  pdf: ms/set03/Round-8C-MS.pdf
+  question: 'Find the midpoint of the line segment joining the following pair of points: (4, 1) and (12, 7)'
+  answer: '(8, 4)
+
+    (Solution: midpoint x = (x₁ + x₂)/2 = (4 + 12)/2 = 8; midpoint y = (y₁ + y₂)/2 = ( 1 + 7)/2 = 4)'
+- id: ms-set03-round-8c-ms-q18-tossup
+  pdf: ms/set03/Round-8C-MS.pdf
+  question: 'How many atoms of each element are in the following chemical compound: Al(NO₃)₃'
+  answer: Al (Aluminum) = 1; N (Nitrogen) = 3; O (Oxygen) = 9
 - id: ms-set03-round-8c-ms-q20-bonus
   pdf: ms/set03/Round-8C-MS.pdf
   question: 'Find the product of the following 2 binomials, giving your answer in standard form: (–x – 3y)(–x + 3y)'
@@ -474,6 +687,18 @@ questions:
   pdf: ms/set03/Round-8C-MS.pdf
   question: 'Divide the polynomial, x² + 12x + 32, by the quantity x + 4:'
   answer: x + 8
+- id: ms-set03-round-9c-ms-q07-bonus
+  pdf: ms/set03/Round-9C-MS.pdf
+  question: What 2 general products are formed by the reaction of hydrochloric acid and sodium hydroxide?
+  answer: 'SALT AND WATER (ACCEPT: NaCl AND H₂O or SODIUM CHLORIDE AND
+
+    WATER)'
+- id: ms-set03-round-9c-ms-q09-bonus
+  pdf: ms/set03/Round-9C-MS.pdf
+  question: What is the slope of a line passing through the points (16, –10) and (11, 0)?
+  answer: '–2
+
+    (Solution: m = y₂ – y₁/x₂ – x₁ = (0 + 10)/(11 – 16) = –2)'
 - id: ms-set03-round-9c-ms-q14-tossup
   pdf: ms/set03/Round-9C-MS.pdf
   question: What is the total number of unique subsets of a set with 5 elements?
@@ -484,13 +709,32 @@ questions:
   pdf: ms/set03/Round-9C-MS.pdf
   question: 'Expand the following expression, giving your answer in standard binomial form: (5x – 25)²'
   answer: 25x² – 250x + 625
+- id: ms-set03-round-9c-ms-q24-bonus
+  pdf: ms/set03/Round-9C-MS.pdf
+  question: 'Give the following sum as a single logarithm: log₃ 10 + log₃ 3'
+  answer: log₃ 30
 - id: ms-set03-round-9c-ms-q24-tossup
   pdf: ms/set03/Round-9C-MS.pdf
   question: 'Solve the following logarithmic equation for x: log 2⁽ˣ⁺¹⁾ = log 8'
   answer: '2'
+- id: ms-set04-round10-q18-bonus
+  pdf: ms/set04/Round10.pdf
+  question: What is the chemical name for the compound Cd(MnO₄)₂?
+  answer: CADMIUM PERMANGANATE
+- id: ms-set04-round11-q20-bonus
+  pdf: ms/set04/Round11.pdf
+  question: Name two allotropes of oxygen.
+  answer: 'O₂ AND O₃ (ACCEPT: DIATOMIC OXYGEN OR DIOXYGEN AND OZONE)'
+- id: ms-set04-round11-q25-bonus
+  pdf: ms/set04/Round11.pdf
+  question: 'Expressing your answer in terms of pi, simplify 4x³ - 6(x² + 2) - 3 + 3x(x²) + 6 - 8 (read as: 4 x cubed minus 6, open parenthesis, x squared plus 2, close parenthesis, minus 3 pi plus 3x times
+    x squared plus 6 pi minus 8).'
+  answer: '7x³ - 6x² - 20 + 3 (ACCEPT: OTHER ORDERS OF TERMS)'
+  flagged: true
 - id: ms-set04-round13-q11-bonus
   pdf: ms/set04/Round13.pdf
-  question: 'The radius of the Earth is approximately 6.4 x 10⁶ meters (read as: 6.4 times 10 to the sixth). Giving your answer in scientific notation with one significant digit, what is the surface area of Earth in square meters?'
+  question: 'The radius of the Earth is approximately 6.4 x 10⁶ meters (read as: 6.4 times 10 to the sixth). Giving your answer in scientific notation with one significant digit, what is the surface area
+    of Earth in square meters?'
   answer: 5 × 10¹⁴
 - id: ms-set04-round13-q15-tossup
   pdf: ms/set04/Round13.pdf
@@ -501,10 +745,23 @@ questions:
   pdf: ms/set04/Round14.pdf
   question: A triangle has an area of 9y² - 9y -10. The base of the triangle is 3y - 5. In terms of y, what is the height of the triangle?
   answer: 6y + 4
+- id: ms-set04-round14-q06-bonus
+  pdf: ms/set04/Round14.pdf
+  question: On a coordinate grid, a dashed line passes through the points (-5, 0) and (0, 5), and everything is shaded beneath that line. What inequality is represented by this image?
+  answer: y < x + 5
 - id: ms-set04-round14-q14-bonus
   pdf: ms/set04/Round14.pdf
   question: 'If n is positive, write the following in standard polynomial form: (5n² – 500) ÷ (n + 10) (read as: the quantity 5 n squared minus 500 divided by the quantity n plus 10)?'
   answer: 5n - 50
+- id: ms-set04-round15-q01-bonus
+  pdf: ms/set04/Round15.pdf
+  question: You have a cylinder with a radius of b and a height of (2b + 4). A rectangular prism has the same volume as the cylinder. The rectangular prism has a square base with side lengths of 2b. What
+    is the height of the rectangular prism in terms of π?
+  answer: 'π/2 b + π [ACCEPT: π( ½ b + 1)]'
+- id: ms-set04-round15-q10-bonus
+  pdf: ms/set04/Round15.pdf
+  question: A cubic meter of H₂O has the greatest amount of energy in which of the following situations?
+  answer: X) WATER VAPOR IN AN AIRMASS OVER KANSAS
 - id: ms-set04-round16-q15-tossup
   pdf: ms/set04/Round16.pdf
   question: Which of the following values is smallest?
@@ -525,8 +782,13 @@ questions:
   answer: '6'
 - id: ms-set04-round17-q13-bonus
   pdf: ms/set04/Round17.pdf
-  question: 'Assuming all functions are defined, and expressing your answer in simplest form, evaluate (n² + 7n – 8) /(n – 1) x (n² – 4) /(n² + 6n – 16) Read as: open parenthesis n squared plus 7n minus 8 close parenthesis over open parenthesis n minus 1 close parenthesis times the quantity open parenthesis n squared minus 4 close parenthesis over open parenthesis n squared plus 6n minus 16 close parenthesis.'
+  question: 'Assuming all functions are defined, and expressing your answer in simplest form, evaluate (n² + 7n – 8)/(n – 1) x (n² – 4)/(n² + 6n – 16) Read as: open parenthesis n squared plus 7n minus 8
+    close parenthesis over open parenthesis n minus 1 close parenthesis times the quantity open parenthesis n squared minus 4 close parenthesis over open parenthesis n squared plus 6n minus 16 close parenthesis.'
   answer: n + 2
+- id: ms-set04-round2-q13-bonus
+  pdf: ms/set04/Round2.pdf
+  question: 'Simplify 8 x 23 + 8 x 7 + 8 x 5 (read as: 8 times 23 plus 8 times 7 plus 8 times 5). Express the answer as a natural number.'
+  answer: '280'
 - id: ms-set04-round3-q15-tossup
   pdf: ms/set04/Round3.pdf
   question: In the Pythagorean theorem, a² + b² = c². If all side lengths are smaller than 1 unit long, which of the following is largest?
@@ -558,6 +820,14 @@ questions:
   pdf: ms/set04/Round8.pdf
   question: What ion has 17 protons and 18 electrons?
   answer: 'CHLORIDE (ACCEPT: CL⁻)'
+- id: ms-set04-round9-q06-bonus
+  pdf: ms/set04/Round9.pdf
+  question: 'Evaluate: |(-7)(-5)| - 2 (read as: the absolute value of the product of negative 7 and negative 5 minus 2).'
+  answer: '33'
+- id: ms-set04-round9-q06-tossup
+  pdf: ms/set04/Round9.pdf
+  question: 'Evaluate: 3 - |6 - 15| (read as: 3 minus the absolute value of the quantity 6 minus 15).'
+  answer: '-6'
 - id: ms-set05-round10-q02-bonus
   pdf: ms/set05/Round10.pdf
   question: What is the noble gas electron configuration for gold?
@@ -580,6 +850,14 @@ questions:
     X: π²/6
     Y: '9'
     Z: Infinity
+- id: ms-set05-round11-q08-bonus
+  pdf: ms/set05/Round11.pdf
+  question: 'Which of the following kinds of reaction does the following equation exemplify: CH₂S + 6 F₂ → (read as: yields) CF₄ + 2 HF + SF₆ + heat?'
+  answer: Y) OXIDATION REDUCTION
+- id: ms-set05-round11-q08-tossup
+  pdf: ms/set05/Round11.pdf
+  question: What is the chemical formula for iron (III) oxide?
+  answer: Fe₂O₃
 - id: ms-set05-round11-q13-bonus
   pdf: ms/set05/Round11.pdf
   question: Providing your answer in scientific notation with two significant digits, a coulomb of charge is equal to the electrical charge of how many electrons?
@@ -605,11 +883,15 @@ questions:
     Z: 3 x 10⁸
 - id: ms-set05-round13-q04-bonus
   pdf: ms/set05/Round13.pdf
-  question: 'Identify the reactant or reactants that are oxidized in the reaction: Zn + 2HCl → (read as: yields) Zn²⁺ + H2 + 2Cl? −'
+  question: 'Identify the reactant or reactants that are oxidized in the reaction: Zn + 2HCl → (read as: yields) Zn²⁺ + H₂ + 2Cl? −'
   answer: 'ZINC (ACCEPT: ZN)'
+- id: ms-set05-round13-q15-bonus
+  pdf: ms/set05/Round13.pdf
+  question: What is the molecular formula for amazonite?
+  answer: KAlSi₂O₂
 - id: ms-set05-round14-q02-bonus
   pdf: ms/set05/Round14.pdf
-  question: 'Solve the inequality 3³ˣ⁻² > 1 (read as: 3 to the power of the quantity 3x minus 2 is greater than 1) .'
+  question: 'Solve the inequality 3³ˣ⁻² > 1 (read as: 3 to the power of the quantity 3x minus 2 is greater than 1).'
   answer: x > 2/3
 - id: ms-set05-round14-q06-bonus
   pdf: ms/set05/Round14.pdf
@@ -620,13 +902,17 @@ questions:
     X: N³⁻
     Y: Ca³⁺
     Z: F²⁻
+- id: ms-set05-round14-q08-bonus
+  pdf: ms/set05/Round14.pdf
+  question: What is the oxidation state of tin in (NH₄)₂SnCl₆?
+  answer: '+4'
 - id: ms-set05-round14-q16-tossup
   pdf: ms/set05/Round14.pdf
   question: What is the degree of the polynomial 6x²y + 3yx⁴ – 2x?
   answer: '5'
 - id: ms-set05-round14-q19-bonus
   pdf: ms/set05/Round14.pdf
-  question: What is the chemical name for the compound HC8H4O4⁻¹?
+  question: What is the chemical name for the compound HC₈H₄O₄⁻¹?
   answer: HYDROGEN PHTHALATE
 - id: ms-set05-round14-q21-bonus
   pdf: ms/set05/Round14.pdf
@@ -634,21 +920,35 @@ questions:
   answer: 'x < -1/3 OR x > 2/5
 
     (NOTE: STUDENTS MUST GIVE BOTH ANSWERS)'
+- id: ms-set05-round14-q25-tossup
+  pdf: ms/set05/Round14.pdf
+  question: Which of the following molecular formulas corresponds to an organic acid?
+  answer: Y) CH₃COOH
+  choices:
+    W: CH₃Cl
+    X: CH₃OH
+    Y: CH₃COOH
+    Z: CH₃COOCH₃
 - id: ms-set05-round15-q09-bonus
   pdf: ms/set05/Round15.pdf
   question: Using proper chemical nomenclature, indicating the charge of each ion, what is the balanced net ionic equation for the reaction between barium chloride and potassium phosphate?
-  answer: 3Ba²⁺ + 2(PO4)³⁻ → Ba3(PO4)2
+  answer: 3Ba²⁺ + 2(PO₄)³⁻ → Ba₃(PO₄)₂
 - id: ms-set05-round15-q09-tossup
   pdf: ms/set05/Round15.pdf
   question: Which of the following is NOT an acid-base conjugate pair?
-  answer: 'Y) H2SO4 AND OH
+  answer: 'Y) H₂SO₄ AND OH
 
     −'
   choices:
-    W: H3O⁺ and H2O
-    X: NH4+ and NH3
-    Y: H2SO4 and OH −
-    Z: H2CO3 and HCO3⁻
+    W: H₃O⁺ and H₂O
+    X: NH₄+ and NH₃
+    Y: H₂SO₄ and OH −
+    Z: H₂CO₃ and HCO₃⁻
+- id: ms-set05-round15-q11-bonus
+  pdf: ms/set05/Round15.pdf
+  question: 'Find the minimum possible value of y in the equation y = |x – 3| − |x – 5| (read as: y equals the absolute value of the quantity x minus three minus the absolute value of the quantity x minus
+    5), where x is a real number.'
+  answer: '-2'
 - id: ms-set05-round15-q17-tossup
   pdf: ms/set05/Round15.pdf
   question: What is the largest possible radius, in units, of a circle contained in the interior of the ellipse 4x² + 9y² = 36?
@@ -662,10 +962,30 @@ questions:
     X: Carbon dioxide is transformed to sugar
     Y: NADP⁺ is converted to NADPH
     Z: ADP is converted to ATP
+- id: ms-set05-round15-q25-bonus
+  pdf: ms/set05/Round15.pdf
+  question: The linear function f(x) contains the points (-1, 7) and (4, 3). What is f(10) in simplest form?
+  answer: '-9/5 (ACCEPT: -1.8; -1 4/5)'
 - id: ms-set05-round16-q04-bonus
   pdf: ms/set05/Round16.pdf
   question: Using the noble gas abbreviation, what is the electron configuration of the S²⁻ ion?
   answer: '[Ne]3s²3p⁶'
+- id: ms-set05-round2-q18-bonus
+  pdf: ms/set05/Round2.pdf
+  question: What is the IUPAC name for Sr(OH)₂?
+  answer: STRONTIUM HYDROXIDE
+- id: ms-set05-round2-q21-tossup
+  pdf: ms/set05/Round2.pdf
+  question: What is the empirical formula of C₆H₁₂O₆?
+  answer: CH₂O
+- id: ms-set05-round3-q08-bonus
+  pdf: ms/set05/Round3.pdf
+  question: What is the oxidation state of chromium in K₂Cr₂O₇?
+  answer: '+6'
+- id: ms-set05-round4-q14-tossup
+  pdf: ms/set05/Round4.pdf
+  question: How many lone pairs of electrons are in NH₃?
+  answer: '1'
 - id: ms-set05-round5-q01-tossup
   pdf: ms/set05/Round5.pdf
   question: Which of the following does NOT represent a function?
@@ -681,20 +1001,47 @@ questions:
   answer: '-9'
 - id: ms-set05-round7-q02-tossup
   pdf: ms/set05/Round7.pdf
-  question: 'What is the name of the ClO4⁻ (read as: C-L-O-4 minus) ion?'
+  question: 'What is the name of the ClO₄⁻ (read as: C-L-O-4 minus) ion?'
   answer: PERCHLORATE
 - id: ms-set05-round7-q17-bonus
   pdf: ms/set05/Round7.pdf
   question: What are the coordinates of the vertex of the parabola with equation y = x² + 6x + 4?
   answer: (-3, -5)
+- id: ms-set05-round7-q25-tossup
+  pdf: ms/set05/Round7.pdf
+  question: 'Solve the equation |x − 2| = 3 (read as: the absolute value of the quantity x minus 2 equals 3).'
+  answer: 'x = -1 or x = 5
+
+    [NOTE: STUDENTS MUST GIVE BOTH ANSWERS]'
+- id: ms-set05-round9-q02-bonus
+  pdf: ms/set05/Round9.pdf
+  question: What is the greatest integer less than or equal to log₃ (200)?
+  answer: '4'
 - id: ms-set05-round9-q02-tossup
   pdf: ms/set05/Round9.pdf
   question: 'How many x-intercepts are there in the parabola with the equation: y = 7x² + 4x + 12?'
   answer: '0'
+- id: ms-set06-round1-q21-tossup
+  pdf: ms/set06/Round1.pdf
+  question: Which of the following is an example of a compound?
+  answer: Y) HCl
+  choices:
+    W: O₂
+    X: O₃
+    Y: HCl
+    Z: Cl₂
 - id: ms-set06-round1-q23-bonus
   pdf: ms/set06/Round1.pdf
   question: Providing your answer in scientific notation with the correct number of significant digits, what is the sum of 1.2 X 10⁻³ and 2.7 X 10⁻⁴?
   answer: 1.5 X 10⁻³
+- id: ms-set06-round1-q23-tossup
+  pdf: ms/set06/Round1.pdf
+  question: In the chemical formula for ammonia, NH₃, which of the following does the subscript 3 represent?
+  answer: W) THE NUMBER OF HYDROGEN ATOMS IN EACH MOLECULE OF AMMONIA
+- id: ms-set06-round10-q05-tossup
+  pdf: ms/set06/Round10.pdf
+  question: What type of reaction is 2Al + Fe₂O₃ yields 2Fe + Al₂O₃?
+  answer: 'REPLACEMENT (ACCEPT: SINGLE REPLACEMENT OR DISPLACEMENT)'
 - id: ms-set06-round10-q14-bonus
   pdf: ms/set06/Round10.pdf
   question: Which of the following has the highest kinetic energy?
@@ -704,6 +1051,15 @@ questions:
     X: A 35-kilogram cheetah running at 30 meters per second
     Y: An 875-kilogram car traveling at 5 meters per second
     Z: A 148-gram pitched baseball moving at 45 meters per second
+- id: ms-set06-round10-q23-tossup
+  pdf: ms/set06/Round10.pdf
+  question: Which of the following molecules is an alkene [AL- keen]?
+  answer: X) C₂H₄
+  choices:
+    W: CH₄
+    X: C₂H₄
+    Y: C₃H₈
+    Z: C₅H₁₂
 - id: ms-set06-round14-q09-bonus
   pdf: ms/set06/Round14.pdf
   question: Bacteria are surviving in an anaerobic environment. The lack of oxygen forces the cells to generate which of the following via fermentation?
@@ -712,7 +1068,7 @@ questions:
     W: NAD⁺
     X: NADH
     Y: FAD⁺
-    Z: FADH2
+    Z: FADH₂
 - id: ms-set06-round14-q10-tossup
   pdf: ms/set06/Round14.pdf
   question: What is log_5 625 [log base 5 of 625]?
@@ -727,15 +1083,33 @@ questions:
   pdf: ms/set06/Round14.pdf
   question: What end product of glycolysis [gly-KOL-uh-sis] serves as an electron acceptor for oxidizing NADH back to NAD⁺?
   answer: PYRUVATE
+- id: ms-set06-round14-q21-tossup
+  pdf: ms/set06/Round14.pdf
+  question: During nitrogen fixation, lightning converts nitrogen gas into which of the following forms that can be used by living organisms?
+  answer: W) NO₃
+  choices:
+    W: NO₃
+    X: NH₄
+    Y: N₃
+    Z: CN₃
 - id: ms-set06-round16-q15-bonus
   pdf: ms/set06/Round16.pdf
-  question: Infrared spectroscopy is used to help identify various chemical compounds. Each functional group is identified by a peak at a particular wavelength. If a scientist synthesizes a fatty acid in the lab, which of the following peaks would indicate that impurities were present?
+  question: Infrared spectroscopy is used to help identify various chemical compounds. Each functional group is identified by a peak at a particular wavelength. If a scientist synthesizes a fatty acid in
+    the lab, which of the following peaks would indicate that impurities were present?
   answer: W) A PEAK INDICATING AN AMINO GROUP
   choices:
     W: A peak indicating an amino group
     X: A peak indicating a carboxylic acid –OH stretch
     Y: A peak indicating a carbon-carbon double bond
     Z: A peak indicating sp²-hybridized carbon-hydrogen bonds
+- id: ms-set06-round16-q23-tossup
+  pdf: ms/set06/Round16.pdf
+  question: If the pH of a weak acid solution is equal to its pKₐ, what is the ratio of the concentrations of the acid and its conjugate base?
+  answer: '1 (ACCEPT: 1 TO 1)'
+- id: ms-set06-round2-q03-tossup
+  pdf: ms/set06/Round2.pdf
+  question: What is the molecular formula for magnesium chloride?
+  answer: MgCl₂
 - id: ms-set06-round2-q11-bonus
   pdf: ms/set06/Round2.pdf
   question: Which of the following is the pH of a substance with a hydronium concentration of 1 × 10⁻¹³ moles per liter?
@@ -754,6 +1128,26 @@ questions:
     X: An object at rest cannot possess an amount of energy due to its mass
     Y: All objects have energy of being, or rest mass energy
     Z: Small relativistic objects all propagate at the speed of light
+- id: ms-set06-round4-q07-bonus
+  pdf: ms/set06/Round4.pdf
+  question: Which of the following represents a synthesis reaction?
+  answer: Z) N₂ + 3H₂ 2NH₃
+  choices:
+    W: Zn + HCl [yields] ZnCl₂ + H₂
+    X: AgNO₃ + HCl AgCl + HNO₃
+    Y: 2KClO₃ 2KCl + 3O₂
+    Z: N₂ + 3H₂ 2NH₃
+  flagged: true
+- id: ms-set06-round4-q20-bonus
+  pdf: ms/set06/Round4.pdf
+  question: Given the parallelogram with vertices , and , what are the coordinates of the fourth vertex if the sum of those two coordinates is as small as possible? (2, 6) (8, 6), (7, 2)
+  answer: '( )
+
+    1, 2'
+- id: ms-set06-round5-q11-bonus
+  pdf: ms/set06/Round5.pdf
+  question: Given the balanced chemical equation 4P + 5O₂ yields 2P₂Oₓ, what should x equal?
+  answer: '5'
 - id: ms-set07-ms-round-11-q03-bonus
   pdf: ms/set07/MS_Round-11.pdf
   question: Which of the following electron configurations represents an excited state energy level?
@@ -767,14 +1161,23 @@ questions:
   pdf: ms/set07/MS_Round-11.pdf
   question: Light with a frequency of 7.5 x 10¹⁴ hertz strikes a plate. What is this light’s wavelength, to the nearest 100 nanometers?
   answer: '400'
+- id: ms-set07-ms-round-12-q03-tossup
+  pdf: ms/set07/MS_Round-12.pdf
+  question: In the coordinate plane, the coordinates of P are (1, 4) and the coordinates of Q are (5, 0). What are the coordinates of the midpoint of segment PQ?
+  answer: (3, 2)
+- id: ms-set07-ms-round-13-q08-bonus
+  pdf: ms/set07/MS_Round-13.pdf
+  question: What is the fourth vertex, K, of parallelogram HIJK, if point H is (-2, -3), point I is (4, 4), and point J is (6, 7)?
+  answer: Y) (0, 0)
 - id: ms-set07-ms-round-13-q20-tossup
   pdf: ms/set07/MS_Round-13.pdf
   question: What is the coefficient of x² in the expansion of [open parenthesis 2 x minus 3 close parenthesis cubed]? 3 (2𝑥−3)
   answer: '-36'
 - id: ms-set07-ms-round-14-q02-bonus
   pdf: ms/set07/MS_Round-14.pdf
-  question: Bleach is a very strong disinfectant. It is a basic solution of NaOCl and, when mixed with water, forms ClO⁻ ions. Bleach should never be mixed with ammonia because the ClO⁻ ions react to form what deadly gas?
-  answer: 'CHLORAMINE (ACCEPT: NH2Cl or MONOCHLORAMINE; DO NOT ACCEPT:
+  question: Bleach is a very strong disinfectant. It is a basic solution of NaOCl and, when mixed with water, forms ClO⁻ ions. Bleach should never be mixed with ammonia because the ClO⁻ ions react to form
+    what deadly gas?
+  answer: 'CHLORAMINE (ACCEPT: NH₂Cl or MONOCHLORAMINE; DO NOT ACCEPT:
 
     CHLORINE)'
 - id: ms-set07-ms-round-14-q03-tossup
@@ -786,9 +1189,14 @@ questions:
     X: (1/2)¹⁰ [one half to the power of 10]
     Y: 1/2(20) [the product of one half and 20]
     Z: 1/2
+- id: ms-set07-ms-round-14-q09-tossup
+  pdf: ms/set07/MS_Round-14.pdf
+  question: The midpoint of a segment is the point (-1, 5). If one endpoint of the segment is (-3, 2), what are the coordinates of the other endpoint?
+  answer: (1, 8)
 - id: ms-set07-ms-round-15-q01-tossup
   pdf: ms/set07/MS_Round-15.pdf
-  question: In a milliliter of seawater one might expect to find 10⁴ members of the SAR11 clade of marine bacteria. Expressing your answer in scientific notation, how many SAR11 bacteria would one expect to find in a cubic meter of this seawater?
+  question: In a milliliter of seawater one might expect to find 10⁴ members of the SAR11 clade of marine bacteria. Expressing your answer in scientific notation, how many SAR11 bacteria would one expect
+    to find in a cubic meter of this seawater?
   answer: 1 X 10¹⁰
 - id: ms-set07-ms-round-15-q08-tossup
   pdf: ms/set07/MS_Round-15.pdf
@@ -799,6 +1207,10 @@ questions:
     X: 10²⁰
     Y: 10⁴⁰
     Z: 10¹⁰⁰
+- id: ms-set07-ms-round-15-q21-bonus
+  pdf: ms/set07/MS_Round-15.pdf
+  question: What form of nitrogen results from the reactions catalyzed by denitrifying bacteria?
+  answer: 'MOLECULAR (ACCEPT: N₂)'
 - id: ms-set07-ms-round-3-q06-tossup
   pdf: ms/set07/MS_Round-3.pdf
   question: A proton exchange membrane fuel cell exchanges which of the following ions?
@@ -823,6 +1235,19 @@ questions:
     X: Donates H⁺ that will be used to generate a proton gradient to drive the synthesis of ATP from ADP
     Y: Provides H⁺ to reduce NADPH to NADP⁺
     Z: Generates oxygen through hydrolysis
+- id: ms-set07-ms-round-7-q18-tossup
+  pdf: ms/set07/MS_Round-7.pdf
+  question: Which of the following is NOT required for photosynthesis to occur?
+  answer: Y) C₆H₁₂O₂
+  choices:
+    W: CO₂
+    X: H₂O
+    Y: C₆H₁₂O₂
+    Z: Photons
+- id: ms-set07-ms-round-9-q09-tossup
+  pdf: ms/set07/MS_Round-9.pdf
+  question: What is the equation of the line tangent to the circle x y at the point with coordinates (3, 0)? 2 2 + = 9
+  answer: x
 - id: ms-set07-ms-round-9-q13-tossup
   pdf: ms/set07/MS_Round-9.pdf
   question: A single-cell organism, Escherichia coli [e-schuh-ri-KEE-uh koh-LY], contains DNA molecules of about 5 X 10⁶ nucleotides [NOO-klee-uh-tyds]. What is the shape of nuclear material in E. coli?
@@ -836,6 +1261,10 @@ questions:
     X: 2πr²
     Y: 3πr²
     Z: 4πr²
+- id: ms-set08-round-1-a-q21-tossup
+  pdf: ms/set08/Round-1-A.pdf
+  question: Ozone is an important gas in the stratosphere. What is the chemical formula of ozone?
+  answer: O₃
 - id: ms-set08-round-12-a-q06-tossup
   pdf: ms/set08/Round-12-A.pdf
   question: If (x²)³ [the quantity x squared cubed] = 64, what is the value of x?
@@ -845,9 +1274,34 @@ questions:
     X: '4'
     Y: '16'
     Z: '64'
+- id: ms-set08-round-12-a-q18-tossup
+  pdf: ms/set08/Round-12-A.pdf
+  question: A triangle has vertices (6, 7), (11, 9) and (3, 8). After undergoing a particular transformation, its corresponding new vertices are (8, 10), (13, 12) and (5, 11), respectively. What type of
+    transformation did it undergo?
+  answer: X) TRANSLATION
+- id: ms-set08-round-13-a-q01-bonus
+  pdf: ms/set08/Round-13-A.pdf
+  question: The Paleocene-Eocene [PAY-lee- uh-seen EE-uh- seen] Thermal Maximum (PETM) was an event marked by major changes on Earth that occurred about 55 million years ago. Which of the following is NOT
+    true of the PETM?
+  answer: Y) GREENHOUSE GASES SUCH AS CO₂ WERE MUCH LOWER
+  choices:
+    W: Global temperature rose by about 6°C
+    X: Carbonate deposits in the world’s oceans dissolved
+    Y: Greenhouse gases such as CO₂ were much lower
+    Z: Deep-sea extinctions of marine organisms occurred
+- id: ms-set08-round-13-a-q08-bonus
+  pdf: ms/set08/Round-13-A.pdf
+  question: Which of the following is NOT a product of the Krebs, or tricarboxylic [trahy-kahr-bok-SIL-ik] acid (TCA) cycle?
+  answer: Y) H₂O
+  choices:
+    W: ATP
+    X: NADH
+    Y: H₂O
+    Z: CO₂
 - id: ms-set08-round-13-a-q15-bonus
   pdf: ms/set08/Round-13-A.pdf
-  question: Harry is exerting a force of 10 newtons on a box of mass 5 kilograms in the positive x direction while Sally exerts a force of 15 newtons on the same box but in the negative x direction. What is the magnitude of the acceleration of the box in m/s²?
+  question: Harry is exerting a force of 10 newtons on a box of mass 5 kilograms in the positive x direction while Sally exerts a force of 15 newtons on the same box but in the negative x direction. What
+    is the magnitude of the acceleration of the box in m/s²?
   answer: Y) 1
   choices:
     W: '0'
@@ -872,6 +1326,11 @@ questions:
     X: Carbon dioxide is transformed to sugar
     Y: NADP⁺ is converted to NADPH
     Z: ADP is converted to ATP
+- id: ms-set08-round-16-a-q08-bonus
+  pdf: ms/set08/Round-16-A.pdf
+  question: The U.S. Department of Energy is currently developing methods aimed at carbon capture, utilization, and storage (CCUS). How can the CO₂ captured in this way also be used to increase energy output
+    in the U.S.?
+  answer: W) INCREASED OUTPUT AT OIL FIELDS
 - id: ms-set08-round-16-a-q13-bonus
   pdf: ms/set08/Round-16-A.pdf
   question: 2³⁰ is nearest which of the following powers of 10?
@@ -883,7 +1342,8 @@ questions:
     Z: 10¹²
 - id: ms-set08-round-16-a-q19-bonus
   pdf: ms/set08/Round-16-A.pdf
-  question: On the domain 5 ≤ x ≤ 12 [5 is less than or equal to x is less than or equal to 12], what is the maximum y-value of the parabola with equation y = 17 - (x + 7)² [y equals 17 minus the square of the quantity x plus 7]?
+  question: On the domain 5 ≤ x ≤ 12 [5 is less than or equal to x is less than or equal to 12], what is the maximum y-value of the parabola with equation y = 17 - (x + 7)² [y equals 17 minus the square
+    of the quantity x plus 7]?
   answer: '-127'
 - id: ms-set08-round-17-a-q06-tossup
   pdf: ms/set08/Round-17-A.pdf
@@ -895,16 +1355,28 @@ questions:
   answer: '-25/8 (ACCEPT: -3 1/8)'
 - id: ms-set08-round-17-a-q23-tossup
   pdf: ms/set08/Round-17-A.pdf
-  question: A cycloid is generated by tracing a point on the edge of a circle as the circle is rolled along a line. The formula for finding the area under a single lobe of this figure is 3πr² [3 times pi times r squared], where r is the radius of the circle. What fraction of the area of a cycloid generated by a circle of radius r is the area of a cycloid generated by a circle of radius r/2 [r divided by 2]?
+  question: A cycloid is generated by tracing a point on the edge of a circle as the circle is rolled along a line. The formula for finding the area under a single lobe of this figure is 3πr² [3 times pi
+    times r squared], where r is the radius of the circle. What fraction of the area of a cycloid generated by a circle of radius r is the area of a cycloid generated by a circle of radius r/2 [r divided
+    by 2]?
   answer: 1/4
 - id: ms-set08-round-2-a-q06-bonus
   pdf: ms/set08/Round-2-A.pdf
   question: 'Use the distributive property to rewrite the following expression: 6t(4s - 3t + 7) [6t times the quantity 4s minus 3t plus 7].'
   answer: '24ts - 18t² + 42t (ACCEPT: 24st - 18t² + 42t)'
+- id: ms-set08-round-2-a-q14-bonus
+  pdf: ms/set08/Round-2-A.pdf
+  question: 'What are the reactants in the equation: NaOH + HCl → H₂O + NaCl?'
+  answer: 'NaOH, HCl (ACCEPT: SODIUM HYDROXIDE, HYDROGEN CHLORIDE OR
+
+    HYDROCHLORIC ACID)'
 - id: ms-set08-round-3-a-q16-tossup
   pdf: ms/set08/Round-3-A.pdf
   question: Express 81ˣ [81 raised to the power of x] with a prime base.
   answer: 3⁴ˣ
+- id: ms-set08-round-3-a-q17-bonus
+  pdf: ms/set08/Round-3-A.pdf
+  question: On a sunny day, if the stomata on a plant leaf are forced to close, what two molecules, used by animals, would be prevented from leaving the leaf?
+  answer: 'OXYGEN (ACCEPT: O₂) AND WATER (ACCEPT: H₂O)'
 - id: ms-set08-round-4-a-q03-bonus
   pdf: ms/set08/Round-4-A.pdf
   question: 'Simplify the expression: -3x + 12x³ – 17x² + 5x³ – 7x + 11x².'
@@ -913,6 +1385,18 @@ questions:
   pdf: ms/set08/Round-4-A.pdf
   question: 'Consider the following expression: 5x² + 16xy – 7y². What is the coefficient of the second term?'
   answer: '16'
+- id: ms-set08-round-5-a-q09-bonus
+  pdf: ms/set08/Round-5-A.pdf
+  question: By weight, what is the dominant chemical compound constituent of granites?
+  answer: 'SILICON DIOXIDE (ACCEPT: SILICA, SiO₂)'
+- id: ms-set08-round-5-a-q13-bonus
+  pdf: ms/set08/Round-5-A.pdf
+  question: What two inorganic compounds are required for photosynthesis?
+  answer: 'CARBON DIOXIDE (ACCEPT: CO₂) AND WATER (ACCEPT: H₂O)'
+- id: ms-set08-round-5-a-q18-bonus
+  pdf: ms/set08/Round-5-A.pdf
+  question: 'Convert the following equation to slope-intercept form: y – 14 = 6(x – 5).'
+  answer: y = 6x – 16
 - id: ms-set08-round-6-a-q07-tossup
   pdf: ms/set08/Round-6-A.pdf
   question: Which of the following is an example of a linear equation?
@@ -931,10 +1415,23 @@ questions:
     X: The base of a right isosceles triangle with hypotenuse 7
     Y: The radius of a circle with circumference 2π
     Z: e² [e raised to the second power]
+- id: ms-set08-round-6-a-q21-tossup
+  pdf: ms/set08/Round-6-A.pdf
+  question: Carbon Capture and Sequestration (CCS) in deep ocean is no longer considered a promising alternative to releasing large quantities of carbon dioxide into the atmosphere. This is due to what
+    chemical change that is believed to result from excess CO₂ in the ocean?
+  answer: ACIDIFICATION
+- id: ms-set08-round-7-a-q03-bonus
+  pdf: ms/set08/Round-7-A.pdf
+  question: The amount of CO₂ produced from burning natural gas will be what percent of the CO₂ produced from burning coal, for the same amount of energy output?
+  answer: X) 50%
 - id: ms-set08-round-7-a-q17-tossup
   pdf: ms/set08/Round-7-A.pdf
   question: The solar wind is essentially the Sun's atmosphere boiling off. What ion makes up 96% of the solar wind?
   answer: 'HYDROGEN (ACCEPT: H⁺; DO NOT ACCEPT: ALPHA PARTICLES)'
+- id: ms-set08-round-8-a-q16-bonus
+  pdf: ms/set08/Round-8-A.pdf
+  question: 'Evaluate the following: log₂₁₆6 [log base two hundred sixteen of 6].'
+  answer: 1/3
 - id: ms-set08-round-8-a-q16-tossup
   pdf: ms/set08/Round-8-A.pdf
   question: What is the value of (1/2)⁻² [one-half raised to the negative two power]?
@@ -944,6 +1441,29 @@ questions:
     X: -1/4
     Y: 1/4
     Z: '4'
+- id: ms-set08-round-9-a-q15-bonus
+  pdf: ms/set08/Round-9-A.pdf
+  question: Provided x is a value for which it is defined, simplify the expression ((cid:1876)√8(cid:3398) √32)/ (x² – 4) [the fraction with numerator x times the square root of 8 minus the square root
+    of 32, and denominator x squared minus 4]
+  answer: X) (2√2)/(x+2)
+  choices:
+    W: (x+ 2)/ (x√2) [the fraction with numerator x plus 2 and denominator x times the square root of 2]
+    X: (2√2)/(x+2) [the fraction with numerator 2 times the square root of 2 and denominator x plus 2]
+    Y: (2-x)/(2√2) [the fraction with numerator 2 minus x and denominator 2 times the square root of 2]
+    Z: (x-2)/(2√2) [the fraction with numerator x minus 2 and denominator 2 times the square root of 2]
+  flagged: true
+- id: ms-set09-regionalms-10a-q06-bonus
+  pdf: ms/set09/RegionalMS_10A.pdf
+  question: What is the common name of the chemical NH₃?
+  answer: 'AMMONIA (DO NOT ACCEPT: AMMONIUM)'
+- id: ms-set09-regionalms-10a-q21-bonus
+  pdf: ms/set09/RegionalMS_10A.pdf
+  question: What atmospheric gas is most responsible for ocean acidification?
+  answer: CARBON DIOXIDE (CO₂)
+- id: ms-set09-regionalms-10a-q23-bonus
+  pdf: ms/set09/RegionalMS_10A.pdf
+  question: What functional group is represented by –NH₂?
+  answer: 'AMINE (ACCEPT: AMINO)'
 - id: ms-set09-regionalms-11a-q03-tossup
   pdf: ms/set09/RegionalMS_11A.pdf
   question: 'Solve the following equation for x: -2x² + 2 = 0.'
@@ -952,6 +1472,10 @@ questions:
   pdf: ms/set09/RegionalMS_11A.pdf
   question: Giving your answers in scientific notation to two significant figures, how many atoms of nitrogen and oxygen, respectively, are found in one mole of dinitrogen tetraoxide?
   answer: 'NITROGEN: 1.2 x 10²⁴ OXYGEN: 2.4 x 10²⁴'
+- id: ms-set09-regionalms-12a-q05-bonus
+  pdf: ms/set09/RegionalMS_12A.pdf
+  question: What is the chemical name of Al₂O₃?
+  answer: ALUMINUM OXIDE
 - id: ms-set09-regionalms-12a-q15-tossup
   pdf: ms/set09/RegionalMS_12A.pdf
   question: How many points of intersection do the graphs of the functions f(x) = x² and g(x) = x⁴ have?
@@ -965,6 +1489,14 @@ questions:
     X: (4, -3)
     Y: (4, 2 times square root of 2)
     Z: (4, 3 times square root of 2)
+- id: ms-set09-regionalms-12a-q23-bonus
+  pdf: ms/set09/RegionalMS_12A.pdf
+  question: What is the common name of the acid HClO₂?
+  answer: CHLOROUS ACID
+- id: ms-set09-regionalms-13a-q02-bonus
+  pdf: ms/set09/RegionalMS_13A.pdf
+  question: The three vertices of a triangle have coordinates (-2, 6), (2, 1), and (4, 7). The longest side of the triangle is opposite which of these three vertices?
+  answer: Y) (4, 7)
 - id: ms-set09-regionalms-13a-q09-bonus
   pdf: ms/set09/RegionalMS_13A.pdf
   question: 'Simplify the following expression, if a and b are non-zero: open parenthesis 96a⁷b³ – 64a³b close parenthesis over 8a²b.'
@@ -981,6 +1513,15 @@ questions:
   pdf: ms/set09/RegionalMS_16A.pdf
   question: In terms of real numbers p and q, for what value of x is the function -x² + px + q maximized?
   answer: p/2
+- id: ms-set09-regionalms-16a-q22-bonus
+  pdf: ms/set09/RegionalMS_16A.pdf
+  question: 'For the decomposition of gaseous N₂O₄to form two gaseous NO₂molecules, identify all of the following three changes that would shift the equilibrium to the products: 1) Addition of helium gas;
+    2) Removal of NO₂; 3) Isothermal compression of the container.'
+  answer: '2'
+- id: ms-set09-regionalms-16a-q23-tossup
+  pdf: ms/set09/RegionalMS_16A.pdf
+  question: What products are formed from the reaction of sodium hydroxide and hydrochloric acid?
+  answer: 'WATER AND SALT (ACCEPT: H₂O AND NaCl)'
 - id: ms-set09-regionalms-17a-q16-tossup
   pdf: ms/set09/RegionalMS_17A.pdf
   question: Which of the following electron configurations would be the most chemically stable?
@@ -994,6 +1535,15 @@ questions:
   pdf: ms/set09/RegionalMS_17A.pdf
   question: What is the greatest common factor of the terms in the polynomial 3x²y² + 12yz² + 6xy³z?
   answer: 3y
+- id: ms-set09-regionalms-2-q15-tossup
+  pdf: ms/set09/RegionalMS_2.pdf
+  question: Which of the following is the correct chemical formula of rock salt?
+  answer: X) NaCl
+  choices:
+    W: MgCl₂
+    X: NaCl
+    Y: LiCl
+    Z: NaF
 - id: ms-set09-regionalms-2-q20-tossup
   pdf: ms/set09/RegionalMS_2.pdf
   question: What is the value of 3⁰ + 2⁻¹ – 3?
@@ -1014,11 +1564,15 @@ questions:
 - id: ms-set09-regionalms-5a-q16-bonus
   pdf: ms/set09/RegionalMS_5A.pdf
   question: 'Given that x represents a number for which the denominator is defined, simplify the following expression completely: the fraction with numerator x² + 4x + 4 and denominator x² – x – 6.'
-  answer: (x + 2) /(x – 3)
+  answer: (x + 2)/(x – 3)
 - id: ms-set09-regionalms-6a-q10-bonus
   pdf: ms/set09/RegionalMS_6A.pdf
   question: 'If x and y are positive, simplify the following expression: the fraction with numerator 4x⁵y⁻¹ and denominator 3x⁻⁴y².'
   answer: (4x⁹)/(3y³)
+- id: ms-set09-regionalms-6a-q17-bonus
+  pdf: ms/set09/RegionalMS_6A.pdf
+  question: What is the chemical formula of magnesium nitrate?
+  answer: Mg(NO₃)₂
 - id: ms-set09-regionalms-7a-q01-bonus
   pdf: ms/set09/RegionalMS_7A.pdf
   question: Simplify 3x² times open parenthesis 2x – 8 + 5x³ close parenthesis minus open parenthesis 4x⁵ + 7x close parenthesis.
@@ -1032,6 +1586,10 @@ questions:
     X: -1/7
     Y: 1/7
     Z: '7'
+- id: ms-set09-regionalms-8a-q05-bonus
+  pdf: ms/set09/RegionalMS_8A.pdf
+  question: 'Balance the following equation using simplest whole number coefficients: Al + HCl yields AlCl₃+ H₂'
+  answer: 2Al + 6HCl yields 2AlCl₃+ 3H₂
 - id: ms-set09-regionalms-8a-q22-bonus
   pdf: ms/set09/RegionalMS_8A.pdf
   question: 'What are the sum of the roots and the product of the roots, respectively, for the following quadratic equation: 2x² + 6x – 5 = 0'
@@ -1044,10 +1602,19 @@ questions:
   pdf: ms/set09/RegionalMS_9A.pdf
   question: Given that f = -1, g = 7, and h = -10, what is h² + fgh?
   answer: '170'
+- id: ms-set09-regionalms-9a-q17-bonus
+  pdf: ms/set09/RegionalMS_9A.pdf
+  question: 'In geologic sequestration, carbon dioxide is often pumped back into the ground to replace other substances that are being removed. Identify all of the following replacements that are currently
+    taking place: 1) CO₂ replaces methane gas; 2) CO₂ replaces crude oil; 3) CO₂ replaces potable water.'
+  answer: 1 and 2
 - id: ms-set10-10a-ms-reg-2016-q21-tossup
   pdf: ms/set10/10A_MS_Reg_2016.pdf
   question: What is 11² – 9²?
   answer: '40'
+- id: ms-set10-11a-ms-reg-2016-q06-bonus
+  pdf: ms/set10/11A_MS_Reg_2016.pdf
+  question: How many moles of H₃PO₄ have the same number of hydrogen atoms as 9 moles of Ba(OH)₂?
+  answer: '6'
 - id: ms-set10-12a-ms-reg-2016-q11-tossup
   pdf: ms/set10/12A_MS_Reg_2016.pdf
   question: What formula predicts the energy yield of fission, where a quantity of mass is annihilated?
@@ -1062,7 +1629,8 @@ questions:
   answer: '120'
 - id: ms-set10-12a-ms-reg-2016-q21-tossup
   pdf: ms/set10/12A_MS_Reg_2016.pdf
-  question: 'For what real numbers is the following rational function not defined: the fraction with numerator x times open parenthesis x² – 4 close parenthesis and denominator open parenthesis x + 2 close parenthesis times open parenthesis x – 5 close parenthesis?'
+  question: 'For what real numbers is the following rational function not defined: the fraction with numerator x times open parenthesis x² – 4 close parenthesis and denominator open parenthesis x + 2 close
+    parenthesis times open parenthesis x – 5 close parenthesis?'
   answer: -2 and 5
 - id: ms-set10-13a-ms-reg-2016-q10-tossup
   pdf: ms/set10/13A_MS_Reg_2016.pdf
@@ -1077,6 +1645,15 @@ questions:
     X: y = –2
     Y: x = 2
     Z: y = 2
+- id: ms-set10-14a-ms-reg-2016-q21-bonus
+  pdf: ms/set10/14A_MS_Reg_2016.pdf
+  question: Which of the following is the correctly balanced equation for the electrolysis of water?
+  answer: Y) 2H₂O YIELDS 2H₂ + O₂
+  choices:
+    W: H₂O yields H₂ + O₂
+    X: H₂ + O₂ yields H₂O
+    Y: 2H₂O yields 2H₂ + O₂
+    Z: 2H₂ + O₂ yields 2H₂O
 - id: ms-set10-15a-ms-reg-2016-q01-bonus
   pdf: ms/set10/15A_MS_Reg_2016.pdf
   question: If a photon has a wavelength of 300 nanometers, then, in scientific notation with one significant figure, what is its frequency in hertz?
@@ -1116,8 +1693,14 @@ questions:
   answer: '163'
 - id: ms-set10-2a-ms-reg-2016-q12-bonus
   pdf: ms/set10/2A_MS_Reg_2016.pdf
-  question: In some materials, an electrical signal travels at about two-thirds the speed of light. Giving your answer in scientific notation to one significant figure and in meters per second, what is the speed of this signal?
+  question: In some materials, an electrical signal travels at about two-thirds the speed of light. Giving your answer in scientific notation to one significant figure and in meters per second, what is
+    the speed of this signal?
   answer: 2 × 10⁸
+- id: ms-set10-3a-ms-reg-2016-q07-bonus
+  pdf: ms/set10/3A_MS_Reg_2016.pdf
+  question: Most of the CO₂ presently entering Earth's atmosphere is generated by human activities. Which of the following is closest to the percentage of CO₂ released into the atmosphere by land and sea
+    volcanoes combined?
+  answer: W) 1
 - id: ms-set10-3a-ms-reg-2016-q19-tossup
   pdf: ms/set10/3A_MS_Reg_2016.pdf
   question: What is the leading coefficient of the polynomial x⁴ – 2x² – 2x + 4?
@@ -1126,10 +1709,18 @@ questions:
   pdf: ms/set10/4A_MS_Reg_2016.pdf
   question: How many real solutions are there to the equation 2x² – 3x + 4 = 0?
   answer: '0 (ACCEPT: NONE)'
+- id: ms-set10-4a-ms-reg-2016-q07-tossup
+  pdf: ms/set10/4A_MS_Reg_2016.pdf
+  question: What is the chemical formula of the mineral quartz?
+  answer: SiO₂
 - id: ms-set10-4a-ms-reg-2016-q10-tossup
   pdf: ms/set10/4A_MS_Reg_2016.pdf
   question: What is 2³ – 3²?
   answer: –1
+- id: ms-set10-5a-ms-reg-2016-q03-bonus
+  pdf: ms/set10/5A_MS_Reg_2016.pdf
+  question: What group of pollutants is formed during combustion when nitrogen and oxygen react?
+  answer: 'NOₓ (ACCEPT: NITROGEN OXIDES)'
 - id: ms-set10-5a-ms-reg-2016-q14-tossup
   pdf: ms/set10/5A_MS_Reg_2016.pdf
   question: 'Express the following number in scientific notation: 3,250,000.'
@@ -1138,6 +1729,23 @@ questions:
   pdf: ms/set10/6A_MS_Reg_2016.pdf
   question: If the product of two binomials is h² + 2h – 120 and one factor is h – 10, what is the other factor?
   answer: h + 12
+- id: ms-set10-7a-ms-reg-2016-q19-tossup
+  pdf: ms/set10/7A_MS_Reg_2016.pdf
+  question: What is the common name of the NH₄+ ion?
+  answer: AMMONIUM
+- id: ms-set10-7a-ms-reg-2016-q21-bonus
+  pdf: ms/set10/7A_MS_Reg_2016.pdf
+  question: Which of the following is a diprotic acid?
+  answer: X) H₂SO₄
+  choices:
+    W: HCl
+    X: H₂SO₄
+    Y: H₃PO₄
+    Z: HC₂H₃O₂
+- id: ms-set10-8a-ms-reg-2016-q01-tossup
+  pdf: ms/set10/8A_MS_Reg_2016.pdf
+  question: What iron cofactor is found in the human respiratory pigment in blood?
+  answer: 'HEME (DO NOT ACCEPT: FE₂)'
 - id: ms-set10-8a-ms-reg-2016-q14-bonus
   pdf: ms/set10/8A_MS_Reg_2016.pdf
   question: A particle has potential energy defined by the equation U = 6x³ joules, where x is in meters. What is the force, in newtons, on the particle at x = 1 meter?
@@ -1146,6 +1754,15 @@ questions:
   pdf: ms/set10/8A_MS_Reg_2016.pdf
   question: To the nearest power of 10, how many stars are in our solar system?
   answer: 'ONE (ACCEPT: 10⁰)'
+- id: ms-set10-9a-ms-reg-2016-q08-tossup
+  pdf: ms/set10/9A_MS_Reg_2016.pdf
+  question: Which of the following phenomena is NOT related to burning fossil fuels?
+  answer: X) MAGNETIC REVERSALS
+  choices:
+    W: Increased atmospheric CO₂ levels
+    X: Magnetic reversals
+    Y: Acid rain
+    Z: Mercury pollution
 - id: ms-set10-9a-ms-reg-2016-q09-bonus
   pdf: ms/set10/9A_MS_Reg_2016.pdf
   question: Which of the following translations changes the graph of y = x² into that of y = open parenthesis x + 3 close parenthesis squared plus 6?
@@ -1171,10 +1788,26 @@ questions:
   pdf: ms/set11/MS_12A.pdf
   question: 'Solve the following equation for x over the negative integers: x⁴ – 15x² + 54 = 0'
   answer: –3
+- id: ms-set11-ms-13a-q05-bonus
+  pdf: ms/set11/MS_13A.pdf
+  question: What is the area of a triangle whose three vertices are located at (2, –3), (2, 7), and (6, 9)?
+  answer: '20'
+- id: ms-set11-ms-13a-q15-bonus
+  pdf: ms/set11/MS_13A.pdf
+  question: 'Order the following three dissolved ions from most abundant to least abundant in the Earth''s oceans: 1) Na+; 2) Cl-; 3) Mg₂+.'
+  answer: 2, 1, 3
 - id: ms-set11-ms-13a-q21-tossup
   pdf: ms/set11/MS_13A.pdf
   question: Name one of the linear factors of x² – x – 72.
   answer: x – 9 OR x + 8 (must give at least one)
+- id: ms-set11-ms-14a-q11-bonus
+  pdf: ms/set11/MS_14A.pdf
+  question: What is the empirical formula of glucose?
+  answer: CH₂O
+- id: ms-set11-ms-14a-q11-tossup
+  pdf: ms/set11/MS_14A.pdf
+  question: What is the IUPAC name of N₂O?
+  answer: DINITROGEN MONOXIDE
 - id: ms-set11-ms-15a-q10-tossup
   pdf: ms/set11/MS_15A.pdf
   question: 'Identify all of the following three numbers that are in the domain of the function f of x equals the square root of open parenthesis 36 – x² close parenthesis: 1) –7; 2) –6; 3) –5.'
@@ -1189,11 +1822,12 @@ questions:
   answer: '540'
 - id: ms-set11-ms-16a-q13-bonus
   pdf: ms/set11/MS_16A.pdf
-  question: What is the oxidation number of sulfur in the sulfate ion, SO4²⁻?
+  question: What is the oxidation number of sulfur in the sulfate ion, SO₄²⁻?
   answer: +6 (must say the +)
 - id: ms-set11-ms-17a-q14-bonus
   pdf: ms/set11/MS_17A.pdf
-  question: The tire on your unicycle is inflated to a pressure of 1.0 x 10⁶ pascals. The total weight of you and your unicycle is 1000 newtons. What is the area of the tire, in square meters, that is in contact with the road when you are riding?
+  question: The tire on your unicycle is inflated to a pressure of 1.0 x 10⁶ pascals. The total weight of you and your unicycle is 1000 newtons. What is the area of the tire, in square meters, that is in
+    contact with the road when you are riding?
   answer: '0.001'
 - id: ms-set11-ms-2-q04-bonus
   pdf: ms/set11/MS_2.pdf
@@ -1224,6 +1858,19 @@ questions:
   pdf: ms/set11/MS_3A.pdf
   question: 'Solve the following equation for x: x² – 7x – 120 = 0.'
   answer: -8, 15 (must give both answers)
+- id: ms-set11-ms-3a-q19-bonus
+  pdf: ms/set11/MS_3A.pdf
+  question: How many atoms of magnesium are present in two molecules of the compound Mg₃N₂?
+  answer: Y) 6
+- id: ms-set11-ms-4a-q05-tossup
+  pdf: ms/set11/MS_4A.pdf
+  question: For which of the following molecules would elemental analysis give you the molecular formula?
+  answer: X) SiO₂
+  choices:
+    W: C₃H₆O₉
+    X: SiO₂
+    Y: C₆H₁₄
+    Z: H₈O₈
 - id: ms-set11-ms-4a-q07-tossup
   pdf: ms/set11/MS_4A.pdf
   question: 'Simplify the following expression: a⁷ times a⁵'
@@ -1232,6 +1879,10 @@ questions:
   pdf: ms/set11/MS_4A.pdf
   question: 'Find the value of the following expression: open parenthesis 49² + 49 close parenthesis divided by 49.'
   answer: '50'
+- id: ms-set11-ms-4a-q21-bonus
+  pdf: ms/set11/MS_4A.pdf
+  question: If 6 molecules of CO₂ and 6 molecules of H₂O combine to form one glucose molecule, how many molecules of O₂ are also produced?
+  answer: '6'
 - id: ms-set11-ms-5a-q04-bonus
   pdf: ms/set11/MS_5A.pdf
   question: What is the equation of the axis of symmetry for the graph of x = y² + 8y + 30?
@@ -1269,26 +1920,95 @@ questions:
   pdf: ms/set11/MS_9A.pdf
   question: Find the coordinates of all points of intersection of the parabola with equation y = x² + 7x + 10 and the line with equation y = –x – 6.
   answer: (–4, –2)
+- id: ms-set12-msround-1-q09-bonus
+  pdf: ms/set12/MSRound-1.pdf
+  question: What is the IUPAC name of AgNO₃?
+  answer: 'SILVER NITRATE (ACCEPT: SILVER ONE NITRATE)'
 - id: ms-set12-msround-1-q14-bonus
   pdf: ms/set12/MSRound-1.pdf
   question: Give one of the linear factors of 6x² – 31x + 35
   answer: 3x – 5 OR 2x – 7 (must give at least one)
+- id: ms-set12-msround-1-q16-tossup
+  pdf: ms/set12/MSRound-1.pdf
+  question: Dry ice is the solid form of what molecule?
+  answer: 'CARBON DIOXIDE (ACCEPT: CO₂)'
+- id: ms-set12-msround-1-q21-bonus
+  pdf: ms/set12/MSRound-1.pdf
+  question: What is the length of the hypotenuse of the right triangle with vertices at (4, 4), (10, 4), and (4, 8)?
+  answer: 2√13
 - id: ms-set12-msround-10-q06-bonus
   pdf: ms/set12/MSRound-10.pdf
   question: Sunlight takes approximately 8 minutes to reach Earth. What integer power of 10 is nearest the number of meters in one astronomical unit?
   answer: '11 (ACCEPT: 10¹¹)'
+- id: ms-set12-msround-10-q07-bonus
+  pdf: ms/set12/MSRound-10.pdf
+  question: Bioethanol is often treated with molecular [moh-LEK-yoo-lur] sieves [sivs] or zeolites before it is mixed with gasoline to make E10. What substance is being removed from the ethanol during this
+    treatment?
+  answer: 'WATER (ACCEPT: H₂O)'
+- id: ms-set12-msround-10-q18-bonus
+  pdf: ms/set12/MSRound-10.pdf
+  question: When uranium is inside a nuclear fuel rod, it is a compound in the form of black pellets. What is its chemical formula?
+  answer: UO₂
 - id: ms-set12-msround-10-q21-tossup
   pdf: ms/set12/MSRound-10.pdf
   question: If the product of two binomials is h² + 10h – 144 and one factor is h – 8, what is the other factor?
   answer: h + 18
+- id: ms-set12-msround-11-q04-bonus
+  pdf: ms/set12/MSRound-11.pdf
+  question: Scientists at Pacific Northwest National Lab are studying a new generation of catalysts that accelerate the polymerization [pawl-ih-mer-eh-ZAY-shun] of ethylene [ETH-il-een] to form plastic
+    water bottles, windshield glass, and other modern polymers. What is the empirical formula of the polymer product polyethylene?
+  answer: CH₂
+- id: ms-set12-msround-12-q09-tossup
+  pdf: ms/set12/MSRound-12.pdf
+  question: Scientists at Lawrence Livermore National Laboratory have developed a laser-based tabletop device to measure carbon-14 concentrations. Biological samples must be homogenized, dried, and combusted
+    before they are measured. In what compound does the spectrometer measure the carbon-14 abundance?
+  answer: 'CARBON DIOXIDE (ACCEPT: CO₂)'
+- id: ms-set12-msround-12-q12-tossup
+  pdf: ms/set12/MSRound-12.pdf
+  question: Researchers at Argonne National Lab Chemical Sciences and Engineering Division are studying the decomposition of H₂CO into H₂ and CO. If they are specifically examining the hydrogen-carbon bond
+    stretching and breaking, what type of structure are they examining?
+  answer: Y) TRANSITION STATE
+- id: ms-set12-msround-12-q21-tossup
+  pdf: ms/set12/MSRound-12.pdf
+  question: What is the chemical formula of the mineral quartz?
+  answer: SiO₂
+- id: ms-set12-msround-13-q05-tossup
+  pdf: ms/set12/MSRound-13.pdf
+  question: Rice paddies are flooded fields. Due to microscopic organisms in this swampy environment, rice paddies contribute nearly 20% of all global emissions of what greenhouse gas?
+  answer: 'METHANE (ACCEPT: CH₄)'
+- id: ms-set12-msround-13-q07-bonus
+  pdf: ms/set12/MSRound-13.pdf
+  question: 'Identify all of the following four molecules that are polar: 1) CH₄; 2) NH₃; 3) H₂O; 4) HF.'
+  answer: 2, 3, 4
 - id: ms-set12-msround-13-q13-bonus
   pdf: ms/set12/MSRound-13.pdf
   question: What is the remainder when the polynomial x³ + 2x² + x – 7 is divided by x + 4?
   answer: –43
+- id: ms-set12-msround-13-q15-bonus
+  pdf: ms/set12/MSRound-13.pdf
+  question: What is the formal charge on the central nitrogen atom in nitrous oxide, which has the formula N₂O?
+  answer: '+1 (ACCEPT: 1)'
 - id: ms-set12-msround-14-q09-bonus
   pdf: ms/set12/MSRound-14.pdf
   question: Given the prime factorizations of the following two numbers, what is their greatest common divisor? 2⁵ times 5² times 7 and 2² times 3³ times 5 times 7²
   answer: '140'
+- id: ms-set12-msround-14-q17-tossup
+  pdf: ms/set12/MSRound-14.pdf
+  question: What is the chemical formula for ferric oxide?
+  answer: Fe₂O₃
+- id: ms-set12-msround-14-q20-tossup
+  pdf: ms/set12/MSRound-14.pdf
+  question: The explosive power of TNT is due to the presence of what functional group?
+  answer: 'NITRO (ACCEPT: NO₂)'
+- id: ms-set12-msround-15-q01-tossup
+  pdf: ms/set12/MSRound-15.pdf
+  question: Researchers at Lawrence Berkeley National Lab have developed covalent [koh-VAY-lent] organic frameworks capable of partially reducing CO₂ to what compound used in the production of fuels, pharmaceuticals,
+    and plastics?
+  answer: 'CARBON MONOXIDE (ACCEPT: CO)'
+- id: ms-set12-msround-15-q05-tossup
+  pdf: ms/set12/MSRound-15.pdf
+  question: What hydrogen-containing compound comprises the upper-most cloud layers on Jupiter?
+  answer: 'AMMONIA (ACCEPT: NH₃, DO NOT ACCEPT: AMMONIUM)'
 - id: ms-set12-msround-15-q06-tossup
   pdf: ms/set12/MSRound-15.pdf
   question: Which of the following translations changes the graph of y = x² into that of y = open parenthesis x + 4 close parenthesis squared minus 6?
@@ -1306,10 +2026,15 @@ questions:
   pdf: ms/set12/MSRound-15.pdf
   question: What is the degree of the product of the three binomials x + 3, x⁵ + x³, and x⁴ – 4?
   answer: '10'
+- id: ms-set12-msround-16-q01-tossup
+  pdf: ms/set12/MSRound-16.pdf
+  question: Researchers at Oak Ridge National Lab found that exposing a solution of guanidine [GWAH-nih-deen] to air resulted in the formation of carbonate crystals, indicating absorption of what atmospheric
+    compound?
+  answer: 'CARBON DIOXIDE (ACCEPT: CO₂)'
 - id: ms-set12-msround-16-q05-tossup
   pdf: ms/set12/MSRound-16.pdf
   question: What are the chemical formulas for the products of the autoprotolysis of water?
-  answer: 'H3O⁺ and OH⁻ (IN ANY ORDER, DO NOT ACCEPT: H⁺)'
+  answer: 'H₃O⁺ and OH⁻ (IN ANY ORDER, DO NOT ACCEPT: H⁺)'
 - id: ms-set12-msround-16-q06-bonus
   pdf: ms/set12/MSRound-16.pdf
   question: Which of the following is a factor of the polynomial 2x³ – 7x² – 10x + 24?
@@ -1319,6 +2044,14 @@ questions:
     X: x + 2
     Y: x + 3
     Z: x + 4
+- id: ms-set12-msround-16-q11-bonus
+  pdf: ms/set12/MSRound-16.pdf
+  question: Which of the following minerals will NEVER fizz and release CO₂ as a result of applying hydrochloric acid?
+  answer: Z) ANHYDRITE
+- id: ms-set12-msround-16-q16-bonus
+  pdf: ms/set12/MSRound-16.pdf
+  question: Nitrogen dioxide gas reacts with fluorine gas to form nitryl fluoride, FNO₂. What is the sum of the coefficients of this balanced chemical reaction?
+  answer: FIVE
 - id: ms-set12-msround-17-q07-bonus
   pdf: ms/set12/MSRound-17.pdf
   question: What is the coefficient of the a²b term in the binomial expansion of open parenthesis 5a – 8b close parenthesis cubed?
@@ -1327,6 +2060,11 @@ questions:
   pdf: ms/set12/MSRound-17.pdf
   question: What is 11² – 8²?
   answer: '57'
+- id: ms-set12-msround-17-q11-bonus
+  pdf: ms/set12/MSRound-17.pdf
+  question: DOE researchers are studying the conducting properties of nanowires made of a metal oxide that is also commonly used for the industrial production of sulfuric acid. What is the name of this
+    metal oxide?
+  answer: 'VANADIUM PENTOXIDE (ACCEPT: V₂O₅, VANADIA, VANADIUM (V) OXIDE)'
 - id: ms-set12-msround-2-q03-tossup
   pdf: ms/set12/MSRound-2.pdf
   question: Which of the following numbers is largest?
@@ -1336,6 +2074,10 @@ questions:
     X: 10³ + 10⁶
     Y: 10² + 10⁷
     Z: 10¹ + 10⁸
+- id: ms-set12-msround-2-q05-tossup
+  pdf: ms/set12/MSRound-2.pdf
+  question: Photosynthesis produces sugar and what gaseous [gah-shus] byproduct?
+  answer: 'OXYGEN (ACCEPT: O₂)'
 - id: ms-set12-msround-2-q20-tossup
   pdf: ms/set12/MSRound-2.pdf
   question: What is the coefficent of x² in the expansion of open parenthesis 2x divided by 3 close parenthesis squared?
@@ -1348,9 +2090,28 @@ questions:
   pdf: ms/set12/MSRound-3.pdf
   question: What is the square of the binomial x – 8?
   answer: x² – 16x + 64
+- id: ms-set12-msround-4-q16-tossup
+  pdf: ms/set12/MSRound-4.pdf
+  question: If a line is perpendicular to the line with equation y = –3x + 4 at the point (1, 1), what is the slope of the perpendicular line?
+  answer: 1/3
+- id: ms-set12-msround-5-q07-bonus
+  pdf: ms/set12/MSRound-5.pdf
+  question: What is the coolant used in most nuclear reactors in the United States?
+  answer: 'WATER (ACCEPT: LIGHT WATER, H₂O)'
+- id: ms-set12-msround-5-q12-tossup
+  pdf: ms/set12/MSRound-5.pdf
+  question: Most megacities are surrounded by a brown haze. Researchers working with the Pacific Northwest National Laboratory investigated chemicals found in pollution that could be causing the brown haze.
+    What chemicals found in most pollution caused by cars is responsible for the brown haze?
+  answer: 'NITROGEN OXIDES (ACCEPT: NOX, NO and NO₂)'
+  flagged: true
+- id: ms-set12-msround-5-q19-tossup
+  pdf: ms/set12/MSRound-5.pdf
+  question: What is the molecular formula of carbon tetrachloride?
+  answer: CCl₄
 - id: ms-set12-msround-5-q21-tossup
   pdf: ms/set12/MSRound-5.pdf
-  question: 'For what real numbers is the following rational function not defined: the fraction with numerator x² times open parenthesis x² + 1 close parenthesis and denominator open parenthesis x² – 1 close parenthesis times open parenthesis x + 8 close parenthesis?'
+  question: 'For what real numbers is the following rational function not defined: the fraction with numerator x² times open parenthesis x² + 1 close parenthesis and denominator open parenthesis x² – 1
+    close parenthesis times open parenthesis x + 8 close parenthesis?'
   answer: '–8, –1, AND 1(ACCEPT: –8 AND ±1)'
 - id: ms-set12-msround-6-q18-bonus
   pdf: ms/set12/MSRound-6.pdf
@@ -1362,8 +2123,13 @@ questions:
   answer: x – 3 OR x + 7 (must give at least one)
 - id: ms-set12-msround-8-q04-bonus
   pdf: ms/set12/MSRound-8.pdf
-  question: SLAC [slack] scientists shined high-energy X-ray laser pulses into various solid samples, resulting in the ejection of high-energy electrons. These ultra-high intensity pulses last for only 1 femtosecond. Expressing your answer as 10 raised to a power, how many femtoseconds are in one second?
+  question: SLAC [slack] scientists shined high-energy X-ray laser pulses into various solid samples, resulting in the ejection of high-energy electrons. These ultra-high intensity pulses last for only
+    1 femtosecond. Expressing your answer as 10 raised to a power, how many femtoseconds are in one second?
   answer: 10¹⁵
+- id: ms-set12-msround-8-q14-bonus
+  pdf: ms/set12/MSRound-8.pdf
+  question: What molecule is the carbon source in the Calvin cycle?
+  answer: 'CO₂ (ACCEPT: CARBON DIOXIDE)'
 - id: ms-set12-msround-8-q19-bonus
   pdf: ms/set12/MSRound-8.pdf
   question: 'Solve the following equation for x over the negative real numbers: x⁴ + 4x² – 45 = 0'
@@ -1385,10 +2151,23 @@ questions:
   pdf: ms/set13/2019-NSB-MSR-Round-10A.pdf
   question: What is the pH of a solution at 25 degrees Celsius if the concentration of hydroxide ions is 10⁻⁴ molar?
   answer: '10'
+- id: ms-set13-2019-nsb-msr-round-10a-q19-tossup
+  pdf: ms/set13/2019-NSB-MSR-Round-10A.pdf
+  question: Which of the following substances likely has the strongest odor?
+  answer: Y) NH₃
+  choices:
+    W: NaCl
+    X: Cu
+    Y: NH₃
+    Z: SiO₂
 - id: ms-set13-2019-nsb-msr-round-10a-q21-tossup
   pdf: ms/set13/2019-NSB-MSR-Round-10A.pdf
   question: What is the degree of the product of the three binomials x + 3, x⁶ – 7x², and x⁴ – 12?
   answer: '11'
+- id: ms-set13-2019-nsb-msr-round-11a-q07-bonus
+  pdf: ms/set13/2019-NSB-MSR-Round-11A.pdf
+  question: What is the chemical formula for the mineral fluorite?
+  answer: CaF₂
 - id: ms-set13-2019-nsb-msr-round-11a-q11-tossup
   pdf: ms/set13/2019-NSB-MSR-Round-11A.pdf
   question: What is the equation of the axis of symmetry for the graph of y = x² – 10x – 24?
@@ -1402,10 +2181,18 @@ questions:
   pdf: ms/set13/2019-NSB-MSR-Round-12A.pdf
   question: When x² – 2x + 3 is divided by x – 2, what is the remainder?
   answer: '3'
+- id: ms-set13-2019-nsb-msr-round-13a-q10-tossup
+  pdf: ms/set13/2019-NSB-MSR-Round-13A.pdf
+  question: Researchers at Oak Ridge National Lab have recently reported a new catalyst that can convert methane to what single-carbon alcohol?
+  answer: 'METHANOL (ACCEPT: CH₃OH)'
 - id: ms-set13-2019-nsb-msr-round-14a-q12-bonus
   pdf: ms/set13/2019-NSB-MSR-Round-14A.pdf
   question: If log A = 1.2, log B = 2.1, and log C = 3.7, what is the log of the fraction with numerator AB² and denominator C?
   answer: '1.7 (ACCEPT: 1 7/10, 17/10)'
+- id: ms-set13-2019-nsb-msr-round-14a-q21-bonus
+  pdf: ms/set13/2019-NSB-MSR-Round-14A.pdf
+  question: Of what are the cell walls of diatoms composed?
+  answer: 'SILICA (ACCEPT: SiO₂)'
 - id: ms-set13-2019-nsb-msr-round-14a-q22-tossup
   pdf: ms/set13/2019-NSB-MSR-Round-14A.pdf
   question: If the product of two binomials is a² – 3a – 180 and one factor is a + 12, what is the other factor?
@@ -1414,14 +2201,36 @@ questions:
   pdf: ms/set13/2019-NSB-MSR-Round-15A.pdf
   question: Find the y-coordinates of all points of intersection of the parabola y = x² – 4x – 7 and the line y = –5x – 1.
   answer: –11 AND 14
+- id: ms-set13-2019-nsb-msr-round-15a-q14-tossup
+  pdf: ms/set13/2019-NSB-MSR-Round-15A.pdf
+  question: If the intercepts of a line are (4, 0) and (0, 4), what is the slope-intercept equation of the line?
+  answer: y = –x + 4
 - id: ms-set13-2019-nsb-msr-round-15a-q20-bonus
   pdf: ms/set13/2019-NSB-MSR-Round-15A.pdf
-  question: If the graph of y equals the second-degree polynomial p of x contains the 3 points (0, 0) , (3, 0) , and (5, 20) , what is p of x?
+  question: If the graph of y equals the second-degree polynomial p of x contains the 3 points (0, 0), (3, 0), and (5, 20), what is p of x?
   answer: 2x² – 6x
 - id: ms-set13-2019-nsb-msr-round-15a-q20-tossup
   pdf: ms/set13/2019-NSB-MSR-Round-15A.pdf
   question: What is 13² – 9²?
   answer: '88'
+- id: ms-set13-2019-nsb-msr-round-15a-q21-tossup
+  pdf: ms/set13/2019-NSB-MSR-Round-15A.pdf
+  question: Bleach and ammonia, when mixed, form the dangerously toxic gas chloramine, or NH₂Cl. What strong base is also formed as a byproduct of this reaction?
+  answer: 'SODIUM HYDROXIDE (ACCEPT: NaOH)'
+- id: ms-set13-2019-nsb-msr-round-16a-q01-tossup
+  pdf: ms/set13/2019-NSB-MSR-Round-16A.pdf
+  question: Scientists at the National Energy Technology Lab recovered cores from the ocean floor that contain exotic ices. Under the high pressure of the ocean floor, these ices are composed of a molecular
+    cage that traps what combustible gas?
+  answer: 'METHANE (ACCEPT: NATURAL GAS, CH₄)'
+- id: ms-set13-2019-nsb-msr-round-16a-q02-bonus
+  pdf: ms/set13/2019-NSB-MSR-Round-16A.pdf
+  question: 'Which of the following chemical formulas best describes the following statement: "Methanol is converted to formaldehyde by reaction with oxygen?"'
+  answer: Y) CH₄O PLUS O₂ YIELDS CH₂O PLUS H₂O
+  choices:
+    W: NH₂Cl liquid yields NH₂Cl aqueous
+    X: C₁₆H₃₀O₂ plus H₂ yields C₁₆H₃₂O₂
+    Y: CH₄O plus O₂ yields CH₂O plus H₂O
+    Z: CaO plus H₂O yields Ca(OH)₂
 - id: ms-set13-2019-nsb-msr-round-16a-q06-bonus
   pdf: ms/set13/2019-NSB-MSR-Round-16A.pdf
   question: What are the coordinates of the vertex of the parabola with equation y = 4x² + 2x – 3?
@@ -1438,9 +2247,14 @@ questions:
   pdf: ms/set13/2019-NSB-MSR-Round-17A.pdf
   question: 'Find the value of the following expression: open parenthesis 11³ – 22 close parenthesis divided by 11.'
   answer: '119'
+- id: ms-set13-2019-nsb-msr-round-17a-q04-bonus
+  pdf: ms/set13/2019-NSB-MSR-Round-17A.pdf
+  question: What is the chemical formula for copper(I) [copper-one] oxide?
+  answer: Cu₂O
 - id: ms-set13-2019-nsb-msr-round-17a-q06-tossup
   pdf: ms/set13/2019-NSB-MSR-Round-17A.pdf
-  question: Researchers at SLAC National Accelerator Lab are using ultrashort pulses of an X-ray laser to make videos of molecular reactions in real time. The pulses of photons produced by the laser last 100 attoseconds. Expressing your answer in seconds as 10 raised to the nearest integer power, what is the duration of these pulses?
+  question: Researchers at SLAC National Accelerator Lab are using ultrashort pulses of an X-ray laser to make videos of molecular reactions in real time. The pulses of photons produced by the laser last
+    100 attoseconds. Expressing your answer in seconds as 10 raised to the nearest integer power, what is the duration of these pulses?
   answer: 10⁻¹⁶
 - id: ms-set13-2019-nsb-msr-round-17a-q12-bonus
   pdf: ms/set13/2019-NSB-MSR-Round-17A.pdf
@@ -1450,10 +2264,25 @@ questions:
   pdf: ms/set13/2019-NSB-MSR-Round-1A.pdf
   question: What is the discriminant of the quadratic polynomial 2x² + 7x + 3?
   answer: '25'
+- id: ms-set13-2019-nsb-msr-round-1a-q10-tossup
+  pdf: ms/set13/2019-NSB-MSR-Round-1A.pdf
+  question: Researchers at the National Energy Technology Lab have recovered pressurized ocean cores from the Gulf of Mexico that contain methane hydrates. When the methane that is extracted from these
+    cores is fully combusted in oxygen to drive a heat engine, what are the two end products?
+  answer: 'CARBON DIOXIDE AND WATER (ACCEPT: CARBON DIOXIDE AND STEAM,
+
+    CO₂ and H₂O)'
+- id: ms-set13-2019-nsb-msr-round-2a-q04-tossup
+  pdf: ms/set13/2019-NSB-MSR-Round-2A.pdf
+  question: Scientists at the National Energy Technology Lab are studying the use of anhydrous, nonvolatile solvents for carbon capture. What specific compound is being captured?
+  answer: 'CARBON DIOXIDE (ACCEPT: CO₂)'
 - id: ms-set13-2019-nsb-msr-round-2a-q12-bonus
   pdf: ms/set13/2019-NSB-MSR-Round-2A.pdf
   question: Consider the function f of x = x² – 3x. What is the polynomial that is equal to the composite function f of f of x?
   answer: x⁴ – 6x³ + 6x² + 9x
+- id: ms-set13-2019-nsb-msr-round-2a-q16-tossup
+  pdf: ms/set13/2019-NSB-MSR-Round-2A.pdf
+  question: Researchers at Princeton Plasma Physics Lab are using lithium oxide as a coating inside a tokamak to reduce plasma instabilities. What is the chemical formula of lithium oxide?
+  answer: Li₂O
 - id: ms-set13-2019-nsb-msr-round-3a-q01-tossup
   pdf: ms/set13/2019-NSB-MSR-Round-3A.pdf
   question: Simplify the expression x times open parenthesis 2xy² close parenthesis squared.
@@ -1466,10 +2295,23 @@ questions:
   pdf: ms/set13/2019-NSB-MSR-Round-4A.pdf
   question: 'Solve the following equation for x: x² + 6x – 216 = 0.'
   answer: –18, 12 (must give both answers)
+- id: ms-set13-2019-nsb-msr-round-4a-q12-bonus
+  pdf: ms/set13/2019-NSB-MSR-Round-4A.pdf
+  question: Scientists at Idaho National Lab have developed a new method to refine biodiesel. The solvent in this method is composed of a high-pressure phase of what molecule in which carbon is in its +4
+    oxidation state?
+  answer: 'CARBON DIOXIDE (ACCEPT: CO₂)'
+- id: ms-set13-2019-nsb-msr-round-4a-q13-tossup
+  pdf: ms/set13/2019-NSB-MSR-Round-4A.pdf
+  question: Given that the chemical formula of glucose is C₆H₁₂O₆, what is its empirical formula?
+  answer: CH₂O
 - id: ms-set13-2019-nsb-msr-round-5a-q09-tossup
   pdf: ms/set13/2019-NSB-MSR-Round-5A.pdf
   question: Simplify the fraction with numerator x⁴ y⁷ and denominator x² y⁻⁵.
   answer: x² y¹²
+- id: ms-set13-2019-nsb-msr-round-5a-q12-tossup
+  pdf: ms/set13/2019-NSB-MSR-Round-5A.pdf
+  question: Researchers at Lawrence Berkeley National Lab are studying a special type of photosynthesis described as anoxygenic [an-ox-ih-JEN-ik]. This means that it does not produce what molecule?
+  answer: 'OXYGEN (ACCEPT: O₂, DIOXYGEN)'
 - id: ms-set13-2019-nsb-msr-round-5a-q17-bonus
   pdf: ms/set13/2019-NSB-MSR-Round-5A.pdf
   question: 'Express the following in scientific notation rounded to two significant digits: the fraction with numerator 4.7 × 10⁵ and denominator 8.3 × 10⁻².'
@@ -1501,7 +2343,8 @@ questions:
   answer: x² + 2x – 15
 - id: ms-set13-2019-nsb-msr-round-8a-q11-bonus
   pdf: ms/set13/2019-NSB-MSR-Round-8A.pdf
-  question: Scientists at SLAC National Accelerator Lab used energetic X-rays to heat water from room temperature to 100,000 degrees Celsius in 75 femtoseconds. Giving your answer in seconds and in scientific notation, how much time is 75 femtoseconds?
+  question: Scientists at SLAC National Accelerator Lab used energetic X-rays to heat water from room temperature to 100,000 degrees Celsius in 75 femtoseconds. Giving your answer in seconds and in scientific
+    notation, how much time is 75 femtoseconds?
   answer: 7.5 × 10⁻¹⁴
 - id: ms-set13-2019-nsb-msr-round-8a-q13-tossup
   pdf: ms/set13/2019-NSB-MSR-Round-8A.pdf
@@ -1511,6 +2354,11 @@ questions:
   pdf: ms/set13/2019-NSB-MSR-Round-9A.pdf
   question: 'Solve the following equation for x over the negative integers: x⁴ – 28x² + 75 = 0'
   answer: –5
+- id: ms-set13-2019-nsb-msr-round-9a-q03-tossup
+  pdf: ms/set13/2019-NSB-MSR-Round-9A.pdf
+  question: Scientists at Oak Ridge National Lab are studying how plants respond to extreme weather events, like heat waves. In times of high ambient temperature, plants will close stomata [stow-MAH-tah]
+    to conserve what?
+  answer: 'WATER (ACCEPT: H₂O)'
 - id: ms-set13-2019-nsb-msr-round-9a-q11-tossup
   pdf: ms/set13/2019-NSB-MSR-Round-9A.pdf
   question: Which of the following is closest to the distance, in meters, between the electron and proton in the neutral hydrogen atom?
@@ -1524,6 +2372,23 @@ questions:
   pdf: ms/set13/de1_for_web.pdf
   question: Calculate the density, to the first decimal place, for an object with a mass of 2500 grams that displaces 200 milliliters of water.
   answer: 12.5 GRAMS/MILLILITER (ACCEPT 12.5 GRAMS/CM³)
+- id: ms-set13-rr2-for-web-q10-bonus
+  pdf: ms/set13/rr2_for_web.pdf
+  question: Which of the following is a diatomic molecule?
+  answer: Y) H₂
+  choices:
+    W: H₂0
+    X: methane
+    Y: H₂
+    Z: NACl
+- id: ms-set13-rr2-for-web-q20-bonus
+  pdf: ms/set13/rr2_for_web.pdf
+  question: What aqueous acid primarily results from the production of acid rain?
+  answer: 'SULFURIC ACID (ACCEPT: H₂SO₄)'
+- id: ms-set13-rr2-for-web-q22-bonus
+  pdf: ms/set13/rr2_for_web.pdf
+  question: Limestone is a sedimentary rock often associated with cave formation. What is the name of the weak acid that is primarily responsible for the creation of these caves?
+  answer: 'CARBONIC (ACCEPT: H₂CO₃).'
 - id: ms-set13-rr2-for-web-q23-tossup
   pdf: ms/set13/rr2_for_web.pdf
   question: 'Simplify: ( )−10 1010 (Read as: parentheses ten to the tenth power close parentheses to the negative tenth power) 20'
@@ -1535,16 +2400,22 @@ questions:
     Z: 10 billion
 - id: ms-set13-rr5-for-web-q20-bonus
   pdf: ms/set13/rr5_for_web.pdf
-  question: How many molecules of CO2 are present in 1 mole of CO2?
+  question: How many molecules of CO₂ are present in 1 mole of CO₂?
   answer: '6.022 × 10²³ (ACCEPT: 6.02 or 6.023 × 10²³ or AVOGADRO’S
 
     NUMBER)'
 - id: ms-set13-rr5-for-web-q25-bonus
   pdf: ms/set13/rr5_for_web.pdf
-  question: 'Calculate the density of an object, in grams per cubic centimeter, from the following information: When an object with a mass of 25 grams is placed in a graduated cylinder filled with water, the water lever changes from 12.8 to 15.3 cubic centimeters.'
+  question: 'Calculate the density of an object, in grams per cubic centimeter, from the following information: When an object with a mass of 25 grams is placed in a graduated cylinder filled with water,
+    the water lever changes from 12.8 to 15.3 cubic centimeters.'
   answer: '10
 
     (Solution: D = M/V; = 25g/15.3-12.8; = 10g/cm³)'
+- id: ms-set14-2020-ms-rd10-q04-bonus
+  pdf: ms/set14/2020-MS-Rd10.pdf
+  question: Researchers at Pacific Northwest National Lab are studying the chemistry of aluminum production, including the dissolution of aluminum hydroxide. What is the chemical formula for neutral aluminum
+    hydroxide?
+  answer: Al(OH)₃
 - id: ms-set14-2020-ms-rd10-q07-tossup
   pdf: ms/set14/2020-MS-Rd10.pdf
   question: Which of the following translations changes the graph of y = x² into that of y = open parenthesis x + 4 close parenthesis squared plus 6?
@@ -1558,6 +2429,26 @@ questions:
   pdf: ms/set14/2020-MS-Rd10.pdf
   question: What is the degree of the product of the three binomials x² + 5, x⁶ + x², and 7x – 6?
   answer: '9'
+- id: ms-set14-2020-ms-rd10-q12-tossup
+  pdf: ms/set14/2020-MS-Rd10.pdf
+  question: Researchers at Brookhaven National Lab have developed a new catalyst for the combustion of ethanol in fuel cells. Other than high-energy electrons that can be used for power, what are the two
+    primary chemical products of this reaction?
+  answer: 'CARBON DIOXIDE AND WATER (ACCEPT IN ANY ORDER; ACCEPT: CO₂ FOR
+
+    CARBON DIOXIDE AND H₂O FOR WATER)'
+- id: ms-set14-2020-ms-rd10-q20-tossup
+  pdf: ms/set14/2020-MS-Rd10.pdf
+  question: The pH value of a solution is defined as the negative log of the concentration of what ion?
+  answer: 'HYDRONIUM (ACCEPT: HYDROGEN, H+, H₃O+)'
+- id: ms-set14-2020-ms-rd11-q11-bonus
+  pdf: ms/set14/2020-MS-Rd11.pdf
+  question: Scientists supported by the Department of Energy who are studying enzymes that reduce nitrogen to ammonia have found that they can also be used to reduce carbon dioxide to what fuel-relevant,
+    single carbon molecule?
+  answer: 'METHANE (ACCEPT: CH₄)'
+- id: ms-set14-2020-ms-rd11-q21-tossup
+  pdf: ms/set14/2020-MS-Rd11.pdf
+  question: The endpoints of a diameter of a circle have coordinates (7, –4) and (–3, 16). What is the y-coordinate of the center of the circle?
+  answer: '6'
 - id: ms-set14-2020-ms-rd12-q05-tossup
   pdf: ms/set14/2020-MS-Rd12.pdf
   question: What is 24² – 21²?
@@ -1579,14 +2470,31 @@ questions:
   pdf: ms/set14/2020-MS-Rd13.pdf
   question: Given the prime factorizations of the following two numbers, what is their greatest common divisor? 2⁵ times 3 times 5² times 11 and 2⁴ times 3² times 5 times 7²
   answer: '240'
+- id: ms-set14-2020-ms-rd13-q17-bonus
+  pdf: ms/set14/2020-MS-Rd13.pdf
+  question: Consider the reaction of Fe₃O₄ with carbon monoxide to yield solid iron and carbon dioxide. For each mole of Fe₃O₄ that is consumed, how many moles of carbon dioxide are formed?
+  answer: FOUR
+- id: ms-set14-2020-ms-rd13-q20-bonus
+  pdf: ms/set14/2020-MS-Rd13.pdf
+  question: Corals produce a hard exoskeleton that eventually forms coral reefs. What is the chemical formula of the typical constituent of this material?
+  answer: CaCO₃
+- id: ms-set14-2020-ms-rd13-q23-bonus
+  pdf: ms/set14/2020-MS-Rd13.pdf
+  question: The hydrolysis of ATP to ADP results in the release of what anion [AN-eye-on]?
+  answer: 'PHOSPHATE (ACCEPT: PO₄)'
 - id: ms-set14-2020-ms-rd15-q14-tossup
   pdf: ms/set14/2020-MS-Rd15.pdf
   question: What is the sum of the roots of the quadratic equation x² + 2x – 35 = 0?
   answer: –2
+- id: ms-set14-2020-ms-rd16-q03-tossup
+  pdf: ms/set14/2020-MS-Rd16.pdf
+  question: Oak Ridge National Lab scientists are studying perovskites [purr-OFF-skytes], which are a class of minerals that have the general formula ABO₃, where A is usually an alkaline earth element and
+    B is a d-block transition metal. Which of the following elements could NOT be found as B in this formula?
+  answer: W) CESIUM
 - id: ms-set14-2020-ms-rd16-q12-tossup
   pdf: ms/set14/2020-MS-Rd16.pdf
   question: Many enzymes in signaling cascades are called kinases [KYE-nases], because they move what inorganic group usually from ATP onto substrates?
-  answer: 'PHOSPHATE (ACCEPT: PO4⁻)'
+  answer: 'PHOSPHATE (ACCEPT: PO₄⁻)'
 - id: ms-set14-2020-ms-rd16-q14-bonus
   pdf: ms/set14/2020-MS-Rd16.pdf
   question: What is the polynomial with least degree, integer coefficients, and leading coefficient one that has 5 – √7 as a zero?
@@ -1595,18 +2503,31 @@ questions:
   pdf: ms/set14/2020-MS-Rd17.pdf
   question: If the product of two binomials is h² + 4h – 396 and one factor is h – 18, what is the other factor?
   answer: h + 22
+- id: ms-set14-2020-ms-rd17-q04-tossup
+  pdf: ms/set14/2020-MS-Rd17.pdf
+  question: Scientists are using the DOE’s Environmental Molecular Sciences Laboratory to study soybean root nodules, which are one of the few locations where what gas can be reacted to form ammonia?
+  answer: 'NITROGEN (ACCEPT: DINITROGEN, N₂)'
+- id: ms-set14-2020-ms-rd2-q15-tossup
+  pdf: ms/set14/2020-MS-Rd2.pdf
+  question: The atmosphere of Saturn’s moon Titan is primarily composed of what gas?
+  answer: 'NITROGEN (ACCEPT: MOLECULAR NITROGEN, DINITROGEN, N₂)'
 - id: ms-set14-2020-ms-rd2-q17-bonus
   pdf: ms/set14/2020-MS-Rd2.pdf
   question: What is the equation for the horizontal asymptote of the graph of the function f of x = the fraction with numerator 6x² + 7 and denominator 3x² + 7x + 5?
   answer: y = 2
 - id: ms-set14-2020-ms-rd2-q23-bonus
   pdf: ms/set14/2020-MS-Rd2.pdf
-  question: 'For positive integer values of n, identify all of the following four expressions for the nth term of a sequence that result in a geometric sequence: 1) n; 2) n²; 3) The nᵗʰ power of –3; 4) 2 to the nᵗʰ power.'
+  question: 'For positive integer values of n, identify all of the following four expressions for the nth term of a sequence that result in a geometric sequence: 1) n; 2) n²; 3) The nᵗʰ power of –3; 4)
+    2 to the nᵗʰ power.'
   answer: 3, 4
 - id: ms-set14-2020-ms-rd3-q22-bonus
   pdf: ms/set14/2020-MS-Rd3.pdf
   question: 'Solve the following equation for x over the negative real numbers: x⁴ – 4x² – 21 = 0.'
   answer: –√7
+- id: ms-set14-2020-ms-rd4-q23-bonus
+  pdf: ms/set14/2020-MS-Rd4.pdf
+  question: What molecule is the solute in vinegar?
+  answer: 'ACETIC ACID (ACCEPT: ACETATE, CH₃COOH, C₂H₄O₂)'
 - id: ms-set14-2020-ms-rd5-q11-bonus
   pdf: ms/set14/2020-MS-Rd5.pdf
   question: For the function f of x = x² + 3, evaluate f of open parenthesis 3a close parenthesis minus 3 f of a when a = 5.
@@ -1615,10 +2536,28 @@ questions:
   pdf: ms/set14/2020-MS-Rd5.pdf
   question: Give one of the linear factors of x² + 3x – 40.
   answer: x – 5 OR x + 8 [must give at least one]
+- id: ms-set14-2020-ms-rd6-q08-bonus
+  pdf: ms/set14/2020-MS-Rd6.pdf
+  question: Savannah River National Lab researchers are analyzing the toxic effects of mercury compounds such as CH₃Hg+. In this ion, what functional group is attached to the mercury atom?
+  answer: METHYL
+- id: ms-set14-2020-ms-rd6-q12-bonus
+  pdf: ms/set14/2020-MS-Rd6.pdf
+  question: Pacific Northwest and Savannah River National Lab researchers are working together to study the role of the iodate ion in bacteria as a potential terminal electron acceptor. What molecule is
+    typically the terminal electron acceptor in aerobic respiration?
+  answer: 'OXYGEN (ACCEPT: DIOXYGEN, O₂)'
 - id: ms-set14-2020-ms-rd7-q18-bonus
   pdf: ms/set14/2020-MS-Rd7.pdf
   question: Give one of the linear factors of 6x² – 7x – 55.
   answer: 3x – 11 OR 2x + 5 [must give at least one]
+- id: ms-set14-2020-ms-rd7-q22-bonus
+  pdf: ms/set14/2020-MS-Rd7.pdf
+  question: One of the products of photosynthesis is glucose. From what reactant do the carbon atoms of this glucose originate?
+  answer: 'CARBON DIOXIDE (ACCEPT: CO₂)'
+- id: ms-set14-2020-ms-rd8-q07-bonus
+  pdf: ms/set14/2020-MS-Rd8.pdf
+  question: Scientists supported by the Department of Energy are developing new methods to synthesize tagatose [TAG-ah-tose], an isomer of glucose that is nearly as sweet as sucrose. What is the chemical
+    formula of tagatose?
+  answer: C₆H₁₂O₆
 - id: ms-set15-set-1-ms-2021-q10-bonus
   pdf: ms/set15/Set-1-MS-2021.pdf
   question: 'Express the following in scientific notation rounded to two significant digits: the fraction with numerator 5.7 × 10⁵ and denominator 8.9 × 10⁻⁴.'
@@ -1627,14 +2566,38 @@ questions:
   pdf: ms/set15/Set-10-MS-2021.pdf
   question: What is 35² – 33²?
   answer: '136'
+- id: ms-set15-set-10-ms-2021-q10-tossup
+  pdf: ms/set15/Set-10-MS-2021.pdf
+  question: Butyric [byoo-TEER-ik] acid can condense with ethanol to produce an ester and what other molecule?
+  answer: 'WATER (ACCEPT: H₂O)'
 - id: ms-set15-set-2-ms-2021-q04-tossup
   pdf: ms/set15/Set-2-MS-2021.pdf
   question: What value of x produces the smallest value of x² – 22x + 121?
   answer: '11'
+- id: ms-set15-set-2-ms-2021-q07-tossup
+  pdf: ms/set15/Set-2-MS-2021.pdf
+  question: Ames Lab scientists are studying a quantum mechanical effect in NaVOPO₄, in which its magnetic behavior qualitatively changes after passing a critical threshold, analogous to changes between
+    states of matter. What is the general term for these transitions?
+  answer: 'PHASE TRANSITION (ACCEPT: PHASE, PHASE
+
+    CHANGE)'
+- id: ms-set15-set-3-ms-2021-q09-bonus
+  pdf: ms/set15/Set-3-MS-2021.pdf
+  question: Magnesium hydroxide can be taken to neutralize the acidity in your stomach. What is the chemical formula of the primary salt this reaction will produce in your stomach?
+  answer: MgCl₂
+- id: ms-set15-set-3-ms-2021-q12-tossup
+  pdf: ms/set15/Set-3-MS-2021.pdf
+  question: What is the most abundant molecule found in the cytosol of cells?
+  answer: 'WATER (ACCEPT: H₂O)'
 - id: ms-set15-set-4-ms-2021-q02-bonus
   pdf: ms/set15/Set-4-MS-2021.pdf
   question: 'Solve the following equation for x: x² + 17x – 480 = 0.'
   answer: –32, 15 (must give both answers)
+- id: ms-set15-set-4-ms-2021-q15-tossup
+  pdf: ms/set15/Set-4-MS-2021.pdf
+  question: Brookhaven National Lab researchers are working on a reactor that can reduce a notable greenhouse gas into compounds such as formic acid, ethanol, and acetic acid. Which greenhouse gas are they
+    attempting to reduce?
+  answer: 'CARBON DIOXIDE (ACCEPT: CO₂)'
 - id: ms-set15-set-5-ms-2021-q04-bonus
   pdf: ms/set15/Set-5-MS-2021.pdf
   question: What is the radius of the circle with equation x² + y² + 12x – 6y + 16 = 0?
@@ -1660,25 +2623,47 @@ questions:
   pdf: ms/set15/Set-6-MS-2021.pdf
   question: Find the y-coordinates of all points of intersection of the parabola y = x² – 2x – 15 and the line y = 2x – 3.
   answer: –7 AND 9
+- id: ms-set15-set-6-ms-2021-q11-tossup
+  pdf: ms/set15/Set-6-MS-2021.pdf
+  question: Scientists at SLAC National Accelerator Lab are studying the oxygen-evolving complex. What molecule does this complex break down to form oxygen?
+  answer: 'WATER (ACCEPT: H₂O)'
 - id: ms-set15-set-6-ms-2021-q13-bonus
   pdf: ms/set15/Set-6-MS-2021.pdf
   question: What is the polynomial in the variable x with least degree, integer coefficients, and leading coefficient one that has –3 + √7 as a zero?
   answer: x² + 6x + 2
 - id: ms-set15-set-8-ms-2021-q01-bonus
   pdf: ms/set15/Set-8-MS-2021.pdf
-  question: If the graph of y equals the second-degree polynomial p of x contains the 3 points (0, 0) , (4, –24), and (6, 0) , what is p of x?
+  question: If the graph of y equals the second-degree polynomial p of x contains the 3 points (0, 0), (4, –24), and (6, 0), what is p of x?
   answer: '3x² – 18x (ACCEPT: y = 3x² – 18x)'
+- id: ms-set15-set-8-ms-2021-q15-tossup
+  pdf: ms/set15/Set-8-MS-2021.pdf
+  question: The MAP [map] kinase [KYE-nayse] pathway is a signaling cascade pathway where successive proteins become activated. Activation of these proteins is mediated by the addition of what inorganic
+    functional group?
+  answer: 'PHOSPHATE (ACCEPT: PO₄3 – )'
 - id: ms-set16-2022-ms-1-q05-tossup
   pdf: ms/set16/2022-MS-1.pdf
   question: What is the square of the binomial x + 12?
   answer: x² + 24x + 144
+- id: ms-set16-2022-ms-1-q09-bonus
+  pdf: ms/set16/2022-MS-1.pdf
+  question: What greenhouse gas is primarily responsible for the runaway greenhouse effect on Venus?
+  answer: 'CARBON DIOXIDE (ACCEPT: CO₂)'
 - id: ms-set16-2022-ms-2-q01-tossup
   pdf: ms/set16/2022-MS-2.pdf
   question: What is the coefficent of x² in the expansion of open parenthesis 5x – 6 close parenthesis squared?
   answer: '25'
+- id: ms-set16-2022-ms-2-q03-bonus
+  pdf: ms/set16/2022-MS-2.pdf
+  question: Decarboxylation [dee-car-box-ill-AY- shun] occurs in two steps of the citric acid cycle. What gaseous molecule is released during these steps?
+  answer: 'CARBON DIOXIDE (ACCEPT: CO₂)'
+- id: ms-set16-2022-ms-2-q04-tossup
+  pdf: ms/set16/2022-MS-2.pdf
+  question: What is the chemical formula of ammonia?
+  answer: NH₃
 - id: ms-set16-2022-ms-2-q12-bonus
   pdf: ms/set16/2022-MS-2.pdf
-  question: Brookhaven National Lab scientists are using low-energy ion-scattering spectroscopy to examine the surfaces of bismuth vanadate [VAN-ah-date] electrodes used for the water-splitting reaction. This technique involves bombarding the analyte with atoms that consist of 2 protons, 2 neutrons, and 1 electron. What atomic species does this represent?
+  question: Brookhaven National Lab scientists are using low-energy ion-scattering spectroscopy to examine the surfaces of bismuth vanadate [VAN-ah-date] electrodes used for the water-splitting reaction.
+    This technique involves bombarding the analyte with atoms that consist of 2 protons, 2 neutrons, and 1 electron. What atomic species does this represent?
   answer: 'HELIUM PLUS (ACCEPT: SINGLY IONIZED
 
     HELIUM, He⁺; do not accept: helium)'
@@ -1686,14 +2671,42 @@ questions:
   pdf: ms/set16/2022-MS-2.pdf
   question: Give one of the linear factors of x² + 11x – 80.
   answer: x – 5 OR x + 16 (must give at least one)
+- id: ms-set16-2022-ms-2-q16-tossup
+  pdf: ms/set16/2022-MS-2.pdf
+  question: What type of reaction is Na₂S + 2HCl yields 2NaCl + H₂S an example of?
+  answer: W) DOUBLE REPLACEMENT
 - id: ms-set16-2022-ms-3-q03-tossup
   pdf: ms/set16/2022-MS-3.pdf
   question: What is the leading coefficient of the polynomial 6x³ – 2x² + 7x – 9?
   answer: '6'
+- id: ms-set16-2022-ms-3-q06-bonus
+  pdf: ms/set16/2022-MS-3.pdf
+  question: What is the empirical formula of the compound formed by aluminum and chlorine?
+  answer: AlCl₃
 - id: ms-set16-2022-ms-3-q15-bonus
   pdf: ms/set16/2022-MS-3.pdf
   question: If f of x = x³ – 3x² –7x + 4, what is f of –2?
   answer: –2
+- id: ms-set16-2022-ms-4-q17-bonus
+  pdf: ms/set16/2022-MS-4.pdf
+  question: Scientists at Pacific Northwest National Lab are utilizing nanoparticles with a magnetite core that could be used to extract valuable elements from wastewater. Given that the iron in magnetite
+    has an average oxidation state of +2 and 2/3, what is the empirical formula of magnetite?
+  answer: Fe₃O₄
+- id: ms-set16-2022-ms-5-q09-tossup
+  pdf: ms/set16/2022-MS-5.pdf
+  question: Decompression sickness, also called "the bends", is primarily the result of what dissolved blood gas coming out of solution?
+  answer: 'NITROGEN (ACCEPT: DINITROGEN, NITROGEN
+
+    GAS, N₂)'
+- id: ms-set16-2022-ms-5-q17-bonus
+  pdf: ms/set16/2022-MS-5.pdf
+  question: Venus has the highest albedo of any planet largely due to the presence of what atmospheric component?
+  answer: 'SULFURIC ACID (ACCEPT: H₂SO₄)'
+- id: ms-set16-2022-ms-6-q01-tossup
+  pdf: ms/set16/2022-MS-6.pdf
+  question: Scientists at Oak Ridge National Lab are researching methods to program bacteria to convert citric acid into itaconic acid, which involves the loss of a carboxyl group. What gas is produced
+    as a byproduct of this reaction?
+  answer: 'CARBON DIOXIDE (ACCEPT: CO₂)'
 - id: ms-set16-2022-ms-6-q02-bonus
   pdf: ms/set16/2022-MS-6.pdf
   question: What are the coordinates of the vertex of the parabola with equation y = x² + 18x + 31?
@@ -1702,10 +2715,18 @@ questions:
   pdf: ms/set16/2022-MS-6.pdf
   question: Identify a linear factor of x² + 4x – 96.
   answer: 'x + 12 (ACCEPT: x – 8)'
+- id: ms-set16-2022-ms-6-q08-bonus
+  pdf: ms/set16/2022-MS-6.pdf
+  question: A square is drawn with one vertex at the origin and another vertex at (6, 8). Which of the following could be the area of the square?
+  answer: Y) 50
 - id: ms-set16-2022-ms-6-q17-bonus
   pdf: ms/set16/2022-MS-6.pdf
   question: What is the complete electron configuration for neutral boron?
   answer: 1S²2S²2P¹
+- id: ms-set16-2022-ms-6-q17-tossup
+  pdf: ms/set16/2022-MS-6.pdf
+  question: What is the empirical formula of ammonium sulfate?
+  answer: (NH₄)SO₄
 - id: ms-set16-2022-ms-7-q10-tossup
   pdf: ms/set16/2022-MS-7.pdf
   question: Which of the following values is NOT in the range of f of x = eˣ – 2?
@@ -1715,12 +2736,27 @@ questions:
     X: –1
     Y: '0'
     Z: '1'
+- id: ms-set16-2022-ms-7-q14-bonus
+  pdf: ms/set16/2022-MS-7.pdf
+  question: Denitrification [dee-ny-trih- fih-KAY-shun] by bacteria in very low oxygen environments can lead to the production of what potent greenhouse gas?
+  answer: 'NITROUS OXIDE (ACCEPT: N₂O, DINITROGEN
+
+    MONOXIDE)'
 - id: ms-set16-2022-ms-7-q16-bonus
   pdf: ms/set16/2022-MS-7.pdf
   question: Let f of x be the fraction with numerator 2x + 8 and denominator x² + x – 12. How many horizontal asymptotes and how many vertical asymptotes does the graph of f have?
   answer: 'ONE HORIZONTAL AND ONE VERTICAL (ACCEPT:
 
     ONE OF EACH)'
+- id: ms-set16-2022-ms-8-q14-bonus
+  pdf: ms/set16/2022-MS-8.pdf
+  question: In which of the following compounds does hydrogen have an oxidation state that is NOT +1?
+  answer: Z) NaH
+  choices:
+    W: NH₃
+    X: CH₃COOH
+    Y: HF
+    Z: NaH
 - id: ms-set16-2022-ms-8-q17-bonus
   pdf: ms/set16/2022-MS-8.pdf
   question: What are the radius and the coordinates of the center of the circle with equation x² + y² + 10x – 4y – 11 = 0?
@@ -1735,3 +2771,11 @@ questions:
   pdf: ms/set16/2022-MS-9.pdf
   question: According to the rational root theorem, how many different numbers are possible rational roots of the equation 4x⁵ – 5x⁴ + 3x² + 10 = 0?
   answer: '16'
+- id: ms-set16-2022-ms-9-q13-bonus
+  pdf: ms/set16/2022-MS-9.pdf
+  question: What is the oxidation state of chromium in K₂Cr₂O₇?
+  answer: '+6 (ACCEPT: 6, 6+)'
+- id: ms-set16-2022-ms-9-q13-tossup
+  pdf: ms/set16/2022-MS-9.pdf
+  question: What is the chemical formula of the conjugate base of carbonic acid?
+  answer: HCO₃–

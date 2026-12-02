@@ -28,7 +28,7 @@ questions:
   - id: ms-set01-m-round08-q20-tossup
     category: physical_science
     format: short_answer
-    question: "What is the most commonly used scientific name for the compound with the chemical formula C6H12O6, which is a product of photosynthesis?"
+    question: "What is the most commonly used scientific name for the compound with the chemical formula C₆H₁₂O₆, which is a product of photosynthesis?"
     answer:
       text: "GLUCOSE"
       accept: ["D-GLUCOSE", "DEXTROSE"]
@@ -459,8 +459,8 @@ questions:
     format: multiple_choice
     question: "In which of the following compounds does hydrogen have an oxidation state that is NOT +1?"
     choices:
-      W: "NH3"
-      X: "CH3COOH"
+      W: "NH₃"
+      X: "CH₃COOH"
       Y: "HF"
       Z: "NaH"
     answer:

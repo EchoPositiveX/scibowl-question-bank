@@ -64,6 +64,40 @@ def _chain_end(chars: list[dict], i: int) -> int:
     return j
 
 
+def _has_own_base(o: dict, chars: list[dict]) -> bool:
+    """True if o is part of a raised or lowered run that has a larger character beside it."""
+    line = [c for c in chars if abs(c["size"] - o["size"]) <= 0.1 and abs(c["top"] - o["top"]) <= 1]
+    line.sort(key=lambda c: c["x0"])
+    k = next(i for i, c in enumerate(line) if c is o)
+    a = b = k
+    while a > 0 and -1 <= line[a]["x0"] - line[a - 1]["x1"] <= 3:
+        a -= 1
+    while b + 1 < len(line) and -1 <= line[b + 1]["x0"] - line[b]["x1"] <= 3:
+        b += 1
+    first, last = line[a], line[b]
+    big = [n for n in chars if n["size"] >= o["size"] * 1.2 and n["text"].strip()]
+    if any(n["x0"] < o["x1"] - 1 and n["x1"] > o["x0"] + 1 and n["top"] < o["bottom"] - 1 and n["bottom"] > o["top"] + 1
+           for n in big):
+        return False  # printed over another line's text, as a fraction's denominator crossing the next choice
+    return any(n["top"] < o["bottom"] - 1 and n["bottom"] > o["top"] + 1
+               and (-1 <= first["x0"] - n["x1"] <= 4 or -1 <= n["x0"] - last["x1"] <= 2) for n in big)
+
+
+def _stacked(c: dict, kind: str, chars: list[dict]) -> bool:
+    """True if c is one number of a stacked fraction (1 over 4 printed small after "ANSWER:"): a
+    character of the same size sits just beyond it, away from the base (below a lowered one, above
+    a raised one), and has no larger character of its own beside it. Exponents or subscripts on
+    consecutive lines of a list of choices each have their own base."""
+    h = c["bottom"] - c["top"]
+    for o in chars:
+        if o is c or abs(o["size"] - c["size"]) > 0.1 or o["x0"] >= c["x1"] - 1 or o["x1"] <= c["x0"] + 1:
+            continue
+        gap = o["top"] - c["bottom"] if kind == "sub" else c["top"] - o["bottom"]
+        if -1 <= gap <= h * 0.8 and not _has_own_base(o, chars):
+            return True
+    return False
+
+
 def script_runs(page_chars: list[dict]):
     """Yield (kind, chars, base, before) for each run of small characters printed above ("sup")
     or below ("sub") a larger character right beside them: after it (2³, H₂O) or before it (¹⁴C).
@@ -86,6 +120,17 @@ def script_runs(page_chars: list[dict]):
                 kind = "sup"
             elif _center(first) > _center(base) + 1:
                 kind = "sub"
+            if kind and any(_stacked(c, kind, chars) for c in run):
+                kind = None
+            if kind == "sub" and "(" in run[-1]["text"]:
+                # A state symbol whose letter is set in another size, as in H₂O(l) (Set 5): take
+                # the rest of it, up to the ")", so it is kept together.
+                stop = j + 4
+                while j < min(stop, len(chars)) and -1 <= chars[j]["x0"] - chars[j - 1]["x1"] <= 3:
+                    run.append(chars[j])
+                    j += 1
+                    if chars[j - 1]["text"] == ")":
+                        break
             if kind == "sup":
                 # A charge sign set in a smaller symbol font right after the raised digits belongs to
                 # them, as in PO₄³⁻ (Set 5): its tiny glyph box says nothing about its height.
@@ -120,7 +165,7 @@ def to_subscript(text: str) -> str | None:
     return "".join(_SUB[ch] for ch in text)
 
 
-_STATE = re.compile(r"\((aq|g|s|l)\)$", re.IGNORECASE)
+_STATE = re.compile(r"\((aq|g|s|l)\)?$", re.IGNORECASE)  # the ")" may print as its own run
 
 
 def subscript_form(text: str) -> str | None:
@@ -179,8 +224,10 @@ def find_marks(page_chars: list[dict]) -> list[Mark]:
 
 
 def marks_in(marks: list[Mark], x0: float, top: float, x1: float, bottom: float, slack: float = 4) -> list[Mark]:
+    """Marks whose middle lies in the box, so a subscript just above a question's first line
+    (the previous question's answer) isn't counted as part of it."""
     return [m for m in marks if m.x1 >= x0 - slack and m.x0 <= x1 + slack
-            and m.bottom >= top - slack and m.top <= bottom + slack]
+            and top - slack <= (m.top + m.bottom) / 2 <= bottom + slack]
 
 
 _SPACES = re.compile(r"\s+")

@@ -79,3 +79,42 @@ def test_math_text_matches_approved(case):
     for letter, text in (case.get("choices") or {}).items():
         assert q["choices"][letter]["text"] == text
     assert ("needs_review" in q["quality"]["flags"]) == case.get("flagged", False)
+
+
+def test_stacked_fraction_after_a_label_is_not_a_subscript():
+    # Set 6 Round 2 bonus 4 prints ANSWER: then 1 over 4 in a smaller font: not "₁ 4".
+    chars = [_char(":", 120, 488, 11), _char("1", 126.4, 500.7, 8.5), _char("4", 126.4, 513.8, 8.5)]
+    assert not list(script_runs(chars))
+
+
+def test_subscripts_on_consecutive_choice_lines_stay_subscripts():
+    # Set 7 Round 7 toss-up 18 lists X) H₂O above Y) C₆H₁₂O₆, the two lowered digits one above the other.
+    chars = [_char("H", 86, 507.3, 11), _char("2", 94.6, 511.5, 7), _char("C", 86, 520, 11), _char("6", 94.6, 524.2, 7)]
+    assert [k for k, *_ in script_runs(chars)] == ["sub", "sub"]
+
+
+def test_state_symbol_split_from_its_closing_parenthesis_stays_plain():
+    from scibowl_qb.marks import subscript_form
+    assert subscript_form("2(l") == "₂(l"
+    assert subscript_form("4(aq)") == "₄(aq)"
+
+
+def test_marks_from_the_previous_answer_are_not_counted():
+    from scibowl_qb.marks import Mark, marks_in
+    sub = Mark("sub", "2", "12O", 179.3, 562.1, 183.2, 569.2)  # in toss-up 18's answer line
+    assert not marks_in([sub], 72, 571.2, 540, 700)  # the bonus starts on the next line
+
+
+def test_exponents_on_consecutive_choice_lines_stay_superscripts():
+    # Set 13 Round 9A toss-up 11 lists W) 10⁻¹⁶ above X) 10⁻¹³: each exponent has its own base.
+    chars = [_char("1", 86, 100, 11), _char("0", 92, 100, 11), _char("–", 98.5, 97, 7), _char("1", 102.5, 97, 7),
+             _char("1", 86, 112.6, 11), _char("0", 92, 112.6, 11), _char("–", 98.5, 109.6, 7), _char("1", 102.5, 109.6, 7)]
+    assert [k for k, *_ in script_runs(chars)] == ["sup", "sup"]
+
+
+def test_state_symbol_in_a_smaller_letter_stays_together():
+    # Set 5 Round 3 bonus 13 prints H₂O(l) with the l in a 4.8 pt font.
+    chars = [_char("O", 181.6, 301.6, 10.8), dict(_char("(", 190.1, 306, 7), x1=192.4),
+             dict(_char("l", 192.4, 306.5, 4.8), x1=193.8), dict(_char(")", 193.8, 306, 7), x1=196.1)]
+    runs = list(script_runs(chars))
+    assert [(k, "".join(c["text"] for c in r)) for k, r, _b, _ in runs] == [("sub", "(l)")]
