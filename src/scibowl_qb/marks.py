@@ -86,6 +86,13 @@ def script_runs(page_chars: list[dict]):
                 kind = "sup"
             elif _center(first) > _center(base) + 1:
                 kind = "sub"
+            if kind == "sup":
+                # A charge sign set in a smaller symbol font right after the raised digits belongs to
+                # them, as in PO₄³⁻ (Set 5): its tiny glyph box says nothing about its height.
+                while (j < len(chars) and chars[j]["text"] in "−-–+" and chars[j]["size"] < first["size"]
+                       and -1 <= chars[j]["x0"] - chars[j - 1]["x1"] <= 3):
+                    run.append(chars[j])
+                    j += 1
             if kind:
                 yield kind, run, base, "".join(x["text"] for x in chars[max(0, i - 3):i])
         i = j
@@ -101,8 +108,9 @@ SUPERSCRIPTS = set(_SUP.values())
 
 
 def is_plain_raised(text: str, before: str) -> bool:
-    """A raised run that needs no superscript: an ordinal suffix or a degree "o"."""
-    return text.lower() in ORDINALS or (text in ("o", "O") and before[-1:].isdigit())
+    """A raised run that needs no superscript: an ordinal suffix after a number ("5th") or a degree
+    "o". After a letter, "th" is a superscript like any other ("the nᵗʰ term")."""
+    return before[-1:].isdigit() and (text.lower() in ORDINALS or text in ("o", "O"))
 
 
 def to_superscript(text: str) -> str | None:
@@ -120,8 +128,11 @@ def find_marks(page_chars: list[dict]) -> list[Mark]:
     for i, c in enumerate(chars):
         t = c["text"]
         kind = None
+        font = c.get("fontname", "")
         if t.startswith("(cid:") or "\ufffd" in t or (_is_private(t) and not set(t) & _WINGDINGS_ARROWS):
             kind = "symbol"
+        elif t == "!" and ("Symbol" in font or "CambriaMath" in font):
+            kind = "symbol"  # a math sign (minus, root) that extracts as "!" (Sets 3 and 4)
         elif set(t) & _WINGDINGS_ARROWS and "Wingdings" in c.get("fontname", ""):
             kind = "arrow"
         elif t in _ARROWS:

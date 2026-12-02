@@ -199,8 +199,9 @@ def group_words_into_lines(words: list[dict], y_tolerance: float = 3) -> list[di
                 parts.append(" ")
             parts.append(w["text"])
         text = re.sub(r"\s+", " ", "".join(parts)).strip()
+        # "21)MATH" -> "21) MATH" for question numbers, but not inside math: "(4r-7)/3", "(PO4)³⁻"
+        text = re.sub(r"(?:^|(?<=\s))\*?(\d+)\)\s*", r"\1) ", text)
         text = re.sub(f"\\s+(?=[{''.join(sorted(SUPERSCRIPTS))}])", "", text)
-        text = re.sub(r"\*?(\d+)\)\s*", r"\1) ", text)
         return {
             "text": text,
             "x0": min(w["x0"] for w in wlist),
@@ -251,6 +252,15 @@ def find_fraction_bars(page) -> list[tuple[float, float, float]]:
         if (any(0 < r["top"] - c["bottom"] < 6 for c in over)
                 and any(0 < c["top"] - r["bottom"] < 6 for c in over)):
             bars.append((r["x0"], r["x1"], (r["top"] + r["bottom"]) / 2))
+            continue
+        # Equation-editor math (Cambria Math, Sets 6 and 7) reports glyph boxes well away from where
+        # they are drawn, so its numerators and denominators only show as math characters near the bar.
+        y = (r["top"] + r["bottom"]) / 2
+        near = [c for c in over if "CambriaMath" in c.get("fontname", "") and c["text"].strip()
+                and abs((c["top"] + c["bottom"]) / 2 - y) < 35]
+        rows = sorted({round(c["top"]) for c in near})
+        if rows and rows[-1] - rows[0] >= 8:  # math on two rows: a numerator and a denominator
+            bars.append((r["x0"], r["x1"], y))
     return bars
 
 

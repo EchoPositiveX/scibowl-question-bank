@@ -140,13 +140,22 @@ def split_answer(raw: str, is_mc: bool) -> dict:
     return answer
 
 
+# Marks plain text never shows (QB-45, QB-47, QB-48): the question shows its image until fixed.
+UNREADABLE_KINDS = {"drawn", "image", "symbol"}
+
+
 def _missing_marks(rq: RawQuestion, question_text: str, choices: dict | None, answer_raw: str) -> list[str]:
-    """Superscripts printed in the PDF that the final text doesn't show, as "question: 2^3"."""
+    """Printed math the final text doesn't show, as "question: 2^3": superscripts it lost, and
+    drawn math, pictures and symbol codes it can't hold."""
     texts = {"question": squash(question_text + "".join(c["text"] for c in (choices or {}).values())),
              "answer": squash(answer_raw)}
     missing = []
     for where, marks in rq.marks.items():
         for m in marks:
+            if m.kind in UNREADABLE_KINDS or (m.kind == "arrow" and m.text != "→"):
+                # Drawn math (a root sign), a pasted picture or a symbol-font code: the text can't show it.
+                missing.append(f"{where}: {m.describe()}")
+                continue
             if m.kind != "sup" or is_plain_raised(m.text, m.before):
                 continue
             sup = to_superscript(m.text)
