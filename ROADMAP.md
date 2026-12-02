@@ -9,7 +9,7 @@ How this file works:
 
 ## Now
 
-- QB-44 Chosen links for the other middle school sets, one set at a time, each reviewed by John and released before the next (order: 12 to 16, then 10 down to 1); Set 12 released in v1.3.0; Sets 13, 14 and 15 in review
+- QB-44 Chosen links for the other middle school sets, one set at a time, each reviewed by John and released before the next (order: 12 to 16, then 10 down to 1); Set 12 released in v1.3.0; Set 15 in v1.4.0; Sets 13, 14 and 16 in review
 
 ## Later
 
