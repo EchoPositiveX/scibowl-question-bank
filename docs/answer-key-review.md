@@ -2,7 +2,7 @@
 
 Questions whose printed answer, or the question itself, looks wrong. We keep every question exactly as the source PDF prints it; this list is only for John to review and check against other sources. Nothing here changes the released data.
 
-**Running total: 39** (27 answers, 12 wording)
+**Running total: 49** (28 answers, 21 wording)
 
 ## How to add one
 
@@ -59,3 +59,13 @@ If John decides a key should change, the fix goes in `corrections.yaml` with a r
 | 37 | `ms-set08-round-14-a-q04-bonus` | Set 8, Round 14, bonus 4 | What prevents most of the consequences of a solar flare from reaching the Earth's surface? | X) EARTH'S MAGNETIC FIELD | W) is also defensible: a flare is mainly X-ray and UV light, which the upper atmosphere (ionosphere) absorbs. The magnetic field deflects charged particles. | #54 | Open |
 | 38 | `ms-set08-round-16-a-q16-tossup` | Set 8, Round 16, toss-up 16 | The term for waves at high tide during a spring tide? | TIDAL SURGES | Not a standard term; a surge is driven by weather. The usual word for an extra-high spring tide is "king tide". Wording only. | #54 | Open |
 | 39 | `ms-set08-round-17-a-q23-bonus` | Set 8, Round 17, bonus 23 | (4, 5) is reflected across y = 1, then across y = x. Final point? | (3, -4) | (-3, 4). Reflecting across y = 1 gives (4, -3), and across y = x gives (-3, 4). | #54 | Open |
+| 40 | `ms-set07-ms-round-1-q20-tossup` | Set 7, Round 1, toss-up 20 | DNA and RNA are both nucleotides; what sugar is in RNA? | RIBOSE | The answer is right, but DNA and RNA are nucleic acids built from nucleotides, not nucleotides themselves. Wording only. | #55 | Open |
+| 41 | `ms-set07-ms-round-4-q07-bonus` | Set 7, Round 4, bonus 7 | The Miller-Urey experiment "led to the currently accepted theory of biogenesis"; what did it produce? | AMINO ACIDS | The answer is right, but the experiment is about abiogenesis (life from non-living chemistry), not biogenesis. Wording only. | #55 | Open |
+| 42 | `ms-set07-ms-round-6-q01-tossup` | Set 7, Round 6, toss-up 1 | Which scientist stressed mathematics, drew on Muslim scientists and described the observation, hypothesis, experiment, verification cycle? | Z) ROBERT BOYLE | Y) Roger Bacon. The description fits the 13th-century friar who built on Alhazen; Boyle worked in the 1600s. | #55 | Open |
+| 43 | `ms-set07-ms-round-8-q14-bonus` | Set 7, Round 8, bonus 14 | What do auks, moas, passenger pigeons and Carolina parakeets have in common? | THEY ARE EXTINCT | Only the great auk is extinct; many auks (puffins, murres, razorbills) are alive. Wording only. | #55 | Open |
+| 44 | `ms-set07-ms-round-10-q01-tossup` | Set 7, Round 10, toss-up 1 | "All EXCEPT which of the following organisms DOES NOT belong to the phylum Echinodermata?" | SEA ANEMONE | The double negative asks for an echinoderm, but the key is the one that is not. Wording only. | #55 | Open |
+| 45 | `ms-set07-ms-round-13-q08-tossup` | Set 7, Round 13, toss-up 8 | Largest round table, "to the nearest whole number of feet", that fits through a 3 by 7 foot doorway? | 7 | The diagonal is √58 ≈ 7.6, which rounds to 8, but 8 would not fit. 7 is the largest whole number that fits. Wording only. | #55 | Open |
+| 46 | `ms-set07-ms-round-14-q16-tossup` | Set 7, Round 14, toss-up 16 | In an average home, which end use would be most likely to use three-phase power? | Y) DRYER | The intended choice, but U.S. homes get single-phase (split-phase 240 V) power, and a dryer runs on that. Wording only. | #55 | Open |
+| 47 | `ms-set07-ms-round-14-q24-bonus` | Set 7, Round 14, bonus 24 | "In 1986, Lynn Margulis proposed the endosymbiont theory." Which is NOT evidence for it? | Y) PEPTIDOGLYCAN IN OUTER MEMBRANES | The answer is right, but Margulis proposed the theory in 1967. Wording only. | #55 | Open |
+| 48 | `ms-set07-ms-round-15-q16-bonus` | Set 7, Round 15, bonus 16 | Cylinder base circumference 7π, "volume is 98 pi units squared". Height? | 8 | The answer is right, but volume is in cubic units. Wording only. | #55 | Open |
+| 49 | `ms-set07-ms-round-15-q24-tossup` | Set 7, Round 15, toss-up 24 | What makes grasses "different from, and more successful than, flowering plants"? | W) CONTINUOUS GROWTH FROM THE BOTTOM | The answer is right, but grasses are flowering plants. Wording only. | #55 | Open |
