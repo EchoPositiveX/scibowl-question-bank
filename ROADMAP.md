@@ -9,11 +9,11 @@ How this file works:
 
 ## Now
 
-- QB-39 Split the 11 topics with 300+ questions into subtopics (about 4,200 questions re-tagged) and merge a few tiny ones (trigonometry into plane geometry, animal behavior into ecology, logic and sets into math misc, re-tag the 9 physics misc questions); analysis: https://claude.ai/artifact/GXL9Ej9qcKK8kML6uYUGU8
 
 ## Later
 
 - QB-16 Difficulty from the round: each round gets a stage from its place in its set (round robin, early elimination, championship), scaled by the set's own number of rounds (or read from round names) so sets with 10 and 17 rounds line up; later refined from real usage
+- QB-39 Split the 11 topics with 300+ questions into subtopics (about 4,200 questions re-tagged) and merge a few tiny ones (trigonometry into plane geometry, animal behavior into ecology, logic and sets into math misc, re-tag the 9 physics misc questions); analysis: https://claude.ai/artifact/GXL9Ej9qcKK8kML6uYUGU8
 - QB-40 Study guide per topic, written by AI from that topic's questions (key ideas, most-asked answers, common mix-ups, worked methods for math), a pilot of two topics first, each batch reviewed by John
 - QB-41 Flashcard export per topic: a CSV of question and answer that imports into Anki or Quizlet, for studying away from the site
 
