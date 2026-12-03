@@ -61,7 +61,7 @@ extract:
 
 questions:
   - id: ms-set13-rr2-for-web-q13-tossup
-    set: {answer.choice: X, answer.text: "x^10"}
+    set: {answer.choice: X, answer.text: "x¹⁰"}
     reason: "The PDF's answer is Y) x^6, but x^8 x^4 / x^2 = x^12 / x^2 = x^10, which is choice X. Confirmed by John on 2026-11-24."
 
   - id: ms-set04-round4-q21-tossup

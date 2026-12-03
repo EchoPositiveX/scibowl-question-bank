@@ -130,13 +130,13 @@ questions:
 
   - id: ms-set03-round-12c-ms-q11-tossup
     question:
-      text: "Remove all negative exponents and simplify the following expression: 4x^0 y^-3 z^4 / 4x"
+      text: "Remove all negative exponents and simplify the following expression: 4x⁰ y⁻³ z⁴ / 4x"
       latex: "Remove all negative exponents and simplify the following expression: $\\frac{4x^0 y^{-3} z^4}{4x}$"
     answer:
-      text: "z^4/(xy^3)"
+      text: "z⁴/(xy³)"
       latex: "$\\frac{z^4}{xy^3}$"
       accept:
-        - text: "z^4/(y^3x)"
+        - text: "z⁴/(y³x)"
           latex: "$\\frac{z^4}{y^3x}$"
     reviewed: true
 
@@ -178,7 +178,7 @@ questions:
 
   - id: ms-set03-round-8c-ms-q25-tossup
     question:
-      text: "Simplify the following, giving your answer in standard form: (x + x^2)/x"
+      text: "Simplify the following, giving your answer in standard form: (x + x²)/x"
       latex: "Simplify the following, giving your answer in standard form: $\\frac{(x + x^2)}{x}$"
     answer:
       text: "1 + x"
@@ -208,10 +208,10 @@ questions:
 
   - id: ms-set03-round-10c-ms-q13-bonus
     question:
-      text: "Express the following radical in its simplest radical form if all variables represent positive quantities: 5√(16a^2 b^4 c)"
+      text: "Express the following radical in its simplest radical form if all variables represent positive quantities: 5√(16a² b⁴ c)"
       latex: "Express the following radical in its simplest radical form if all variables represent positive quantities: $5\\sqrt{(16a^2b^4c)}$"
     answer:
-      text: "20ab^2 √c"
+      text: "20ab² √c"
       latex: "$20ab^2\\sqrt{c}$"
     reviewed: true
 
@@ -229,29 +229,29 @@ questions:
       text: "If k is an integer greater than 1, which of the following is greater than 1:"
       latex: "If $k$ is an integer greater than 1, which of the following is greater than 1:"
     answer:
-      text: "−(−k)^3"
+      text: "−(−k)³"
       latex: "$-(-k)^3$"
       choice: W
     choices:
-      W: {text: "−(−k)^3 Read as: negative - open parenthesis - negative k - closed parenthesis - to the third power", latex: "$-(-k)^3$ Read as: negative - open parenthesis - negative k - closed parenthesis - to the third power"}
-      X: {text: "−(k)^3 Read as: negative - open parenthesis - k - closed parenthesis - to the third power", latex: "$-(k)^3$ Read as: negative - open parenthesis - k - closed parenthesis - to the third power"}
+      W: {text: "−(−k)³ Read as: negative - open parenthesis - negative k - closed parenthesis - to the third power", latex: "$-(-k)^3$ Read as: negative - open parenthesis - negative k - closed parenthesis - to the third power"}
+      X: {text: "−(k)³ Read as: negative - open parenthesis - k - closed parenthesis - to the third power", latex: "$-(k)^3$ Read as: negative - open parenthesis - k - closed parenthesis - to the third power"}
       Y: {text: "(k)^(−1/3) Read as: open parenthesis - k - closed parenthesis - to the negative one-third power", latex: "$(k)^{-\\frac{1}{3}}$ Read as: open parenthesis - k - closed parenthesis - to the negative one-third power"}
-      Z: {text: "−|k|^3 Read as: negative - open absolute value - k - closed absolute value - to the third power", latex: "$-|k|^3$ Read as: negative - open absolute value - k - closed absolute value - to the third power"}
+      Z: {text: "−|k|³ Read as: negative - open absolute value - k - closed absolute value - to the third power", latex: "$-|k|^3$ Read as: negative - open absolute value - k - closed absolute value - to the third power"}
     reviewed: true
 
   - id: ms-set03-round-11c-ms-q17-tossup
     question:
-      text: "Which of the following is equivalent to the radical expression, √(18^18) Read as: square root of open parenthesis 18 to the 18th power closed parenthesis"
+      text: "Which of the following is equivalent to the radical expression, √(18¹⁸) Read as: square root of open parenthesis 18 to the 18th power closed parenthesis"
       latex: "Which of the following is equivalent to the radical expression, $\\sqrt{(18^{18})}$ Read as: square root of open parenthesis 18 to the 18th power closed parenthesis"
     answer:
-      text: "18^9"
+      text: "18⁹"
       latex: "$18^9$"
       choice: Z
     choices:
-      W: {text: "3^3", latex: "$3^3$"}
-      X: {text: "9^9", latex: "$9^9$"}
-      Y: {text: "18^3", latex: "$18^3$"}
-      Z: {text: "18^9", latex: "$18^9$"}
+      W: {text: "3³", latex: "$3^3$"}
+      X: {text: "9⁹", latex: "$9^9$"}
+      Y: {text: "18³", latex: "$18^3$"}
+      Z: {text: "18⁹", latex: "$18^9$"}
     reviewed: true
 
   - id: ms-set03-round-12c-ms-q21-tossup
@@ -283,7 +283,7 @@ questions:
 
   - id: ms-set03-round-13c-ms-q25-bonus
     question:
-      text: "Simplify the following expression if x represents a negative quantity: −(16x^4)^(1/4)"
+      text: "Simplify the following expression if x represents a negative quantity: −(16x⁴)^(1/4)"
       latex: "Simplify the following expression if $x$ represents a negative quantity: $-(16x^4)^{\\frac{1}{4}}$"
     answer:
       text: "2x"
@@ -304,7 +304,7 @@ questions:
 
   - id: ms-set03-round-15c-ms-q13-tossup
     question:
-      text: "Solve the following logarithmic equation for x: log_x 1/25 = −2"
+      text: "Solve the following logarithmic equation for x: logₓ 1/25 = −2"
       latex: "Solve the following logarithmic equation for $x$: $\\log_x \\frac{1}{25} = -2$"
     answer:
       text: "5"

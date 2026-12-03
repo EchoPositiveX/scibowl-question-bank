@@ -31,7 +31,7 @@ questions:
       text: "55/1000"
       latex: "$\\frac{55}{1000}$"
       accept:
-        - text: "55/10^3"
+        - text: "55/10³"
           latex: "$55/10^3$"
         - text: "11/200"
           latex: "$11/200$"
@@ -42,7 +42,7 @@ questions:
       text: "What is the formula for the volume of a sphere of radius R:"
       latex: "What is the formula for the volume of a sphere of radius $R$:"
     answer:
-      text: "4/3 πR^3"
+      text: "4/3 πR³"
       latex: "$\\frac{4}{3}\\pi R^3$"
     reviewed: true
 
@@ -57,22 +57,22 @@ questions:
 
   - id: ms-set02-sample-questions-r9-q23-bonus
     question:
-      text: "Simplify the following equation: 7x^2/x^3"
+      text: "Simplify the following equation: 7x²/x³"
       latex: "Simplify the following equation: $\\frac{7x^2}{x^3}$"
     answer:
       text: "7/x"
       latex: "$\\frac{7}{x}$"
       accept:
-        - text: "7(x)^-1"
+        - text: "7(x)⁻¹"
           latex: "$7(x)^{-1}$"
     reviewed: true
 
   - id: ms-set02-sample-questions-r10-q02-tossup
     question:
-      text: "Factor the following quadratic equation: x^2 + 6x + 9"
+      text: "Factor the following quadratic equation: x² + 6x + 9"
       latex: "Factor the following quadratic equation: $x^2 + 6x + 9$"
     answer:
-      text: "(x + 3)(x + 3) or (x + 3)^2"
+      text: "(x + 3)(x + 3) or (x + 3)²"
       latex: "$(x + 3)(x + 3)$ or $(x + 3)^2$"
     reviewed: true
 
@@ -121,8 +121,8 @@ questions:
       latex: "$x - 2$"
       choice: Z
     choices:
-      W: {text: "x^2/2", latex: "$\\frac{x^2}{2}$"}
-      X: {text: "x^2 + 5x − 2", latex: "$x^2 + 5x - 2$"}
+      W: {text: "x²/2", latex: "$\\frac{x^2}{2}$"}
+      X: {text: "x² + 5x − 2", latex: "$x^2 + 5x - 2$"}
       Y: {text: "π", latex: "$\\pi$"}
       Z: {text: "x − 2", latex: "$x - 2$"}
     reviewed: true

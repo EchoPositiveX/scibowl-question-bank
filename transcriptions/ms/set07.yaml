@@ -93,19 +93,19 @@ questions:
       text: "A side of a square is represented by (x - 5). Which of the following expressions represents the area of the square?"
       latex: "A side of a square is represented by $(x - 5)$. Which of the following expressions represents the area of the square?"
     answer:
-      text: "x^2 - 10x + 25"
+      text: "x² - 10x + 25"
       latex: "$x^2 - 10x + 25$"
       choice: Y
     choices:
-      W: {text: "x^2 - 25", latex: "$x^2 - 25$"}
-      X: {text: "x^2 + 25", latex: "$x^2 + 25$"}
-      Y: {text: "x^2 - 10x + 25", latex: "$x^2 - 10x + 25$"}
-      Z: {text: "x^2 + 10x + 25", latex: "$x^2 + 10x + 25$"}
+      W: {text: "x² - 25", latex: "$x^2 - 25$"}
+      X: {text: "x² + 25", latex: "$x^2 + 25$"}
+      Y: {text: "x² - 10x + 25", latex: "$x^2 - 10x + 25$"}
+      Z: {text: "x² + 10x + 25", latex: "$x^2 + 10x + 25$"}
     reviewed: true
 
   - id: ms-set07-ms-round-8-q03-bonus
     question:
-      text: "Solve the following equation for x over the real numbers: 1/x^2 = 25?"
+      text: "Solve the following equation for x over the real numbers: 1/x² = 25?"
       latex: "Solve the following equation for $x$ over the real numbers: $\\frac{1}{x^2} = 25$?"
     answer:
       text: "1/5 AND -1/5"
@@ -117,7 +117,7 @@ questions:
 
   - id: ms-set07-ms-round-8-q10-bonus
     question:
-      text: "To be able to quantify the energy produced by a solar collector, the following formula is utilized: Q = (m)(C_p)(T_r - T_s) [Q equals m times C sub p times the quantity T sub r minus T sub s], where Q is the collector heat rate; m is the mass flowrate, C_p is the specific heat, T_r is the temperature of the liquid in the return path, and T_s is the temperature of the liquid in the supply path. Using 3000 operating hours in a year, compute the yearly heat rate production in kilojoules of a solar collector if m = 2 kilograms per hour, C_p = 4 kilojoules over kilograms Kelvin, T_r = 425 Kelvin, and T_s = 375 Kelvin."
+      text: "To be able to quantify the energy produced by a solar collector, the following formula is utilized: Q = (m)(Cₚ)(Tᵣ - Tₛ) [Q equals m times C sub p times the quantity T sub r minus T sub s], where Q is the collector heat rate; m is the mass flowrate, Cₚ is the specific heat, Tᵣ is the temperature of the liquid in the return path, and Tₛ is the temperature of the liquid in the supply path. Using 3000 operating hours in a year, compute the yearly heat rate production in kilojoules of a solar collector if m = 2 kilograms per hour, Cₚ = 4 kilojoules over kilograms Kelvin, Tᵣ = 425 Kelvin, and Tₛ = 375 Kelvin."
       latex: "To be able to quantify the energy produced by a solar collector, the following formula is utilized: $Q = (m)(C_p)(T_r - T_s)$ \\textbf{[Q equals m times C sub p times the quantity T sub r minus T sub s]}, where $Q$ is the collector heat rate; $m$ is the mass flowrate, $C_p$ is the specific heat, $T_r$ is the temperature of the liquid in the return path, and $T_s$ is the temperature of the liquid in the supply path. Using 3000 operating hours in a year, compute the yearly heat rate production in kilojoules of a solar collector if $m = 2$ kilograms per hour, $C_p = 4$ kilojoules over kilograms Kelvin, $T_r = 425$ Kelvin, and $T_s = 375$ Kelvin."
     answer:
       text: "1,200,000"
@@ -150,7 +150,7 @@ questions:
 
   - id: ms-set07-ms-round-9-q21-tossup
     question:
-      text: "Two raised to what power is equal to 4^x ÷ 1/8 [4 to the power of x divided by one eighth]?"
+      text: "Two raised to what power is equal to 4ˣ ÷ 1/8 [4 to the power of x divided by one eighth]?"
       latex: "Two raised to what power is equal to $4^x \\div 1/8$ \\textbf{[4 to the power of x divided by one eighth]}?"
     answer:
       text: "2x + 3"
@@ -174,7 +174,7 @@ questions:
 
   - id: ms-set07-ms-round-11-q19-tossup
     question:
-      text: "Determine the value of the function (f/g)(4) [f over g of 4], if f(x) = x^2 + 2x and g(x) = 3x - 5."
+      text: "Determine the value of the function (f/g)(4) [f over g of 4], if f(x) = x² + 2x and g(x) = 3x - 5."
       latex: "Determine the value of the function $\\left(\\frac{f}{g}\\right)(4)$ \\textbf{[f over g of 4]}, if $f(x) = x^2 + 2x$ and $g(x) = 3x - 5$."
     answer:
       text: "24/7"
@@ -186,7 +186,7 @@ questions:
 
   - id: ms-set07-ms-round-12-q09-bonus
     question:
-      text: "Solve the following equation for x over the real numbers: x^2 + 8x = 4."
+      text: "Solve the following equation for x over the real numbers: x² + 8x = 4."
       latex: "Solve the following equation for $x$ over the real numbers: $x^2 + 8x = 4$."
     answer:
       text: "-4 ± 2√5"
@@ -198,19 +198,19 @@ questions:
       text: "If x lies between 1 and 2, which of the following is the smallest?"
       latex: "If $x$ lies between 1 and 2, which of the following is the smallest?"
     answer:
-      text: "-x^2"
+      text: "-x²"
       latex: "$-x^2$"
       choice: X
     choices:
       W: {text: "-1/x", latex: "$-\\frac{1}{x}$"}
-      X: {text: "-x^2", latex: "$-x^2$"}
+      X: {text: "-x²", latex: "$-x^2$"}
       Y: {text: "-x", latex: "$-x$"}
       Z: {text: "-√x", latex: "$-\\sqrt{x}$"}
     reviewed: true
 
   - id: ms-set07-ms-round-12-q21-bonus
     question:
-      text: "Find all points of intersection of the graphs of the two equations x^2 + y^2 = 20 and x - y = 2."
+      text: "Find all points of intersection of the graphs of the two equations x² + y² = 20 and x - y = 2."
       latex: "Find all points of intersection of the graphs of the two equations $x^2 + y^2 = 20$ and $x - y = 2$."
     answer:
       text: "(4, 2) AND (-2, -4)"
@@ -219,7 +219,7 @@ questions:
 
   - id: ms-set07-ms-round-15-q10-bonus
     question:
-      text: "If f(x) = x^2 + 2x for x > 0, and g(x) = 2x - 5, determine the value of g^-1(f^-1(15)) [g inverse of f inverse of 15]."
+      text: "If f(x) = x² + 2x for x > 0, and g(x) = 2x - 5, determine the value of g⁻¹(f⁻¹(15)) [g inverse of f inverse of 15]."
       latex: "If $f(x) = x^2 + 2x$ for $x > 0$, and $g(x) = 2x - 5$, determine the value of $g^{-1}(f^{-1}(15))$ \\textbf{[g inverse of f inverse of 15]}."
     answer:
       text: "4"
@@ -228,15 +228,15 @@ questions:
 
   - id: ms-set07-ms-round-15-q16-tossup
     question:
-      text: "The product of two polynomials is x^5 - 1. One of the polynomials is x - 1. What is the other polynomial?"
+      text: "The product of two polynomials is x⁵ - 1. One of the polynomials is x - 1. What is the other polynomial?"
       latex: "The product of two polynomials is $x^5 - 1$. One of the polynomials is $x - 1$. What is the other polynomial?"
     answer:
-      text: "x^4 + x^3 + x^2 + x + 1"
+      text: "x⁴ + x³ + x² + x + 1"
       latex: "$x^4 + x^3 + x^2 + x + 1$"
       choice: Y
     choices:
-      W: {text: "x^4 - x^3 + x^2 - x + 1", latex: "$x^4 - x^3 + x^2 - x + 1$"}
-      X: {text: "x^4 - x^2 + 1", latex: "$x^4 - x^2 + 1$"}
-      Y: {text: "x^4 + x^3 + x^2 + x + 1", latex: "$x^4 + x^3 + x^2 + x + 1$"}
-      Z: {text: "x^4 + x^2 + 1", latex: "$x^4 + x^2 + 1$"}
+      W: {text: "x⁴ - x³ + x² - x + 1", latex: "$x^4 - x^3 + x^2 - x + 1$"}
+      X: {text: "x⁴ - x² + 1", latex: "$x^4 - x^2 + 1$"}
+      Y: {text: "x⁴ + x³ + x² + x + 1", latex: "$x^4 + x^3 + x^2 + x + 1$"}
+      Z: {text: "x⁴ + x² + 1", latex: "$x^4 + x^2 + 1$"}
     reviewed: true

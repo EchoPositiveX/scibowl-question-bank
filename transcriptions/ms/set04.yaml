@@ -55,22 +55,22 @@ questions:
 
   - id: ms-set04-round11-q04-tossup
     question:
-      text: "Expressing your answer in exponential form, simplify: (8^5)(8^5) (read as: 8 to the fifth times 8 to the fifth)."
+      text: "Expressing your answer in exponential form, simplify: (8⁵)(8⁵) (read as: 8 to the fifth times 8 to the fifth)."
       latex: "Expressing your answer in exponential form, simplify: $(8^5)(8^5)$ (read as: 8 to the fifth times 8 to the fifth)."
     answer:
-      text: "8^10"
+      text: "8¹⁰"
       latex: "$8^{10}$"
     reviewed: true
 
   - id: ms-set04-round13-q08-tossup
     question:
-      text: "Simplify y^2 y^-3 (read as y squared times y to the power of negative 3)."
+      text: "Simplify y² y⁻³ (read as y squared times y to the power of negative 3)."
       latex: "Simplify $y^2 y^{-3}$ (read as y squared times y to the power of negative 3)."
     answer:
       text: "1/y"
       latex: "$\\frac{1}{y}$"
       accept:
-        - text: "y^-1"
+        - text: "y⁻¹"
           latex: "$y^{-1}$"
     reviewed: true
 
@@ -181,14 +181,14 @@ questions:
       text: "Which of the following values is smallest?"
       latex: "Which of the following values is smallest?"
     answer:
-      text: "14^2"
+      text: "14²"
       latex: "$14^2$"
       choice: Y
     choices:
       W: {text: "200", latex: "$200$"}
-      X: {text: "(−16)^2 (read as: open parenthesis negative 16 close parenthesis squared)", latex: "$(-16)^2$ (read as: open parenthesis negative 16 close parenthesis squared)"}
-      Y: {text: "14^2 (read as: 14 squared)", latex: "$14^2$ (read as: 14 squared)"}
-      Z: {text: "(120/8)^2 (read as: open parentheis120 over 8 close parenthesis squared)", latex: "$\\left(\\frac{120}{8}\\right)^2$ (read as: open parentheis120 over 8 close parenthesis squared)"}
+      X: {text: "(−16)² (read as: open parenthesis negative 16 close parenthesis squared)", latex: "$(-16)^2$ (read as: open parenthesis negative 16 close parenthesis squared)"}
+      Y: {text: "14² (read as: 14 squared)", latex: "$14^2$ (read as: 14 squared)"}
+      Z: {text: "(120/8)² (read as: open parentheis120 over 8 close parenthesis squared)", latex: "$\\left(\\frac{120}{8}\\right)^2$ (read as: open parentheis120 over 8 close parenthesis squared)"}
     reviewed: true
 
   - id: ms-set04-round14-q03-tossup
@@ -196,14 +196,14 @@ questions:
       text: "Which of the following can be equal to positive 4?"
       latex: "Which of the following can be equal to positive 4?"
     answer:
-      text: "√(4^2)"
+      text: "√(4²)"
       latex: "$\\sqrt{4^2}$"
       choice: Z
     choices:
       W: {text: "|−3| × |1| (read as: the absolute value of negative 3 times the absolute value of 1)", latex: "$|-3| \\times |1|$ (read as: the absolute value of negative 3 times the absolute value of 1)"}
-      X: {text: "2^3 (read as: 2 cubed)", latex: "$2^3$ (read as: 2 cubed)"}
+      X: {text: "2³ (read as: 2 cubed)", latex: "$2^3$ (read as: 2 cubed)"}
       Y: {text: "√−16 (read as: the square root of negative 16)", latex: "$\\sqrt{-16}$ (read as: the square root of negative 16)"}
-      Z: {text: "√(4^2) (read as: the square root of 4 squared)", latex: "$\\sqrt{4^2}$ (read as: the square root of 4 squared)"}
+      Z: {text: "√(4²) (read as: the square root of 4 squared)", latex: "$\\sqrt{4^2}$ (read as: the square root of 4 squared)"}
     reviewed: true
 
   - id: ms-set04-round14-q25-tossup
@@ -211,19 +211,19 @@ questions:
       text: "Which of the following is a polynomial?"
       latex: "Which of the following is a polynomial?"
     answer:
-      text: "a^3"
+      text: "a³"
       latex: "$a^3$"
       choice: Z
     choices:
-      W: {text: "a^2 − 4/a + 3 (read as: a squared minus 4 over a plus 3)", latex: "$a^2 - \\frac{4}{a} + 3$ (read as: $a$ squared minus 4 over $a$ plus 3)"}
-      X: {text: "3a^2 − a^−2 + 1 (read as: 3 a squared minus a to the minus 2 plus one)", latex: "$3a^2 - a^{-2} + 1$ (read as: 3 $a$ squared minus $a$ to the minus 2 plus one)"}
-      Y: {text: "15a^2 − a^1.5 − 3 (read as: 15 a squared minus a to the 1.5 minus three)", latex: "$15a^2 - a^{1.5} - 3$ (read as: 15 $a$ squared minus $a$ to the 1.5 minus three)"}
-      Z: {text: "a^3", latex: "$a^3$"}
+      W: {text: "a² − 4/a + 3 (read as: a squared minus 4 over a plus 3)", latex: "$a^2 - \\frac{4}{a} + 3$ (read as: $a$ squared minus 4 over $a$ plus 3)"}
+      X: {text: "3a² − a⁻² + 1 (read as: 3 a squared minus a to the minus 2 plus one)", latex: "$3a^2 - a^{-2} + 1$ (read as: 3 $a$ squared minus $a$ to the minus 2 plus one)"}
+      Y: {text: "15a² − a^1.5 − 3 (read as: 15 a squared minus a to the 1.5 minus three)", latex: "$15a^2 - a^{1.5} - 3$ (read as: 15 $a$ squared minus $a$ to the 1.5 minus three)"}
+      Z: {text: "a³", latex: "$a^3$"}
     reviewed: true
 
   - id: ms-set04-round16-q24-bonus
     question:
-      text: "What is one equation in slope intercept form of an asymptote of the hyperbola (x − 3)^2/25 − (y + 1)^2/49 = 1 read as: the quantity x minus 3 squared over 25 minus the quantity y plus 1 squared over 49 equals 1)?"
+      text: "What is one equation in slope intercept form of an asymptote of the hyperbola (x − 3)²/25 − (y + 1)²/49 = 1 read as: the quantity x minus 3 squared over 25 minus the quantity y plus 1 squared over 49 equals 1)?"
       latex: "What is one equation in slope intercept form of an asymptote of the hyperbola $\\frac{(x - 3)^2}{25} - \\frac{(y + 1)^2}{49} = 1$ read as: the quantity $x$ minus 3 squared over 25 minus the quantity $y$ plus 1 squared over 49 equals 1)?"
     answer:
       text: "y = 7/5 x − 26/5 OR y = −7/5 x + 16/5"
@@ -232,7 +232,7 @@ questions:
 
   - id: ms-set04-round17-q24-tossup
     question:
-      text: "Which of the following is true about the function y = 6/5 x^3 + 4?"
+      text: "Which of the following is true about the function y = 6/5 x³ + 4?"
       latex: "Which of the following is true about the function $y = \\frac{6}{5}x^3 + 4$?"
     answer:
       text: "THE FUNCTION IS NEITHER ODD NOR EVEN"
