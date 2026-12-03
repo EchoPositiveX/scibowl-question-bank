@@ -3,7 +3,9 @@
 # batches 2 and 3: subscripts, 2026-12-02; batch 4: square roots, 2026-12-02;
 # batch 5: arrows and symbol codes, 2026-12-02;
 # batch 6: fractions and equation-editor numbers, 2026-12-03;
-# batch 7: transcribed powers, 2026-12-03).
+# batch 7: transcribed powers, 2026-12-03;
+# final scan: two Set 5 degree signs typed with a raised space after the "o", 2026-12-03, shown
+# next to the PDF in the pull request).
 # The text is exactly what the parser must keep producing. `flagged: true` means the question
 # also has math the text can't show yet (a root, fraction or symbol), so the site shows its image.
 questions:
@@ -1210,6 +1212,15 @@ questions:
     X: '|x + 2| > 4 (read as: the absolute value of the quantity x plus 2 is greater than 4)'
     Y: 9x – 7 < 3x + 14
     Z: x² – 4x + 3 < 0
+- id: ms-set05-round10-q12-bonus
+  pdf: ms/set05/Round10.pdf
+  question: Which of the following temperatures is the warmest?
+  answer: W) 31° CELSIUS
+  choices:
+    W: 31° Celsius
+    X: 74° Fahrenheit
+    Y: 84° Fahrenheit
+    Z: 303 Kelvin
 - id: ms-set05-round10-q17-tossup
   pdf: ms/set05/Round10.pdf
   question: In simplest radical form, what is the magnitude of the complex number 2 + 3i?
@@ -1240,6 +1251,10 @@ questions:
   question: The lengths of three sides of a triangle are represented by 2x − 5, 5x + 3, and 4x + 9. Providing your answer as an improper fraction in simplest form, if the perimeter is 50 units, what is
     the length of the shortest side?
   answer: 31/11
+- id: ms-set05-round11-q24-bonus
+  pdf: ms/set05/Round11.pdf
+  question: A projectile is fired from a gun at an angle of 45° with respect to the horizontal. Given that g is 10 meters per second squared, what is the magnitude and direction of the acceleration, in meters per second squared, of the projectile when it reaches its maximum height?
+  answer: 10 DOWNWARDS
 - id: ms-set05-round12-q05-bonus
   pdf: ms/set05/Round12.pdf
   question: An isosceles trapezoid has sides of length 9√2 , 9√2, 30 and y units. Given that the two interior base angles measure 45°, what are all possible values of y in units?

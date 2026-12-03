@@ -161,6 +161,12 @@ def test_normalize_chars_subscripts_and_degree_sign():
            _char("o", 31.6, 99, 8, bottom=105), _char("C", 36.4, 100, 12)]
     assert "".join(c["text"] for c in normalize_chars(deg)) == "100°C"
 
+    # Set 5 types the raised space after the "o" at the same small size ("31o Celsius").
+    deg_space = [_char("3", 10, 100, 12), _char("1", 17.2, 100, 12),
+                 _char("o", 24.4, 99, 8, bottom=105), _char(" ", 28.4, 99, 8, bottom=105),
+                 _char("C", 30.4, 100, 12)]
+    assert "".join(c["text"] for c in normalize_chars(deg_space)) == "31° C"
+
     # A raised "o" that is not after a digit is not a degree sign: it is a superscript like any
     # other raised letter (QB-51).
     plain = [_char("x", 10, 100, 12), _char("o", 17.2, 99, 8, bottom=105)]
