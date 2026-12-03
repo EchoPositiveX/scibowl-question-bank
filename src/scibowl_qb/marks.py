@@ -236,13 +236,151 @@ _SPACES = re.compile(r"\s+")
 def squash(text: str) -> str:
     return _SPACES.sub("", text)
 
+@dataclass
+class Radical:
+    """A square root sign drawn with lines (Sets 1 to 6): a tick, a long upstroke and a bar."""
+    x0: float  # left edge of the sign
+    x1: float  # right edge of the sign, where the radicand starts
+    top: float  # the bar
+    bottom: float
+    bar_x1: float  # right end of the bar
+    parts: list  # the line objects that draw it
 
-def find_drawn(page) -> list[Mark]:
+
+def _pts(o: dict) -> list[tuple[float, float]]:
+    if o.get("pts"):
+        return [(float(x), float(y)) for x, y in o["pts"]]
+    return [(o["x0"], o["top"]), (o["x1"], o["top"]), (o["x0"], o["bottom"]), (o["x1"], o["bottom"])]
+
+
+def find_radicals(page) -> list[Radical]:
+    """Root signs drawn as lines or curves (Sets 1 to 6): a tick and a stroke rising to the right,
+    then a bar along the top. The stroke's lowest point is left of where it meets the bar, which
+    tells a root apart from other drawn marks."""
+    pieces, flats = [], []
+    for o in list(page.lines) + list(page.curves) + list(page.rects):
+        w, h = o["x1"] - o["x0"], o["bottom"] - o["top"]
+        if h < 1.5 and w > 2:
+            flats.append(o)  # a bar
+        elif (o["object_type"] == "curve" or (w > 0.5 and h > 0.5)) and w < 60 and h < 40:
+            pieces.append(o)
+    clusters: list[list] = []
+    for o in sorted(pieces, key=lambda o: o["x0"]):
+        for c in clusters:
+            if (o["x0"] <= c[0]["x1"] + 3 and o["x1"] >= c[0]["x0"] - 3
+                    and o["top"] <= c[0]["bottom"] + 3 and o["bottom"] >= c[0]["top"] - 3):
+                c[0] = {"x0": min(c[0]["x0"], o["x0"]), "x1": max(c[0]["x1"], o["x1"]),
+                        "top": min(c[0]["top"], o["top"]), "bottom": max(c[0]["bottom"], o["bottom"])}
+                c.append(o)
+                break
+        else:
+            clusters.append([{k: o[k] for k in ("x0", "x1", "top", "bottom")}, o])
+    out = []
+    for box, *parts in clusters:
+        h = box["bottom"] - box["top"]
+        if not 6 <= h <= 30:
+            continue
+        pts = [pt for o in parts for pt in _pts(o)]
+        top_pts = [x for x, y in pts if y <= box["top"] + 1]
+        sign_x1 = min(top_pts)
+        low_x = max(pts, key=lambda pt: pt[1])[0]
+        if sign_x1 - box["x0"] < 3 or low_x >= sign_x1 - 0.5:
+            continue
+        bars = [f for f in flats if abs(f["top"] - box["top"]) <= 1.5 and sign_x1 - 2 <= f["x0"] <= sign_x1 + 2]
+        bar_x1 = max(top_pts + [f["x1"] for f in bars])
+        if bar_x1 - sign_x1 < 3:
+            continue
+        out.append(Radical(box["x0"], sign_x1, box["top"], box["bottom"], bar_x1, parts + bars))
+    return out
+
+
+_OPERATOR = re.compile(r"[\s+\-−–×÷/=]")
+
+
+def _needs_parens(body: str) -> bool:
+    """A radicand of more than one term needs parentheses, unless the PDF already prints them."""
+    if body.startswith("(") and body.endswith(")") and body.count("(") == 1:
+        return False
+    return bool(_OPERATOR.search(body)) or "(cid:" in body  # a symbol-font minus (Set 5)
+
+
+def radicand_chars(rad: Radical, chars: list[dict]) -> list[dict]:
+    """The printed characters under a radical's bar, left to right."""
+    return sorted((c for c in chars if c["text"].strip() and c["x0"] >= rad.x1 - 1.5 and c["x1"] <= rad.bar_x1 + 1.5
+                   and c["top"] >= rad.top - 2 and c["bottom"] <= rad.bottom + 3), key=lambda c: c["x0"])
+
+
+def radical_text(rad: Radical, chars: list[dict]) -> str | None:
+    """How a drawn root reads as text: √27, √5x, or √(x + 1) when the bar covers more than one
+    term, so the reader can tell where the root ends. None if nothing is printed under the bar."""
+    under = radicand_chars(rad, chars)
+    if not under:
+        return None
+    body = "".join(c["text"] for c in under)
+    index = root_index(rad, chars)
+    sign = _INDEXED[index["text"]] if index else "√"
+    return f"{sign}({body})" if _needs_parens(body) else f"{sign}{body}"
+
+
+_INDEXED = {"3": "∛", "4": "∜"}
+
+
+def root_index(rad: Radical, chars: list[dict]) -> dict | None:
+    """The small index printed in the crook of a drawn root, as the 3 of a cube root."""
+    return next((c for c in chars if c["text"] in _INDEXED and c["size"] < 9 and rad.x0 - 2 <= c["x0"] <= rad.x1
+                 and rad.top - 3 <= c["top"] <= (rad.top + rad.bottom) / 2), None)
+
+
+def radical_signs(page, radicals: list[Radical]) -> tuple[list[dict], list[dict]]:
+    """Characters to add to the page so its text shows each drawn root: a √ where the sign is
+    drawn (∛ or ∜ with its small index, which is then dropped), and parentheses around a radicand
+    of more than one term. Returns (added, dropped)."""
+    added, dropped = [], []
+    for rad in radicals:
+        under = radicand_chars(rad, page.chars)
+        if not under:
+            continue
+        index = root_index(rad, page.chars)
+        if index is not None:
+            dropped.append(index)
+        first, last = under[0], under[-1]
+        line = {k: first[k] for k in ("top", "bottom", "doctop", "upright", "size", "height") if k in first}
+        blanks = [c["x1"] for c in page.chars if not c["text"].strip() and abs(_center(c) - _center(first)) <= 4
+                  and rad.x0 - 6 <= c["x0"] and c["x1"] <= rad.x1 + 0.5]
+        x0 = min(max([rad.x0] + blanks), rad.x1 - 0.5)
+        before = sorted((c for c in page.chars if c["text"].strip() and abs(_center(c) - _center(first)) <= 4
+                         and x0 - 14 <= c["x1"] <= x0 + 0.5), key=lambda c: c["x0"])
+        prev2 = "".join(c["text"] for c in before[-2:])
+        coefficient = bool(before) and before[-1]["text"][-1:].isdigit() and x0 - before[-1]["x1"] < 8
+        # The sign reaches from a coefficient ("6√3", even where a blank is printed between) to its
+        # radicand ("√(−x + 5)", not "√( −x + 5)"); the blanks in between are dropped.
+        if coefficient:
+            x0 = before[-1]["x1"] + 0.05
+        x1 = first["x0"] - 0.05
+        dropped += [c for c in page.chars if not c["text"].strip() and abs(_center(c) - _center(first)) <= 4
+                    and c["x0"] >= min(x0, rad.x1) - 0.5 and c["x1"] <= first["x0"] + 0.5]
+        sign = dict(first, **line, text=_INDEXED[index["text"]] if index else "√", x0=x0, x1=x1, width=x1 - x0,
+                    fontname="Radical")
+        added.append(sign)
+        # Keep a word or a choice letter apart from the root ("Evaluate √…", "Z) √42"); a coefficient
+        # stays attached ("2√7", "5x√x").
+        if len(prev2) == 2 and (prev2.isalpha() or (prev2[1] == ")" and prev2[0] in "WXYZ")):
+            added.append(dict(first, **line, text=" ", x0=x0 - 0.2, x1=x0 - 0.1, width=0.1, fontname="Radical"))
+        if _needs_parens("".join(c["text"] for c in under)):
+            added.append(dict(first, **line, text="(", x0=x1 + 0.01, x1=x1 + 0.02, width=0.01, fontname="Radical"))
+            added.append(dict(last, **line, text=")", x0=last["x1"] + 0.1, x1=last["x1"] + 0.2, width=0.1, fontname="Radical"))
+    return added, dropped
+
+
+def find_drawn(page, skip: list | None = None) -> list[Mark]:
     """Math drawn as vector graphics instead of text: a cluster of slanted lines or curves,
     such as a square root sign drawn as a tick and a bar. Straight horizontal or vertical
     rules (underlines, fraction bars, table borders) are left out."""
+    skip_ids = {id(o) for o in skip or []}
     objs = []
     for o in list(page.lines) + list(page.curves):
+        if id(o) in skip_ids:
+            continue
         w, h = o["x1"] - o["x0"], o["bottom"] - o["top"]
         slanted = o["object_type"] == "curve" or (w > 0.5 and h > 0.5)
         if slanted and w < 200 and h < 60:
