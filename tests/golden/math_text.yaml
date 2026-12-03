@@ -259,6 +259,10 @@ questions:
     X: '5.5'
     Y: '6.8'
     Z: '7.1'
+- id: ms-set01-m-round14-q11-bonus
+  pdf: ms/set01/m_round14.pdf
+  question: 'Find the product of √(5x²) times √(5x) , giving your answer in its simplest radical form for all positive values of x:'
+  answer: 5x√x
 - id: ms-set01-m-round14-q11-tossup
   pdf: ms/set01/m_round14.pdf
   question: 'Express the following radical in simplified form for all positive values of x and y: √(36x⁴ y⁶)'
@@ -562,7 +566,6 @@ questions:
   pdf: ms/set03/Round-10C-MS.pdf
   question: What are the exact lengths, in centimeters, of the shorter and longer legs, respectively, of a 30-60-90 degree right triangle if the length of the hypotenuse is 12 centimeters?
   answer: SHORTER LEG = 6; LONGER LEG = 6√3
-  flagged: true
 - id: ms-set03-round-10c-ms-q24-tossup
   pdf: ms/set03/Round-10C-MS.pdf
   question: If solid dry ice is placed in a sealed sandwich bag at room temperature, the bag quickly expands because of the release of what gas?
@@ -639,6 +642,18 @@ questions:
     X: combustion
     Y: single replacement
     Z: double replacement
+- id: ms-set03-round-13c-ms-q15-bonus
+  pdf: ms/set03/Round-13C-MS.pdf
+  question: 'Find the distance between and give the coordinates of the midpoint between the following points: (12, 8) and (18, 8)'
+  answer: 'DISTANCE = 6; MIDPOINT = (15, 8)
+
+    (Solution: d = √((x x )2 +(y y )2) ; √((18−12)² +(8−8)²) = 6);
+
+    − −
+
+    2 1 2 1
+
+    midpoint x = (x₁ + x₂)/2 = (12 + 18)/2 = 15 ; midpoint y = (y₁ + y₂)/2 = (8 + 8)/2 = 8)'
 - id: ms-set03-round-13c-ms-q15-tossup
   pdf: ms/set03/Round-13C-MS.pdf
   question: 'Which of the following equations has a graph that is a circle:'
@@ -656,6 +671,10 @@ questions:
   pdf: ms/set03/Round-13C-MS.pdf
   question: 'Simplify the following expression if x represents a negative quantity: −(16x⁴)^(1/4)'
   answer: 2x
+- id: ms-set03-round-13c-ms-q25-tossup
+  pdf: ms/set03/Round-13C-MS.pdf
+  question: 'Evaluate the following radical expression: –√√16 (read as: the negative square root of the square root of 16)'
+  answer: –2
 - id: ms-set03-round-14c-ms-q03-bonus
   pdf: ms/set03/Round-14C-MS.pdf
   question: When sulfur dioxide combines with atmospheric water, what acid is ultimately produced that has greatly contributed to the formation of acid rain?
@@ -840,9 +859,8 @@ questions:
   answer: 'CARBON DIOXIDE (ACCEPT: CO₂)'
 - id: ms-set03-round-6c-ms-q04-tossup
   pdf: ms/set03/Round-6C-MS.pdf
-  question: 'Evaluate the following radical: – √160,000'
+  question: 'Evaluate the following radical: –√160,000'
   answer: –400
-  flagged: true
 - id: ms-set03-round-6c-ms-q19-bonus
   pdf: ms/set03/Round-6C-MS.pdf
   question: Rounded to the nearest meter, if side A of a right triangle measures 6 meters and side B measures 9 meters, what is the length of the hypotenuse?
@@ -1512,6 +1530,10 @@ questions:
   pdf: ms/set06/Round1.pdf
   question: If ab = 12, a + b = 8, and a is greater than b, what is the value of a – b?
   answer: '4'
+- id: ms-set06-round1-q16-bonus
+  pdf: ms/set06/Round1.pdf
+  question: What is the greatest integer less than or equal to √888?
+  answer: '29'
 - id: ms-set06-round1-q21-tossup
   pdf: ms/set06/Round1.pdf
   question: Which of the following is an example of a compound?
@@ -1718,6 +1740,10 @@ questions:
   pdf: ms/set06/Round14.pdf
   question: 'Classify the following conic section and provide its equation in vertex form: -x² + 10x + y - 21 = 0.'
   answer: PARABOLA; y = (x – 5)² – 4
+- id: ms-set06-round14-q22-tossup
+  pdf: ms/set06/Round14.pdf
+  question: What is √1,600 divided by √0.04?
+  answer: '200'
 - id: ms-set06-round15-q05-tossup
   pdf: ms/set06/Round15.pdf
   question: What is the numerical value of 85² [85 squared]?
@@ -1881,6 +1907,15 @@ questions:
     X: An object at rest cannot possess an amount of energy due to its mass
     Y: All objects have energy of being, or rest mass energy
     Z: Small relativistic objects all propagate at the speed of light
+- id: ms-set06-round3-q19-bonus
+  pdf: ms/set06/Round3.pdf
+  question: Between which of the following two whole numbers does ∛515 [the cube root of 515] fall?
+  answer: Z) 8 AND 9
+  choices:
+    W: 5 and 6
+    X: 6 and 7
+    Y: 7 and 8
+    Z: 8 and 9
 - id: ms-set06-round3-q19-tossup
   pdf: ms/set06/Round3.pdf
   question: Evaluate 12𝑦/(5𝑥) [the fraction with numerator 12 y and denominator 5 x] when y = 2 and x = 0.
@@ -1903,11 +1938,10 @@ questions:
   question: Which of the following represents a synthesis reaction?
   answer: Z) N₂ + 3H₂ 2NH₃
   choices:
-    W: Zn + HCl [yields] ZnCl₂ + H₂
-    X: AgNO₃ + HCl AgCl + HNO₃
-    Y: 2KClO₃ 2KCl + 3O₂
-    Z: N₂ + 3H₂ 2NH₃
-  flagged: true
+    W: Zn + HCl → [yields] ZnCl₂ + H₂
+    X: AgNO₃ + HCl → AgCl + HNO₃
+    Y: 2KClO₃ → 2KCl + 3O₂
+    Z: N₂ + 3H₂ → 2NH₃
 - id: ms-set06-round4-q12-bonus
   pdf: ms/set06/Round4.pdf
   question: What is the height in centimeters of a trapezoid for which the two bases measure 13 centimeters and 27 centimeters, and its area is equal to 400 square centimeters?
@@ -1965,6 +1999,10 @@ questions:
   pdf: ms/set06/Round5.pdf
   question: If 8 is 20% of a given number, what is 10% of the number?
   answer: '4'
+- id: ms-set06-round6-q04-bonus
+  pdf: ms/set06/Round6.pdf
+  question: 'Solve: -x^(3/2) = -27 [negative x to the power of three halves equals negative 27].'
+  answer: '9'
 - id: ms-set06-round6-q10-bonus
   pdf: ms/set06/Round6.pdf
   question: Vince mixed together 9 gallons of Brand A fruit drink and 6 gallons of Brand B fruit drink, which contains 5% juice. What is the percent of fruit juice in Brand A if the mixture contained 11%
@@ -1988,6 +2026,21 @@ questions:
   pdf: ms/set06/Round6.pdf
   question: Providing your answer in terms of pi, what is the volume in cubic meters of a sphere that has a radius of 1 meter?
   answer: 4/3π
+- id: ms-set06-round7-q01-bonus
+  pdf: ms/set06/Round7.pdf
+  question: 'What is the inverse of the 2 by 2 matrix: [1 −5; 2 −11] [the first row is 1, negative 5 and second row is 2, negative 11]?'
+  answer: '� �
+
+    2 −1'
+- id: ms-set06-round7-q02-tossup
+  pdf: ms/set06/Round7.pdf
+  question: Which of the following equations represents Dalton’s law?
+  answer: Y) PT = PA + PB + PC…
+  choices:
+    W: PV = nRT
+    X: P₁V₁ = P₂V₂
+    Y: P_T = P_A + P_B + P_C…
+    Z: V₁/n₁ = V₂/n₂ [V 1 over n 1 equals V 2 over n 2]
 - id: ms-set06-round7-q11-bonus
   pdf: ms/set06/Round7.pdf
   question: For what value of c does the line -4x + cy = 2 pass through the point with coordinates (2, -3)?
@@ -2017,6 +2070,14 @@ questions:
   pdf: ms/set06/Round8.pdf
   question: Evaluate f(x) = -x³ + 6x + 7 [f of x equals negative x cubed plus 6 x plus 7] at x = 6.
   answer: '-173'
+- id: ms-set06-round8-q20-tossup
+  pdf: ms/set06/Round8.pdf
+  question: Simplify 1,000,000^(1/6) [one million to the power of one sixth].
+  answer: '10'
+- id: ms-set06-round8-q21-bonus
+  pdf: ms/set06/Round8.pdf
+  question: Given the equation H₂ + Cl₂ → [yields] 2HCl + heat, if the reaction were performed with fluorine instead of chlorine, how many moles of H₂ would be required to yield two moles of HF?
+  answer: ONE
 - id: ms-set06-round8-q24-tossup
   pdf: ms/set06/Round8.pdf
   question: What is the x intercept of the line -3x + y = 3?
@@ -2071,6 +2132,15 @@ questions:
   pdf: ms/set07/MS_Round-10.pdf
   question: If the area of a sector of a circle with a central angle of 60º is 24π, what is the radius of the circle?
   answer: '12'
+- id: ms-set07-ms-round-10-q05-tossup
+  pdf: ms/set07/MS_Round-10.pdf
+  question: Given the equation 𝑥² = √𝑥, which of the following conclusions is true?
+  answer: X) THE EQUATION IS TRUE WHEN x = 0
+  choices:
+    W: The equation is true for all real x
+    X: The equation is true when x = 0
+    Y: The equation is true when x is negative
+    Z: The equation is true for no real x
 - id: ms-set07-ms-round-10-q12-bonus
   pdf: ms/set07/MS_Round-10.pdf
   question: In degrees, what is the supplement of the complement of x + 20°?
@@ -2175,6 +2245,10 @@ questions:
   answer: 'CHLORAMINE (ACCEPT: NH₂Cl or MONOCHLORAMINE; DO NOT ACCEPT:
 
     CHLORINE)'
+- id: ms-set07-ms-round-14-q03-bonus
+  pdf: ms/set07/MS_Round-14.pdf
+  question: The volume of a cube is 16√2. What is its surface area?
+  answer: '48'
 - id: ms-set07-ms-round-14-q03-tossup
   pdf: ms/set07/MS_Round-14.pdf
   question: If a student takes a test consisting of 20 true-false questions and randomly guesses at all of the answers, which of the following is equal to the probability that all 20 guesses will be correct?
@@ -2206,6 +2280,14 @@ questions:
   question: In a milliliter of seawater one might expect to find 10⁴ members of the SAR11 clade of marine bacteria. Expressing your answer in scientific notation, how many SAR11 bacteria would one expect
     to find in a cubic meter of this seawater?
   answer: 1 X 10¹⁰
+- id: ms-set07-ms-round-15-q05-bonus
+  pdf: ms/set07/MS_Round-15.pdf
+  question: If A is a point on the line with equation y = x – 1, and if A is located 2√2 units from the point (4, -1), what are the coordinates of A?
+  answer: (2, 1)
+- id: ms-set07-ms-round-15-q08-bonus
+  pdf: ms/set07/MS_Round-15.pdf
+  question: A long circular wire of some resistivity rho in ohms per meter has a resistance of 10 ohms. If the radius of the wire were multiplied by a factor of √2, what would be the new resistance in ohms?
+  answer: '5'
 - id: ms-set07-ms-round-15-q08-tossup
   pdf: ms/set07/MS_Round-15.pdf
   question: Coulombic repulsion is about how many times as strong as Newtonian gravitational attraction?
@@ -2278,6 +2360,11 @@ questions:
   pdf: ms/set07/MS_Round-4.pdf
   question: 'Simplify the following, if y is not equal to 1: y/(y - 1) – 1/(y - 1) [y over open parenthesis y minus 1 close parenthesis minus 1 over the quantity y minus 1].'
   answer: '1'
+- id: ms-set07-ms-round-4-q16-bonus
+  pdf: ms/set07/MS_Round-4.pdf
+  question: 'Express the following in scientific notation: (6 × 10⁷)(6 × 10¹¹)/(3 × 10⁸) [the fraction with numerator 6 times 10 to the 7th times 6 times 10 to the 11th and denominator 3 times 10 to the
+    8th]?'
+  answer: 1.2 x 10¹¹
 - id: ms-set07-ms-round-4-q16-tossup
   pdf: ms/set07/MS_Round-4.pdf
   question: Subtract -97 + a from 3 + a.
@@ -2408,6 +2495,10 @@ questions:
     X: '70'
     Y: '100'
     Z: '8000'
+- id: ms-set07-ms-round-8-q09-bonus
+  pdf: ms/set07/MS_Round-8.pdf
+  question: 'Factor completely over the integers: x³ + 3x² – 4x – 12.'
+  answer: (x - 2)(x + 2)( x + 3)
 - id: ms-set07-ms-round-8-q10-bonus
   pdf: ms/set07/MS_Round-8.pdf
   question: 'To be able to quantify the energy produced by a solar collector, the following formula is utilized: Q = (m)(Cₚ)(Tᵣ - Tₛ) [Q equals m times C sub p times the quantity T sub r minus T sub s],
@@ -2415,6 +2506,15 @@ questions:
     Using 3000 operating hours in a year, compute the yearly heat rate production in kilojoules of a solar collector if m = 2 kilograms per hour, Cₚ = 4 kilojoules over kilograms Kelvin, Tᵣ = 425 Kelvin,
     and Tₛ = 375 Kelvin.'
   answer: 1,200,000
+- id: ms-set07-ms-round-8-q16-bonus
+  pdf: ms/set07/MS_Round-8.pdf
+  question: If the operation “star” is defined by 𝑎∗𝑏 = 𝑎ᵇ − 𝑏ᵃ [a star b equals a to the b minus b to the a], which of the following is the largest?
+  answer: Y) 3*4
+  choices:
+    W: 2*5 [2 star 5]
+    X: 3*2 [3 star 2]
+    Y: 3*4 [3 star 4]
+    Z: 4*3 [4 star 3]
 - id: ms-set07-ms-round-8-q21-bonus
   pdf: ms/set07/MS_Round-8.pdf
   question: What is the geometric mean of 8 and 4?
@@ -2716,6 +2816,15 @@ questions:
     X: (2√2)/(x+2) [the fraction with numerator 2 times the square root of 2 and denominator x plus 2]
     Y: (2-x)/(2√2) [the fraction with numerator 2 minus x and denominator 2 times the square root of 2]
     Z: (x-2)/(2√2) [the fraction with numerator x minus 2 and denominator 2 times the square root of 2]
+- id: ms-set08-round-9-a-q21-tossup
+  pdf: ms/set08/Round-9-A.pdf
+  question: 'For real values of n and k, which of the following expressions is equal to: 5ⁿ * 5ᵏ [5 raised to the power of n times 5 raised to the power of k]?'
+  answer: W) 5ⁿ⁺ᵏ
+  choices:
+    W: 5ⁿ⁺ᵏ [5 raised to the power of the quantity n plus k]
+    X: 5ⁿᵏ [5 raised to the power of the quantity n times k]
+    Y: 5ⁿ⁻ᵏ [5 raised to the power of the quantity n minus k]
+    Z: 5^(n/k) [5 raised to the power of the quantity n over k]
 - id: ms-set09-regionalms-10a-q06-bonus
   pdf: ms/set09/RegionalMS_10A.pdf
   question: What is the common name of the chemical NH₃?
@@ -2862,6 +2971,10 @@ questions:
   pdf: ms/set09/RegionalMS_9A.pdf
   question: 'Simplify the following expression: open parenthesis 2x² close parenthesis squared.'
   answer: 4x⁴
+- id: ms-set09-regionalms-9a-q06-tossup
+  pdf: ms/set09/RegionalMS_9A.pdf
+  question: 'Identify all of the following three numbers that are rational: 1) 6/9; 2) (√8) divided by (√2); 3) (√81) divided by 5'
+  answer: ALL OF THEM
 - id: ms-set09-regionalms-9a-q16-bonus
   pdf: ms/set09/RegionalMS_9A.pdf
   question: Given that f = -1, g = 7, and h = -10, what is h² + fgh?
@@ -3480,7 +3593,6 @@ questions:
   question: Most megacities are surrounded by a brown haze. Researchers working with the Pacific Northwest National Laboratory investigated chemicals found in pollution that could be causing the brown haze.
     What chemicals found in most pollution caused by cars is responsible for the brown haze?
   answer: 'NITROGEN OXIDES (ACCEPT: NOX, NO and NO₂)'
-  flagged: true
 - id: ms-set12-msround-5-q19-tossup
   pdf: ms/set12/MSRound-5.pdf
   question: What is the molecular formula of carbon tetrachloride?
@@ -3810,14 +3922,13 @@ questions:
   answer: 'CARBONIC (ACCEPT: H₂CO₃).'
 - id: ms-set13-rr2-for-web-q23-tossup
   pdf: ms/set13/rr2_for_web.pdf
-  question: 'Simplify: ( )−10 10¹⁰ (Read as: parentheses ten to the tenth power close parentheses to the negative tenth power) 20'
+  question: 'Simplify: (10¹⁰)⁻¹⁰ (Read as: parentheses ten to the tenth power close parentheses to the negative tenth power)'
   answer: Y) 10⁻100
   choices:
-    W: 10 2
-    X: '10'
-    Y: 10⁻100
+    W: 10²⁰
+    X: 10²
+    Y: 10⁻¹⁰⁰
     Z: 10 billion
-  flagged: true
 - id: ms-set13-rr5-for-web-q18-bonus
   pdf: ms/set13/rr5_for_web.pdf
   question: 'Factor the following polynomial: x³ −9x'
