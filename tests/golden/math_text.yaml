@@ -945,6 +945,12 @@ questions:
   pdf: ms/set04/Round10.pdf
   question: What is the chemical name for the compound Cd(MnO₄)₂?
   answer: CADMIUM PERMANGANATE
+- id: ms-set04-round11-q04-bonus
+  pdf: ms/set04/Round11.pdf
+  question: 'Express the following in simplest exponential form: (6⁴) (3 +2)³ (6³) (read as: 6 to the fourth times the quantity 3 plus 2 cubed times 6 cubed).'
+  answer: '(6⁷) (5³)
+
+    ALSO ACCEPT: (2⁷)(3⁷)(5³)'
 - id: ms-set04-round11-q04-tossup
   pdf: ms/set04/Round11.pdf
   question: 'Expressing your answer in exponential form, simplify: (8⁵)(8⁵) (read as: 8 to the fifth times 8 to the fifth).'
@@ -955,10 +961,22 @@ questions:
   answer: 'O₂ AND O₃ (ACCEPT: DIATOMIC OXYGEN OR DIOXYGEN AND OZONE)'
 - id: ms-set04-round11-q25-bonus
   pdf: ms/set04/Round11.pdf
-  question: 'Expressing your answer in terms of pi, simplify 4x³ - 6(x² + 2) - 3 + 3x(x²) + 6 - 8 (read as: 4 x cubed minus 6, open parenthesis, x squared plus 2, close parenthesis, minus 3 pi plus 3x times
-    x squared plus 6 pi minus 8).'
+  question: 'Expressing your answer in terms of pi, simplify 4x³ - 6(x² + 2) - 3π + 3x(x²) + 6π - 8 (read as: 4 x cubed minus 6, open parenthesis, x squared plus 2, close parenthesis, minus 3 pi plus 3x
+    times x squared plus 6 pi minus 8).'
   answer: '7x³ - 6x² - 20 + 3 (ACCEPT: OTHER ORDERS OF TERMS)'
-  flagged: true
+- id: ms-set04-round12-q20-tossup
+  pdf: ms/set04/Round12.pdf
+  question: Which of the following equalities is NOT true, when a and b are nonzero, nonequal integers?
+  answer: Y) a – b = b – a
+  choices:
+    W: a × b = b × a
+    X: a + b = b + a
+    Y: a – b = b – a
+    Z: 'a/b = 1/b • a (read as: a over b equals 1 over b times a)'
+- id: ms-set04-round13-q05-bonus
+  pdf: ms/set04/Round13.pdf
+  question: What is the equation, in slope intercept form, of the line perpendicular to the line y = 3x + 4, that passes through the point (-5, 7)?
+  answer: 'y = x + (ACCEPT: y = x + 5 )'
 - id: ms-set04-round13-q08-tossup
   pdf: ms/set04/Round13.pdf
   question: Simplify y² y⁻³ (read as y squared times y to the power of negative 3).
@@ -985,7 +1003,10 @@ questions:
   pdf: ms/set04/Round13.pdf
   question: 'Solve for x in simplest form: x² = 50.'
   answer: 5 , -5
-  flagged: true
+- id: ms-set04-round13-q18-tossup
+  pdf: ms/set04/Round13.pdf
+  question: What is the largest integer smaller than √150?
+  answer: '12'
 - id: ms-set04-round14-q03-bonus
   pdf: ms/set04/Round14.pdf
   question: A triangle has an area of 9y² - 9y -10. The base of the triangle is 3y - 5. In terms of y, what is the height of the triangle?
@@ -1051,6 +1072,10 @@ questions:
   question: 'What is one equation in slope intercept form of an asymptote of the hyperbola (x − 3)²/25 − (y + 1)²/49 = 1 read as: the quantity x minus 3 squared over 25 minus the quantity y plus 1 squared
     over 49 equals 1)?'
   answer: y = OR y =
+- id: ms-set04-round16-q24-tossup
+  pdf: ms/set04/Round16.pdf
+  question: 'What is the center of the hyperbola (x - 3)²/25 - (y + 1)²/49 = 1 (read as: the quantity x minus 3 squared over 25 minus the quantity y plus 1 squared over 49 equals 1)?'
+  answer: (3, -1)
 - id: ms-set04-round17-q13-bonus
   pdf: ms/set04/Round17.pdf
   question: 'Assuming all functions are defined, and expressing your answer in simplest form, evaluate (n² + 7n – 8)/(n – 1) x (n² – 4)/(n² + 6n – 16) Read as: open parenthesis n squared plus 7n minus 8
@@ -1069,6 +1094,14 @@ questions:
   pdf: ms/set04/Round2.pdf
   question: 'Simplify 8 x 23 + 8 x 7 + 8 x 5 (read as: 8 times 23 plus 8 times 7 plus 8 times 5). Express the answer as a natural number.'
   answer: '280'
+- id: ms-set04-round2-q16-bonus
+  pdf: ms/set04/Round2.pdf
+  question: What is the multiplicative inverse, in simplest form, of 43 times 25?
+  answer: '(read as: one, one thousand seventy-five ten thousandths, or 1 over 1075)'
+- id: ms-set04-round2-q16-tossup
+  pdf: ms/set04/Round2.pdf
+  question: 'Simplify: 3f + 7 - 2f - 3.'
+  answer: f + 4
 - id: ms-set04-round3-q15-tossup
   pdf: ms/set04/Round3.pdf
   question: In the Pythagorean theorem, a² + b² = c². If all side lengths are smaller than 1 unit long, which of the following is largest?
@@ -1082,6 +1115,15 @@ questions:
   pdf: ms/set04/Round5.pdf
   question: What is the surface area of a sphere with radius r?
   answer: '4 π r² (read as: 4 pi r squared)'
+- id: ms-set04-round6-q02-tossup
+  pdf: ms/set04/Round6.pdf
+  question: 'Express in decimal form: 0.99 - 3/4 (read as: 99 hun-DREDTHS minus three fourths).'
+  answer: W) 0.24
+  choices:
+    W: '0.24'
+    X: '0.75'
+    Y: '0.9825'
+    Z: '0.9975'
 - id: ms-set04-round6-q06-tossup
   pdf: ms/set04/Round6.pdf
   question: What does pH measure?
@@ -1092,14 +1134,30 @@ questions:
   pdf: ms/set04/Round6.pdf
   question: What ion is known as the stable identity of the proton?
   answer: 'HYDROGEN ION (ACCEPT: H⁺)'
+- id: ms-set04-round7-q20-tossup
+  pdf: ms/set04/Round7.pdf
+  question: 'Simplify 1/3 ÷ 1/6 (read as: one third divided by one sixth)'
+  answer: '2'
 - id: ms-set04-round8-q01-bonus
   pdf: ms/set04/Round8.pdf
   question: If you drop a tennis ball from the first⁻story window of a building, it has less and less of which form of energy as it falls?
   answer: 'GRAVITATIONAL POTENTIAL ENERGY (ACCEPT: POTENTIAL ENERGY)'
+- id: ms-set04-round8-q05-bonus
+  pdf: ms/set04/Round8.pdf
+  question: What is 909,888,000,000 written in scientific notation with three significant digits?
+  answer: '9.10'
+- id: ms-set04-round8-q05-tossup
+  pdf: ms/set04/Round8.pdf
+  question: The Sun is approximately 93 million miles from the Earth. What is this distance written in scientific notation?
+  answer: 9.3 x
 - id: ms-set04-round8-q10-bonus
   pdf: ms/set04/Round8.pdf
   question: What ion has 17 protons and 18 electrons?
   answer: 'CHLORIDE (ACCEPT: CL⁻)'
+- id: ms-set04-round8-q11-bonus
+  pdf: ms/set04/Round8.pdf
+  question: What is the shape of x²/3 + y²/5 = 1?
+  answer: ELLIPSE
 - id: ms-set04-round9-q06-bonus
   pdf: ms/set04/Round9.pdf
   question: 'Evaluate: |(-7)(-5)| - 2 (read as: the absolute value of the product of negative 7 and negative 5 minus 2).'
@@ -1108,6 +1166,19 @@ questions:
   pdf: ms/set04/Round9.pdf
   question: 'Evaluate: 3 - |6 - 15| (read as: 3 minus the absolute value of the quantity 6 minus 15).'
   answer: '-6'
+- id: ms-set05-round1-q21-bonus
+  pdf: ms/set05/Round1.pdf
+  question: 'Which of the following points lies on the curve with equation y = 2x³ − |5x | + 3 (read as: y equals 2 x cubed minus the absolute value of 5 x plus 3?'
+  answer: Z) (-2, -23)
+  choices:
+    W: (-2, 29)
+    X: (-2, 1)
+    Y: (-2, 9)
+    Z: (-2, -23)
+- id: ms-set05-round1-q21-tossup
+  pdf: ms/set05/Round1.pdf
+  question: 'Identify the real zeros of the function f(x) = √(x² − 4) (read as: f of x equals the square root of the quantity x squared minus 4).'
+  answer: -2 AND 2
 - id: ms-set05-round10-q02-bonus
   pdf: ms/set05/Round10.pdf
   question: What is the noble gas electron configuration for gold?
@@ -1146,6 +1217,11 @@ questions:
   pdf: ms/set05/Round11.pdf
   question: Providing your answer in scientific notation with two significant digits, a coulomb of charge is equal to the electrical charge of how many electrons?
   answer: 6.2 x 10¹⁸
+- id: ms-set05-round11-q21-bonus
+  pdf: ms/set05/Round11.pdf
+  question: The lengths of three sides of a triangle are represented by 2x − 5, 5x + 3, and 4x + 9. Providing your answer as an improper fraction in simplest form, if the perimeter is 50 units, what is
+    the length of the shortest side?
+  answer: 31/11
 - id: ms-set05-round12-q05-bonus
   pdf: ms/set05/Round12.pdf
   question: An isosceles trapezoid has sides of length 9√2 , 9√2, 30 and y units. Given that the two interior base angles measure 45°, what are all possible values of y in units?
@@ -1157,14 +1233,13 @@ questions:
   answer: '3'
 - id: ms-set05-round12-q22-tossup
   pdf: ms/set05/Round12.pdf
-  question: The equation x² (cid:0) 3y²+ 2x (cid:0)(cid:0)4y (cid:0) 8 = 0 graphs as which of the following conic sections?
+  question: The equation x² − 3y²+ 2x − 4y − 8 = 0 graphs as which of the following conic sections?
   answer: W) HYPERBOLA
   choices:
     W: Hyperbola
     X: Ellipse
     Y: Parabola
     Z: Circle
-  flagged: true
 - id: ms-set05-round13-q03-tossup
   pdf: ms/set05/Round13.pdf
   question: About how fast, in meters per second, does a released neutron travel in a fission reaction?
@@ -1182,6 +1257,10 @@ questions:
   pdf: ms/set05/Round13.pdf
   question: What is the molecular formula for amazonite?
   answer: KAlSi₂O₂
+- id: ms-set05-round13-q20-bonus
+  pdf: ms/set05/Round13.pdf
+  question: 'Factor completely: x⁵ + y⁵.'
+  answer: x + y (x⁴(cid:0) x³y + x²y² (cid:0) xy³ + y⁴)
 - id: ms-set05-round14-q02-bonus
   pdf: ms/set05/Round14.pdf
   question: 'Solve the inequality 3³ˣ⁻² > 1 (read as: 3 to the power of the quantity 3x minus 2 is greater than 1).'
@@ -1219,6 +1298,10 @@ questions:
     X: 3CuS(s) + 8HNO₃(aq) → 3CuSO₄(aq) + 8NO(g) + 4H₂O(l)
     Y: Fe(s) + CuSO₄(aq) → FeSO₄(aq) + Cu(s)
     Z: Cu(s) + HNO₃(aq) → Cu(NO₃)₂(aq) + NO₂(g)
+- id: ms-set05-round14-q16-bonus
+  pdf: ms/set05/Round14.pdf
+  question: 'Consider the system of two equations: 3x − 4y = 23 and 2x − 5y = 20. What is the value of x + y?'
+  answer: '3'
 - id: ms-set05-round14-q16-tossup
   pdf: ms/set05/Round14.pdf
   question: What is the degree of the polynomial 6x²y + 3yx⁴ – 2x?
@@ -1291,6 +1374,15 @@ questions:
   pdf: ms/set05/Round16.pdf
   question: Using the noble gas abbreviation, what is the electron configuration of the S²⁻ ion?
   answer: '[Ne]3s²3p⁶'
+- id: ms-set05-round16-q06-tossup
+  pdf: ms/set05/Round16.pdf
+  question: For what real values of x is the function √(x² − 6x − 40) defined?
+  answer: Z) ALL x THAT DO NOT LIE IN THE OPEN INTERVAL -4 TO 10
+  choices:
+    W: -10 < x < 4
+    X: -4 < x < 10
+    Y: All x that do not lie in the closed interval from -10 to 4
+    Z: All x that do not lie in the open interval -4 to 10
 - id: ms-set05-round16-q12-bonus
   pdf: ms/set05/Round16.pdf
   question: 'Given f(x) = √x, express a single function g(x) that results from the transformations on f(x) in the following order: a horizontal shift of 5 units to the left, a vertical stretch by a factor
@@ -1331,6 +1423,10 @@ questions:
   answer: '2K(s) + 2H₂O(l) → 2KOH(aq) + H₂(g)
 
     (NOTE: S = SOLID; L = LIQUID; AQ = AQUEOUS; G = GAS)'
+- id: ms-set05-round3-q18-bonus
+  pdf: ms/set05/Round3.pdf
+  question: What are the coordinates of the point of intersection of the graphs of the two lines y = 3x − 5 and y = 5x + 9?
+  answer: (-7, -26)
 - id: ms-set05-round4-q11-bonus
   pdf: ms/set05/Round4.pdf
   question: 'Simplify the following expression completely if the denominator ≠ 0: (x³ + 2x² y + xy²)/(x² + yx) (read as: open parenthesis x cubed plus 2 x squared y plus x y squared close parenthesis over
@@ -1396,6 +1492,14 @@ questions:
   pdf: ms/set05/Round9.pdf
   question: 'How many x-intercepts are there in the parabola with the equation: y = 7x² + 4x + 12?'
   answer: '0'
+- id: ms-set05-round9-q10-bonus
+  pdf: ms/set05/Round9.pdf
+  question: The graph of the equation y = 3x² − 2x + 4 is translated 3 units to the left and 4 units up. What is the equation of the new graph in standard polynomial form?
+  answer: y = 3x² + 16x + 29
+- id: ms-set05-round9-q16-tossup
+  pdf: ms/set05/Round9.pdf
+  question: 'Simplify 12 + (√25 − √16)² (read as: 12 plus open parenthesis the square root of 25 minus the square root of 16 close parenthesis squared).'
+  answer: '13'
 - id: ms-set06-round1-q02-bonus
   pdf: ms/set06/Round1.pdf
   question: The perimeter of a rectangle is equal to 280 meters. The ratio of its length to its width is 5:2. What is the area of the rectangle in square meters?
@@ -2371,6 +2475,10 @@ questions:
     X: sinθ₁ = sin θ₂ [sine of theta sub 1 equals sine of theta sub 2]
     Y: sinθ₁ = cos θ₂ [sine of theta sub 1 equals cosine of theta sub 2]
     Z: cosθ₁ = cos θ₂ [cosine of theta sub 1 equals cosine of theta sub 2]
+- id: ms-set08-round-11-a-q07-bonus
+  pdf: ms/set08/Round-11-A.pdf
+  question: 'Evaluate the expression: √(617 + √(48 + √256)) [the square root of open parenthesis 617 plus the square root of open parenthesis 48 plus the square root of 256 close parenthesis close parenthesis]'
+  answer: '25'
 - id: ms-set08-round-12-a-q06-tossup
   pdf: ms/set08/Round-12-A.pdf
   question: If (x²)³ [the quantity x squared cubed] = 64, what is the value of x?
