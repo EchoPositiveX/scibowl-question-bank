@@ -1,6 +1,6 @@
 # Questions whose printed math a batch of the QB-45 to QB-51 fix changed, checked by John
 # against their PDF images on the review page (batch 1: exponents, 2026-12-02;
-# batches 2 and 3: subscripts, 2026-12-02).
+# batches 2 and 3: subscripts, 2026-12-02; batch 4: square roots, 2026-12-02).
 # The text is exactly what the parser must keep producing. `flagged: true` means the question
 # also has math the text can't show yet (a root, fraction or symbol), so the site shows its image.
 questions:
@@ -158,6 +158,10 @@ questions:
   pdf: ms/set01/m_round10.pdf
   question: Find the product of (x³ʸ) (x²ʸ)
   answer: x⁵ʸ
+- id: ms-set01-m-round11-q14-tossup
+  pdf: ms/set01/m_round11.pdf
+  question: 'Subtract 2√7 from 5√7 , giving your answer in its simplest radical form:'
+  answer: 3√7
 - id: ms-set01-m-round11-q17-tossup
   pdf: ms/set01/m_round11.pdf
   question: Giving the proper charges, what are the chemical formulas for the major ions present in a aqueous solution of sodium hydroxide, or NaOH?
@@ -201,6 +205,10 @@ questions:
   pdf: ms/set01/m_round12.pdf
   question: 'Provide the prime factors over the integers for the following expression: 25x⁴ – 16y²'
   answer: (5x² + 4y)(5x² – 4y)
+- id: ms-set01-m-round13-q07-tossup
+  pdf: ms/set01/m_round13.pdf
+  question: 'Express the following square root in its simplest radical form: √27'
+  answer: 3√3
 - id: ms-set01-m-round13-q18-bonus
   pdf: ms/set01/m_round13.pdf
   question: 'Simplify the following completely: (2x^3 x^2)/x^−3'
@@ -209,6 +217,15 @@ questions:
   pdf: ms/set01/m_round14.pdf
   question: 'Simplify the following completely: −20x^6 y^2 z^3 / 2x^4 y^2 z^2'
   answer: –10x²z
+- id: ms-set01-m-round14-q06-tossup
+  pdf: ms/set01/m_round14.pdf
+  question: 'Which of the following is closest in value to √51:'
+  answer: Z) 7.1
+  choices:
+    W: '5.1'
+    X: '5.5'
+    Y: '6.8'
+    Z: '7.1'
 - id: ms-set01-m-round14-q11-tossup
   pdf: ms/set01/m_round14.pdf
   question: 'Express the following radical in simplified form for all positive values of x and y: √(36x^4 y^6)'
@@ -360,6 +377,10 @@ questions:
   pdf: ms/set02/sample_questions_r2.pdf
   question: 'Find the value of x² – y² when x = -5 and y = -2:'
   answer: '21'
+- id: ms-set02-sample-questions-r3-q25-bonus
+  pdf: ms/set02/sample_questions_r3.pdf
+  question: 'Solve the following expression: 2√25 + 25 ÷ 5'
+  answer: '15'
 - id: ms-set02-sample-questions-r4-q08-bonus
   pdf: ms/set02/sample_questions_r4.pdf
   question: What is the chemical formula for hydrogen peroxide?
@@ -388,6 +409,10 @@ questions:
   answer: '(ACCEPT: 55/10³ and 11/200)
 
     1000'
+- id: ms-set02-sample-questions-r6-q23-bonus
+  pdf: ms/set02/sample_questions_r6.pdf
+  question: 'Which of the following are rational numbers: -8, -√3 , 1/5, 0, π (pronounced: pie)'
+  answer: -8, 1/5, 0
 - id: ms-set02-sample-questions-r7-q02-bonus
   pdf: ms/set02/sample_questions_r7.pdf
   question: 'Simplify the following algebraic expression: 3x² + 4 – (3x + 2 – x²)'
@@ -413,6 +438,10 @@ questions:
   pdf: ms/set02/sample_questions_r8.pdf
   question: 'In standard form, give the product of (a + b)²:'
   answer: a² + 2ab + b²
+- id: ms-set02-sample-questions-r8-q21-bonus
+  pdf: ms/set02/sample_questions_r8.pdf
+  question: 'Express the square root of 75 in its simplest radical form:'
+  answer: 5√3
 - id: ms-set03-round-10c-ms-q03-bonus
   pdf: ms/set03/Round-10C-MS.pdf
   question: 'Find the sum of all interior angles, in degrees, in a regular hexagon:'
@@ -433,6 +462,11 @@ questions:
   answer: 'ALICE = 6; TED = 18
 
     (Solution: 3x + 6 = 2(x + 6); x = 6 (Alice); 3x = 18 (Ted))'
+- id: ms-set03-round-10c-ms-q23-tossup
+  pdf: ms/set03/Round-10C-MS.pdf
+  question: What are the exact lengths, in centimeters, of the shorter and longer legs, respectively, of a 30-60-90 degree right triangle if the length of the hypotenuse is 12 centimeters?
+  answer: SHORTER LEG = 6; LONGER LEG = 6√3
+  flagged: true
 - id: ms-set03-round-10c-ms-q24-tossup
   pdf: ms/set03/Round-10C-MS.pdf
   question: If solid dry ice is placed in a sealed sandwich bag at room temperature, the bag quickly expands because of the release of what gas?
@@ -636,6 +670,11 @@ questions:
   pdf: ms/set03/Round-4C-MS.pdf
   question: What gaseous molecule is produced from the burning of fossil fuels and is believed to be the primary cause of the greenhouse warming effect on Earth?
   answer: 'CARBON DIOXIDE (ACCEPT: CO₂)'
+- id: ms-set03-round-6c-ms-q04-tossup
+  pdf: ms/set03/Round-6C-MS.pdf
+  question: 'Evaluate the following radical: – √160,000'
+  answer: –400
+  flagged: true
 - id: ms-set03-round-6c-ms-q19-bonus
   pdf: ms/set03/Round-6C-MS.pdf
   question: Rounded to the nearest meter, if side A of a right triangle measures 6 meters and side B measures 9 meters, what is the length of the hypotenuse?
@@ -646,6 +685,12 @@ questions:
   pdf: ms/set03/Round-7C-MS.pdf
   question: If a solution has a low pH, what ion predominates in the solution?
   answer: 'HYDRONIUM (ACCEPT: HYDROGEN or H₃O⁺ or H⁺)'
+- id: ms-set03-round-7c-ms-q03-tossup
+  pdf: ms/set03/Round-7C-MS.pdf
+  question: Giving your answer in meters to the first decimal place, if one leg of an isosceles right triangle is 10 meters long, how long is the hypotenuse?
+  answer: '14.1
+
+    (Solution: c = a√2 = 10√2 - 14.1m)'
 - id: ms-set03-round-7c-ms-q07-tossup
   pdf: ms/set03/Round-7C-MS.pdf
   question: Human-induced global climate change is believed to be caused primarily by the release of what gas into the atmosphere?
@@ -717,6 +762,14 @@ questions:
   pdf: ms/set03/Round-9C-MS.pdf
   question: 'Solve the following logarithmic equation for x: log 2⁽ˣ⁺¹⁾ = log 8'
   answer: '2'
+- id: ms-set04-round1-q15-tossup
+  pdf: ms/set04/Round1.pdf
+  question: 'Evaluate √(8×5×3+1) (read as: the square root of open parenthesis 8 times 5 times 3 plus 1 close parenthesis).'
+  answer: '11'
+- id: ms-set04-round10-q05-bonus
+  pdf: ms/set04/Round10.pdf
+  question: What is the surface area, in terms of π, of a cylinder with a radius of π and height of π?
+  answer: 4π³
 - id: ms-set04-round10-q18-bonus
   pdf: ms/set04/Round10.pdf
   question: What is the chemical name for the compound Cd(MnO₄)₂?
@@ -845,6 +898,10 @@ questions:
     X: '|x + 2| > 4 (read as: the absolute value of the quantity x plus 2 is greater than 4)'
     Y: 9x – 7 < 3x + 14
     Z: x² – 4x + 3 < 0
+- id: ms-set05-round10-q17-tossup
+  pdf: ms/set05/Round10.pdf
+  question: In simplest radical form, what is the magnitude of the complex number 2 + 3i?
+  answer: √13
 - id: ms-set05-round11-q07-tossup
   pdf: ms/set05/Round11.pdf
   question: Which of the following best represents the sum of the reciprocals of all positive integers?
@@ -866,9 +923,13 @@ questions:
   pdf: ms/set05/Round11.pdf
   question: Providing your answer in scientific notation with two significant digits, a coulomb of charge is equal to the electrical charge of how many electrons?
   answer: 6.2 x 10¹⁸
+- id: ms-set05-round12-q05-bonus
+  pdf: ms/set05/Round12.pdf
+  question: An isosceles trapezoid has sides of length 9√2 , 9√2, 30 and y units. Given that the two interior base angles measure 45°, what are all possible values of y in units?
+  answer: 12 AND 48
 - id: ms-set05-round12-q22-tossup
   pdf: ms/set05/Round12.pdf
-  question: The equation x² − 3y²+ 2x − 4y − 8 = 0 graphs as which of the following conic sections?
+  question: The equation x² (cid:0) 3y²+ 2x (cid:0)(cid:0)4y (cid:0) 8 = 0 graphs as which of the following conic sections?
   answer: W) HYPERBOLA
   choices:
     W: Hyperbola
@@ -935,6 +996,10 @@ questions:
   answer: 'x < -1/3 OR x > 2/5
 
     (NOTE: STUDENTS MUST GIVE BOTH ANSWERS)'
+- id: ms-set05-round14-q21-tossup
+  pdf: ms/set05/Round14.pdf
+  question: If a 20 meter tree casts a 20√3 meter shadow, what is the angle of elevation, in degrees, of the Sun?
+  answer: 30°
 - id: ms-set05-round14-q25-tossup
   pdf: ms/set05/Round14.pdf
   question: Which of the following molecular formulas corresponds to an organic acid?
@@ -985,6 +1050,15 @@ questions:
   pdf: ms/set05/Round16.pdf
   question: Using the noble gas abbreviation, what is the electron configuration of the S²⁻ ion?
   answer: '[Ne]3s²3p⁶'
+- id: ms-set05-round16-q12-bonus
+  pdf: ms/set05/Round16.pdf
+  question: 'Given f(x) = √x, express a single function g(x) that results from the transformations on f(x) in the following order: a horizontal shift of 5 units to the left, a vertical stretch by a factor
+    of 3, and a reflection over the y-axis.'
+  answer: g(x) = 3√(-x + 5)
+- id: ms-set05-round2-q06-bonus
+  pdf: ms/set05/Round2.pdf
+  question: In simplest radical form, what is the area, in square units, of a right triangle with a hypotenuse length of 12 and one leg with a length of 6?
+  answer: 18√3
 - id: ms-set05-round2-q18-bonus
   pdf: ms/set05/Round2.pdf
   question: What is the IUPAC name for Sr(OH)₂?
@@ -1017,6 +1091,10 @@ questions:
     X: y = 4
     Y: y = x²
     Z: y = 2x – 8
+- id: ms-set05-round5-q12-bonus
+  pdf: ms/set05/Round5.pdf
+  question: Providing your answer in simplest radical form, what is the distance, in units, between the points (2, 3) and (-2, 8)?
+  answer: √41
 - id: ms-set05-round6-q21-tossup
   pdf: ms/set05/Round6.pdf
   question: Evaluate the complex expression (3i)² (the quantity 3 i squared) .
@@ -1035,6 +1113,14 @@ questions:
   answer: 'x = -1 or x = 5
 
     [NOTE: STUDENTS MUST GIVE BOTH ANSWERS]'
+- id: ms-set05-round8-q01-bonus
+  pdf: ms/set05/Round8.pdf
+  question: The hypotenuse of a right triangle is 9 feet, and one leg is 6 feet. What is the area, in square feet, of the triangle in simplest radical form?
+  answer: 9√5
+- id: ms-set05-round8-q20-bonus
+  pdf: ms/set05/Round8.pdf
+  question: 'Solve for real numbers x if √(9x- x²) > 0 (read as: the square root of the quantity 9x minus x squared is greater than 0).'
+  answer: 0 < x < 9
 - id: ms-set05-round9-q02-bonus
   pdf: ms/set05/Round9.pdf
   question: What is the greatest integer less than or equal to log₃ (200)?
@@ -1082,6 +1168,11 @@ questions:
     X: C₂H₄
     Y: C₃H₈
     Z: C₅H₁₂
+- id: ms-set06-round12-q06-bonus
+  pdf: ms/set06/Round12.pdf
+  question: A tour bus traveled kilometers east, proceeded kilometers south, then kilometers west, and finally kilometers north. In simplest form, how far in kilometers is it from its starting point? 3
+    12 7 7
+  answer: √41
 - id: ms-set06-round14-q09-bonus
   pdf: ms/set06/Round14.pdf
   question: Bacteria are surviving in an anaerobic environment. The lack of oxygen forces the cells to generate which of the following via fermentation?
@@ -1128,6 +1219,11 @@ questions:
   pdf: ms/set06/Round16.pdf
   question: If the pH of a weak acid solution is equal to its pKₐ, what is the ratio of the concentrations of the acid and its conjugate base?
   answer: '1 (ACCEPT: 1 TO 1)'
+- id: ms-set06-round17-q04-bonus
+  pdf: ms/set06/Round17.pdf
+  question: 'Quadrilateral ABCD has the following properties: angles D and BCA are right angles, CD = meters, AD = meters, and AB = meters. Expressed in simplest form, what is the length of BC, in meters?
+    7 6 13'
+  answer: 2√21
 - id: ms-set06-round2-q03-tossup
   pdf: ms/set06/Round2.pdf
   question: What is the molecular formula for magnesium chloride?
@@ -1170,6 +1266,11 @@ questions:
   pdf: ms/set06/Round5.pdf
   question: Given the balanced chemical equation 4P + 5O₂ yields 2P₂Oₓ, what should x equal?
   answer: '5'
+- id: ms-set06-round6-q12-bonus
+  pdf: ms/set06/Round6.pdf
+  question: Providing your answer in simplest radical form, if the lengths of one leg and the hypotenuse of a right triangle are meters and meters, respectively, what is the length of the other leg, in
+    meters? 8 16
+  answer: 8√3
 - id: ms-set07-ms-round-11-q03-bonus
   pdf: ms/set07/MS_Round-11.pdf
   question: Which of the following electron configurations represents an excited state energy level?
@@ -1179,6 +1280,10 @@ questions:
     X: '[He]2s²2p⁴3s¹'
     Y: '[Ne]3s²'
     Z: '[Ne]3s²3p⁶'
+- id: ms-set07-ms-round-11-q15-bonus
+  pdf: ms/set07/MS_Round-11.pdf
+  question: What is the length in units of the longest diagonal of a cube whose edge measures 5 units?
+  answer: 5√3
 - id: ms-set07-ms-round-11-q20-bonus
   pdf: ms/set07/MS_Round-11.pdf
   question: Light with a frequency of 7.5 x 10¹⁴ hertz strikes a plate. What is this light’s wavelength, to the nearest 100 nanometers?
@@ -1233,6 +1338,10 @@ questions:
   pdf: ms/set07/MS_Round-15.pdf
   question: What form of nitrogen results from the reactions catalyzed by denitrifying bacteria?
   answer: 'MOLECULAR (ACCEPT: N₂)'
+- id: ms-set07-ms-round-15-q23-bonus
+  pdf: ms/set07/MS_Round-15.pdf
+  question: Determine the area in square units for a triangle whose sides have lengths 7, 8, and 9 units, respectively.
+  answer: 12√5
 - id: ms-set07-ms-round-3-q06-tossup
   pdf: ms/set07/MS_Round-3.pdf
   question: A proton exchange membrane fuel cell exchanges which of the following ions?
@@ -1270,6 +1379,10 @@ questions:
     X: H₂O
     Y: C₆H₁₂O₂
     Z: Photons
+- id: ms-set07-ms-round-8-q21-bonus
+  pdf: ms/set07/MS_Round-8.pdf
+  question: What is the geometric mean of 8 and 4?
+  answer: 4√2
 - id: ms-set07-ms-round-9-q09-tossup
   pdf: ms/set07/MS_Round-9.pdf
   question: What is the equation of the line tangent to the circle x y at the point with coordinates (3, 0)? 2 2 + = 9
@@ -1278,6 +1391,10 @@ questions:
   pdf: ms/set07/MS_Round-9.pdf
   question: A single-cell organism, Escherichia coli [e-schuh-ri-KEE-uh koh-LY], contains DNA molecules of about 5 X 10⁶ nucleotides [NOO-klee-uh-tyds]. What is the shape of nuclear material in E. coli?
   answer: CIRCULAR
+- id: ms-set08-round-1-a-q07-bonus
+  pdf: ms/set08/Round-1-A.pdf
+  question: How many positive integers are between √3 and√82?
+  answer: '8'
 - id: ms-set08-round-1-a-q07-tossup
   pdf: ms/set08/Round-1-A.pdf
   question: Assuming that the Earth is a sphere of radius r, what is the surface area of the Northern hemisphere?
@@ -1343,6 +1460,10 @@ questions:
     X: '6'
     Y: '12'
     Z: '20'
+- id: ms-set08-round-14-a-q21-bonus
+  pdf: ms/set08/Round-14-A.pdf
+  question: Given that a particular right triangle has two sides of length 5 and 11, what are the possible lengths of the third side?
+  answer: 4√6 AND √146
 - id: ms-set08-round-15-a-q13-tossup
   pdf: ms/set08/Round-15-A.pdf
   question: Photosynthesis has both light and dark reactions. Which of the following occurs WITHOUT the presence of light?
@@ -1371,6 +1492,10 @@ questions:
   question: On the domain 5 ≤ x ≤ 12 [5 is less than or equal to x is less than or equal to 12], what is the maximum y-value of the parabola with equation y = 17 - (x + 7)² [y equals 17 minus the square
     of the quantity x plus 7]?
   answer: '-127'
+- id: ms-set08-round-16-a-q19-tossup
+  pdf: ms/set08/Round-16-A.pdf
+  question: Given that a particular right triangle contains one 45° angle and one side of length 6, what are all possible lengths of one of the other two sides?
+  answer: 3√2; 6; 6√2
 - id: ms-set08-round-17-a-q06-tossup
   pdf: ms/set08/Round-17-A.pdf
   question: 'Find the solutions of the quadratic equation: x² - 4x - 12 = 0.'
@@ -1641,6 +1766,10 @@ questions:
   pdf: ms/set10/11A_MS_Reg_2016.pdf
   question: How many moles of H₃PO₄ have the same number of hydrogen atoms as 9 moles of Ba(OH)₂?
   answer: '6'
+- id: ms-set10-11a-ms-reg-2016-q17-bonus
+  pdf: ms/set10/11A_MS_Reg_2016.pdf
+  question: What is the area of a regular hexagon with sides of length 8?
+  answer: 96√3
 - id: ms-set10-12a-ms-reg-2016-q11-tossup
   pdf: ms/set10/12A_MS_Reg_2016.pdf
   question: What formula predicts the energy yield of fission, where a quantity of mass is annihilated?
@@ -1662,6 +1791,10 @@ questions:
   pdf: ms/set10/13A_MS_Reg_2016.pdf
   question: What is the degree of the product of the three binomials x + 2, x⁴ + x², and x² + 3?
   answer: '7'
+- id: ms-set10-13a-ms-reg-2016-q16-bonus
+  pdf: ms/set10/13A_MS_Reg_2016.pdf
+  question: A hiker traveled 4 kilometers east, proceeded 11 kilometers south, then 6 kilometers west, and finally 6 kilometers north. How far, in kilometers, is the hiker from the starting point?
+  answer: √29
 - id: ms-set10-14a-ms-reg-2016-q09-tossup
   pdf: ms/set10/14A_MS_Reg_2016.pdf
   question: What is the equation of the axis of symmetry for the graph of y = x² – 4x + 4?
@@ -1696,6 +1829,14 @@ questions:
   pdf: ms/set10/16A_MS_Reg_2016.pdf
   question: What is the remainder when the polynomial x⁶ – x⁴ + x + 3 is divided by x + 2?
   answer: '49'
+- id: ms-set10-16a-ms-reg-2016-q17-bonus
+  pdf: ms/set10/16A_MS_Reg_2016.pdf
+  question: The bases of a right trapezoid have lengths 6 and 10. The non-perpendicular side connecting them has length 12. What is the height of the trapezoid?
+  answer: 8√2
+- id: ms-set10-16a-ms-reg-2016-q21-tossup
+  pdf: ms/set10/16A_MS_Reg_2016.pdf
+  question: If a cube has edges of length 6, what is the length of its space diagonal?
+  answer: 6√3
 - id: ms-set10-17a-ms-reg-2016-q02-bonus
   pdf: ms/set10/17A_MS_Reg_2016.pdf
   question: Which of the following is a factor of the polynomial 2x³ + 9x² + x – 12?
@@ -1739,6 +1880,10 @@ questions:
   pdf: ms/set10/4A_MS_Reg_2016.pdf
   question: What is the chemical formula of the mineral quartz?
   answer: SiO₂
+- id: ms-set10-4a-ms-reg-2016-q10-bonus
+  pdf: ms/set10/4A_MS_Reg_2016.pdf
+  question: What is the area of an equilateral triangle with sides of length 8?
+  answer: 16√3
 - id: ms-set10-4a-ms-reg-2016-q10-tossup
   pdf: ms/set10/4A_MS_Reg_2016.pdf
   question: What is 2³ – 3²?
@@ -1751,10 +1896,22 @@ questions:
   pdf: ms/set10/5A_MS_Reg_2016.pdf
   question: 'Express the following number in scientific notation: 3,250,000.'
   answer: 3.25 times 10⁶
+- id: ms-set10-5a-ms-reg-2016-q18-bonus
+  pdf: ms/set10/5A_MS_Reg_2016.pdf
+  question: What is the area of a triangle with sides of length 7, 7, and 6?
+  answer: 6√10
+- id: ms-set10-6a-ms-reg-2016-q19-bonus
+  pdf: ms/set10/6A_MS_Reg_2016.pdf
+  question: A circle has an area of 9. What is its circumference?
+  answer: 6√π
 - id: ms-set10-6a-ms-reg-2016-q19-tossup
   pdf: ms/set10/6A_MS_Reg_2016.pdf
   question: If the product of two binomials is h² + 2h – 120 and one factor is h – 10, what is the other factor?
   answer: h + 12
+- id: ms-set10-6a-ms-reg-2016-q23-bonus
+  pdf: ms/set10/6A_MS_Reg_2016.pdf
+  question: What is the area of a right triangle with hypotenuse of length 7 and one leg of length 6?
+  answer: 3√13
 - id: ms-set10-7a-ms-reg-2016-q19-tossup
   pdf: ms/set10/7A_MS_Reg_2016.pdf
   question: What is the common name of the NH₄+ ion?
@@ -1780,6 +1937,10 @@ questions:
   pdf: ms/set10/8A_MS_Reg_2016.pdf
   question: To the nearest power of 10, how many stars are in our solar system?
   answer: 'ONE (ACCEPT: 10⁰)'
+- id: ms-set10-8a-ms-reg-2016-q23-bonus
+  pdf: ms/set10/8A_MS_Reg_2016.pdf
+  question: A rhombus has sides of length 8 and smallest angle of 60 degrees. What is its area?
+  answer: 32√3
 - id: ms-set10-9a-ms-reg-2016-q08-tossup
   pdf: ms/set10/9A_MS_Reg_2016.pdf
   question: Which of the following phenomena is NOT related to burning fossil fuels?
@@ -1806,6 +1967,18 @@ questions:
   pdf: ms/set11/MS_1.pdf
   question: What is the radius of the circle with equation x² + 4x + y² = 12?
   answer: '4'
+- id: ms-set11-ms-1-q17-tossup
+  pdf: ms/set11/MS_1.pdf
+  question: 'Identify all of the following 3 types of numbers that both π and √2 are: 1) Rational; 2) Irrational; 3) Real.'
+  answer: '2, 3 (ACCEPT: IRRATIONAL AND REAL)'
+- id: ms-set11-ms-1-q19-bonus
+  pdf: ms/set11/MS_1.pdf
+  question: 'Simplify the following expression: 3 times the square root of 8, minus the square root of 50, plus the square root of 32.'
+  answer: 5√2
+- id: ms-set11-ms-10a-q11-tossup
+  pdf: ms/set11/MS_10A.pdf
+  question: A right triangle has its hypotenuse of length 24 and one angle that measures 60 degrees. What is the length of its longer leg?
+  answer: 12√3
 - id: ms-set11-ms-11a-q02-bonus
   pdf: ms/set11/MS_11A.pdf
   question: 'What are the sum of the roots and the product of the roots, respectively, for the following quadratic equation: 4x² – 12x – 7 = 0?'
@@ -1850,6 +2023,14 @@ questions:
   pdf: ms/set11/MS_16A.pdf
   question: What is the oxidation number of sulfur in the sulfate ion, SO₄²⁻?
   answer: +6 (must say the +)
+- id: ms-set11-ms-16a-q18-tossup
+  pdf: ms/set11/MS_16A.pdf
+  question: What is the perimeter of a right triangle with legs of length 1 and 3?
+  answer: 4 + √10
+- id: ms-set11-ms-17a-q13-bonus
+  pdf: ms/set11/MS_17A.pdf
+  question: What is the area of a regular hexagon with sides of length 4?
+  answer: 24√3
 - id: ms-set11-ms-17a-q14-bonus
   pdf: ms/set11/MS_17A.pdf
   question: The tire on your unicycle is inflated to a pressure of 1.0 x 10⁶ pascals. The total weight of you and your unicycle is 1000 newtons. What is the area of the tire, in square meters, that is in
@@ -1888,6 +2069,10 @@ questions:
   pdf: ms/set11/MS_3A.pdf
   question: How many atoms of magnesium are present in two molecules of the compound Mg₃N₂?
   answer: Y) 6
+- id: ms-set11-ms-3a-q23-bonus
+  pdf: ms/set11/MS_3A.pdf
+  question: Simplify the fraction with numerator 1 – √3 and denominator 1 + √3.
+  answer: '–2 + √3 (ACCEPT: √3 – 2)'
 - id: ms-set11-ms-4a-q05-tossup
   pdf: ms/set11/MS_4A.pdf
   question: For which of the following molecules would elemental analysis give you the molecular formula?
@@ -1922,6 +2107,10 @@ questions:
   pdf: ms/set11/MS_5A.pdf
   question: What is the product of the two binomials x + 2 and x – 5?
   answer: x² – 3x – 10
+- id: ms-set11-ms-5a-q12-tossup
+  pdf: ms/set11/MS_5A.pdf
+  question: In a right triangle, one leg has length 15 and one angle measures 45 degrees. What is the length of the hypotenuse?
+  answer: 15√2
 - id: ms-set11-ms-5a-q16-bonus
   pdf: ms/set11/MS_5A.pdf
   question: What is the cube of open parenthesis a³ + 4b close parenthesis when a = 2 and b = –3?
@@ -1930,6 +2119,14 @@ questions:
   pdf: ms/set11/MS_6A.pdf
   question: 'Express the following number in scientific notation: 67,400'
   answer: 6.74 X 10⁴
+- id: ms-set11-ms-7a-q14-bonus
+  pdf: ms/set11/MS_7A.pdf
+  question: What is the area of a right triangle with hypotenuse of length 7 and one leg of length 5?
+  answer: 5√6
+- id: ms-set11-ms-7a-q17-bonus
+  pdf: ms/set11/MS_7A.pdf
+  question: What is the distance between the points (2, –5) and (–7, 8)?
+  answer: 5√10
 - id: ms-set11-ms-7a-q17-tossup
   pdf: ms/set11/MS_7A.pdf
   question: What is 5² – 2⁵?
@@ -1946,10 +2143,18 @@ questions:
   pdf: ms/set11/MS_9A.pdf
   question: Find the coordinates of all points of intersection of the parabola with equation y = x² + 7x + 10 and the line with equation y = –x – 6.
   answer: (–4, –2)
+- id: ms-set11-ms-9a-q12-bonus
+  pdf: ms/set11/MS_9A.pdf
+  question: What is the perimeter of a square having the same area as a circle of radius 6?
+  answer: 24√π
 - id: ms-set12-msround-1-q09-bonus
   pdf: ms/set12/MSRound-1.pdf
   question: What is the IUPAC name of AgNO₃?
   answer: 'SILVER NITRATE (ACCEPT: SILVER ONE NITRATE)'
+- id: ms-set12-msround-1-q11-bonus
+  pdf: ms/set12/MSRound-1.pdf
+  question: What is the length of a space diagonal in a right rectangular prism with edges of lengths 5, 6, and 7?
+  answer: √110
 - id: ms-set12-msround-1-q14-bonus
   pdf: ms/set12/MSRound-1.pdf
   question: Give one of the linear factors of 6x² – 31x + 35
@@ -1984,6 +2189,10 @@ questions:
   question: Scientists at Pacific Northwest National Lab are studying a new generation of catalysts that accelerate the polymerization [pawl-ih-mer-eh-ZAY-shun] of ethylene [ETH-il-een] to form plastic
     water bottles, windshield glass, and other modern polymers. What is the empirical formula of the polymer product polyethylene?
   answer: CH₂
+- id: ms-set12-msround-11-q08-bonus
+  pdf: ms/set12/MSRound-11.pdf
+  question: The bases of a right trapezoid have lengths 5 and 8. The non-perpendicular side connecting them has length 12. What is the height of the trapezoid?
+  answer: 3√15
 - id: ms-set12-msround-12-q09-tossup
   pdf: ms/set12/MSRound-12.pdf
   question: Scientists at Lawrence Livermore National Laboratory have developed a laser-based tabletop device to measure carbon-14 concentrations. Biological samples must be homogenized, dried, and combusted
@@ -2014,6 +2223,10 @@ questions:
   pdf: ms/set12/MSRound-13.pdf
   question: What is the formal charge on the central nitrogen atom in nitrous oxide, which has the formula N₂O?
   answer: '+1 (ACCEPT: 1)'
+- id: ms-set12-msround-13-q18-bonus
+  pdf: ms/set12/MSRound-13.pdf
+  question: A circle has an area of 49. What is its circumference?
+  answer: 14√π
 - id: ms-set12-msround-14-q09-bonus
   pdf: ms/set12/MSRound-14.pdf
   question: Given the prime factorizations of the following two numbers, what is their greatest common divisor? 2⁵ times 5² times 7 and 2² times 3³ times 5 times 7²
@@ -2044,6 +2257,10 @@ questions:
     X: 6 units down and 4 units to the right
     Y: 6 units up and 4 units to the left
     Z: 6 units up and 4 units to the right
+- id: ms-set12-msround-15-q11-bonus
+  pdf: ms/set12/MSRound-15.pdf
+  question: A rhombus has sides of length 10 and largest angle of measure 120 degrees. What is its area?
+  answer: 50√3
 - id: ms-set12-msround-15-q14-bonus
   pdf: ms/set12/MSRound-15.pdf
   question: What number must be added to the polynomial 2x² + 14x to complete the square?
@@ -2074,6 +2291,10 @@ questions:
   pdf: ms/set12/MSRound-16.pdf
   question: Which of the following minerals will NEVER fizz and release CO₂ as a result of applying hydrochloric acid?
   answer: Z) ANHYDRITE
+- id: ms-set12-msround-16-q13-bonus
+  pdf: ms/set12/MSRound-16.pdf
+  question: What is the area of a triangle with sides of length 9, 9, and 8?
+  answer: 4√65
 - id: ms-set12-msround-16-q16-bonus
   pdf: ms/set12/MSRound-16.pdf
   question: Nitrogen dioxide gas reacts with fluorine gas to form nitryl fluoride, FNO₂. What is the sum of the coefficients of this balanced chemical reaction?
@@ -2091,6 +2312,10 @@ questions:
   question: DOE researchers are studying the conducting properties of nanowires made of a metal oxide that is also commonly used for the industrial production of sulfuric acid. What is the name of this
     metal oxide?
   answer: 'VANADIUM PENTOXIDE (ACCEPT: V₂O₅, VANADIA, VANADIUM (V) OXIDE)'
+- id: ms-set12-msround-17-q19-tossup
+  pdf: ms/set12/MSRound-17.pdf
+  question: If the two diagonals of a rhombus have lengths 10 and 6, what is the length of a side of the rhombus?
+  answer: √34
 - id: ms-set12-msround-2-q03-tossup
   pdf: ms/set12/MSRound-2.pdf
   question: Which of the following numbers is largest?
@@ -2104,6 +2329,11 @@ questions:
   pdf: ms/set12/MSRound-2.pdf
   question: Photosynthesis produces sugar and what gaseous [gah-shus] byproduct?
   answer: 'OXYGEN (ACCEPT: O₂)'
+- id: ms-set12-msround-2-q09-bonus
+  pdf: ms/set12/MSRound-2.pdf
+  question: Katy the Cat spots Squeaky the Mouse. Squeaky quickly runs 16 feet due east, then 6 feet due south. He then runs due west to a hole in the ground 4 feet away. How many feet is Squeaky from where
+    he was originally spotted by Katy?
+  answer: 6√5
 - id: ms-set12-msround-2-q20-tossup
   pdf: ms/set12/MSRound-2.pdf
   question: What is the coefficent of x² in the expansion of open parenthesis 2x divided by 3 close parenthesis squared?
@@ -2116,10 +2346,18 @@ questions:
   pdf: ms/set12/MSRound-3.pdf
   question: What is the square of the binomial x – 8?
   answer: x² – 16x + 64
+- id: ms-set12-msround-3-q19-bonus
+  pdf: ms/set12/MSRound-3.pdf
+  question: What is the area of a right triangle with hypotenuse of length 9 and one leg of length 4?
+  answer: 2√65
 - id: ms-set12-msround-4-q16-tossup
   pdf: ms/set12/MSRound-4.pdf
   question: If a line is perpendicular to the line with equation y = –3x + 4 at the point (1, 1), what is the slope of the perpendicular line?
   answer: 1/3
+- id: ms-set12-msround-4-q19-tossup
+  pdf: ms/set12/MSRound-4.pdf
+  question: 'Find the product of the following two radical expressions: 6√3 times 4√3.'
+  answer: '72'
 - id: ms-set12-msround-5-q07-bonus
   pdf: ms/set12/MSRound-5.pdf
   question: What is the coolant used in most nuclear reactors in the United States?
@@ -2152,6 +2390,10 @@ questions:
   question: SLAC [slack] scientists shined high-energy X-ray laser pulses into various solid samples, resulting in the ejection of high-energy electrons. These ultra-high intensity pulses last for only
     1 femtosecond. Expressing your answer as 10 raised to a power, how many femtoseconds are in one second?
   answer: 10¹⁵
+- id: ms-set12-msround-8-q13-bonus
+  pdf: ms/set12/MSRound-8.pdf
+  question: What is the area of an equilateral triangle with sides of length 22?
+  answer: 121√3
 - id: ms-set12-msround-8-q14-bonus
   pdf: ms/set12/MSRound-8.pdf
   question: What molecule is the carbon source in the Calvin cycle?
@@ -2173,10 +2415,18 @@ questions:
   pdf: ms/set12/MSRound-9.pdf
   question: How many real solutions are there to the equation x² – 22x + 121 = 0?
   answer: ONE
+- id: ms-set13-2019-nsb-msr-round-10a-q08-bonus
+  pdf: ms/set13/2019-NSB-MSR-Round-10A.pdf
+  question: Simplify the fraction with numerator 2 + √2 and denominator 2 – √2.
+  answer: '3 + 2√2 (ACCEPT: 2√2 + 3)'
 - id: ms-set13-2019-nsb-msr-round-10a-q14-bonus
   pdf: ms/set13/2019-NSB-MSR-Round-10A.pdf
   question: What is the pH of a solution at 25 degrees Celsius if the concentration of hydroxide ions is 10⁻⁴ molar?
   answer: '10'
+- id: ms-set13-2019-nsb-msr-round-10a-q17-bonus
+  pdf: ms/set13/2019-NSB-MSR-Round-10A.pdf
+  question: What is the area of a right triangle with hypotenuse of length 13 and one leg of length 11?
+  answer: 22√3
 - id: ms-set13-2019-nsb-msr-round-10a-q19-tossup
   pdf: ms/set13/2019-NSB-MSR-Round-10A.pdf
   question: Which of the following substances likely has the strongest odor?
@@ -2313,10 +2563,23 @@ questions:
   pdf: ms/set13/2019-NSB-MSR-Round-3A.pdf
   question: Simplify the expression x times open parenthesis 2xy² close parenthesis squared.
   answer: 4x³y⁴
+- id: ms-set13-2019-nsb-msr-round-3a-q11-tossup
+  pdf: ms/set13/2019-NSB-MSR-Round-3A.pdf
+  question: Which of the following is a rational number?
+  answer: W) √9
+  choices:
+    W: √9
+    X: √10
+    Y: √11
+    Z: √12
 - id: ms-set13-2019-nsb-msr-round-3a-q19-tossup
   pdf: ms/set13/2019-NSB-MSR-Round-3A.pdf
   question: 'Simplify the following expression: a⁸ times a³'
   answer: a¹¹
+- id: ms-set13-2019-nsb-msr-round-3a-q21-bonus
+  pdf: ms/set13/2019-NSB-MSR-Round-3A.pdf
+  question: Consider a ball that is thrown at 20 meters per second at an angle of 30 degrees to the horizontal. In meters per second, what is the horizontal velocity of this ball during its flight?
+  answer: 10√3
 - id: ms-set13-2019-nsb-msr-round-4a-q05-bonus
   pdf: ms/set13/2019-NSB-MSR-Round-4A.pdf
   question: 'Solve the following equation for x: x² + 6x – 216 = 0.'
@@ -2330,6 +2593,10 @@ questions:
   pdf: ms/set13/2019-NSB-MSR-Round-4A.pdf
   question: Given that the chemical formula of glucose is C₆H₁₂O₆, what is its empirical formula?
   answer: CH₂O
+- id: ms-set13-2019-nsb-msr-round-5a-q03-tossup
+  pdf: ms/set13/2019-NSB-MSR-Round-5A.pdf
+  question: In a right triangle, one leg has length 9 and one angle measures 45 degrees. What is the length of the hypotenuse?
+  answer: 9√2
 - id: ms-set13-2019-nsb-msr-round-5a-q09-tossup
   pdf: ms/set13/2019-NSB-MSR-Round-5A.pdf
   question: Simplify the fraction with numerator x⁴ y⁷ and denominator x² y⁻⁵.
@@ -2350,6 +2617,10 @@ questions:
   pdf: ms/set13/2019-NSB-MSR-Round-5A.pdf
   question: What is the area of a square with the same perimeter as a circle of radius 8?
   answer: 16π²
+- id: ms-set13-2019-nsb-msr-round-7a-q03-bonus
+  pdf: ms/set13/2019-NSB-MSR-Round-7A.pdf
+  question: The center of a circle is located at (5, –5). If the point (11, 9) lies on the circle, what is the circle’s diameter?
+  answer: 4√58
 - id: ms-set13-2019-nsb-msr-round-7a-q12-tossup
   pdf: ms/set13/2019-NSB-MSR-Round-7A.pdf
   question: What is 75²?
@@ -2425,6 +2696,19 @@ questions:
     Y: 10⁻100
     Z: 10 billion
   flagged: true
+- id: ms-set13-rr5-for-web-q18-bonus
+  pdf: ms/set13/rr5_for_web.pdf
+  question: 'Factor the following polynomial: x³ −9x'
+  answer: 'x(x−3)(x+3) ACCEPT: x(x+3)(x−3)'
+- id: ms-set13-rr5-for-web-q18-tossup
+  pdf: ms/set13/rr5_for_web.pdf
+  question: Which number is largest?
+  answer: W) 5³
+  choices:
+    W: 5³
+    X: 6²
+    Y: 4²
+    Z: 2⁵
 - id: ms-set13-rr5-for-web-q20-bonus
   pdf: ms/set13/rr5_for_web.pdf
   question: How many molecules of CO₂ are present in 1 mole of CO₂?
@@ -2493,6 +2777,10 @@ questions:
     X: 10⁻¹⁰
     Y: 10⁻¹²
     Z: 10⁻¹⁴
+- id: ms-set14-2020-ms-rd13-q05-bonus
+  pdf: ms/set14/2020-MS-Rd13.pdf
+  question: What is the lateral surface area of a right circular cone with radius 5 and height 6?
+  answer: 5π(√61) [accept any order of factors]
 - id: ms-set14-2020-ms-rd13-q10-bonus
   pdf: ms/set14/2020-MS-Rd13.pdf
   question: Given the prime factorizations of the following two numbers, what is their greatest common divisor? 2⁵ times 3 times 5² times 11 and 2⁴ times 3² times 5 times 7²
@@ -2509,10 +2797,18 @@ questions:
   pdf: ms/set14/2020-MS-Rd13.pdf
   question: The hydrolysis of ATP to ADP results in the release of what anion [AN-eye-on]?
   answer: 'PHOSPHATE (ACCEPT: PO₄)'
+- id: ms-set14-2020-ms-rd14-q07-bonus
+  pdf: ms/set14/2020-MS-Rd14.pdf
+  question: A rhombus has sides of length 8 and largest angle of measure 120 degrees. What is its area?
+  answer: 32√3
 - id: ms-set14-2020-ms-rd15-q14-tossup
   pdf: ms/set14/2020-MS-Rd15.pdf
   question: What is the sum of the roots of the quadratic equation x² + 2x – 35 = 0?
   answer: –2
+- id: ms-set14-2020-ms-rd15-q18-bonus
+  pdf: ms/set14/2020-MS-Rd15.pdf
+  question: What is the volume of a triangular right prism with each edge of length 8?
+  answer: 128√3
 - id: ms-set14-2020-ms-rd16-q03-tossup
   pdf: ms/set14/2020-MS-Rd16.pdf
   question: Oak Ridge National Lab scientists are studying perovskites [purr-OFF-skytes], which are a class of minerals that have the general formula ABO₃, where A is usually an alkaline earth element and
@@ -2567,15 +2863,28 @@ questions:
   pdf: ms/set14/2020-MS-Rd6.pdf
   question: Savannah River National Lab researchers are analyzing the toxic effects of mercury compounds such as CH₃Hg+. In this ion, what functional group is attached to the mercury atom?
   answer: METHYL
+- id: ms-set14-2020-ms-rd6-q09-tossup
+  pdf: ms/set14/2020-MS-Rd6.pdf
+  question: What is the product of the two radical expressions 8√3 and 4√3?
+  answer: '96'
 - id: ms-set14-2020-ms-rd6-q12-bonus
   pdf: ms/set14/2020-MS-Rd6.pdf
   question: Pacific Northwest and Savannah River National Lab researchers are working together to study the role of the iodate ion in bacteria as a potential terminal electron acceptor. What molecule is
     typically the terminal electron acceptor in aerobic respiration?
   answer: 'OXYGEN (ACCEPT: DIOXYGEN, O₂)'
+- id: ms-set14-2020-ms-rd6-q19-bonus
+  pdf: ms/set14/2020-MS-Rd6.pdf
+  question: What is the area of an equilateral triangle with sides of length 26?
+  answer: 169√3
 - id: ms-set14-2020-ms-rd7-q18-bonus
   pdf: ms/set14/2020-MS-Rd7.pdf
   question: Give one of the linear factors of 6x² – 7x – 55.
   answer: 3x – 11 OR 2x + 5 [must give at least one]
+- id: ms-set14-2020-ms-rd7-q21-bonus
+  pdf: ms/set14/2020-MS-Rd7.pdf
+  question: Determined Dog spots Swifty Squirrel. Swifty quickly runs 16 feet due east, then 6 feet due south. He then runs due west to a hole in the ground 2 feet away. How many feet is Swifty from where
+    he was originally spotted by Determined?
+  answer: 2√58
 - id: ms-set14-2020-ms-rd7-q22-bonus
   pdf: ms/set14/2020-MS-Rd7.pdf
   question: One of the products of photosynthesis is glucose. From what reactant do the carbon atoms of this glucose originate?
@@ -2585,6 +2894,14 @@ questions:
   question: Scientists supported by the Department of Energy are developing new methods to synthesize tagatose [TAG-ah-tose], an isomer of glucose that is nearly as sweet as sucrose. What is the chemical
     formula of tagatose?
   answer: C₆H₁₂O₆
+- id: ms-set14-2020-ms-rd9-q13-bonus
+  pdf: ms/set14/2020-MS-Rd9.pdf
+  question: A circle has an area of 64. What is its circumference?
+  answer: 16√π
+- id: ms-set14-2020-ms-rd9-q22-bonus
+  pdf: ms/set14/2020-MS-Rd9.pdf
+  question: Simplify √1680.
+  answer: 4√105
 - id: ms-set15-set-1-ms-2021-q10-bonus
   pdf: ms/set15/Set-1-MS-2021.pdf
   question: 'Express the following in scientific notation rounded to two significant digits: the fraction with numerator 5.7 × 10⁵ and denominator 8.9 × 10⁻⁴.'
@@ -2608,6 +2925,10 @@ questions:
   answer: 'PHASE TRANSITION (ACCEPT: PHASE, PHASE
 
     CHANGE)'
+- id: ms-set15-set-2-ms-2021-q09-tossup
+  pdf: ms/set15/Set-2-MS-2021.pdf
+  question: What is the product of the two radical expressions 6√2 and 7√2?
+  answer: '84'
 - id: ms-set15-set-3-ms-2021-q09-bonus
   pdf: ms/set15/Set-3-MS-2021.pdf
   question: Magnesium hydroxide can be taken to neutralize the acidity in your stomach. What is the chemical formula of the primary salt this reaction will produce in your stomach?
@@ -2675,6 +2996,10 @@ questions:
   pdf: ms/set16/2022-MS-1.pdf
   question: What greenhouse gas is primarily responsible for the runaway greenhouse effect on Venus?
   answer: 'CARBON DIOXIDE (ACCEPT: CO₂)'
+- id: ms-set16-2022-ms-1-q11-bonus
+  pdf: ms/set16/2022-MS-1.pdf
+  question: What is the product of the two radical expressions 13√5 and 7√5?
+  answer: '455'
 - id: ms-set16-2022-ms-2-q01-tossup
   pdf: ms/set16/2022-MS-2.pdf
   question: What is the coefficent of x² in the expansion of open parenthesis 5x – 6 close parenthesis squared?
@@ -2754,6 +3079,12 @@ questions:
   pdf: ms/set16/2022-MS-6.pdf
   question: What is the empirical formula of ammonium sulfate?
   answer: (NH₄)SO₄
+- id: ms-set16-2022-ms-7-q10-bonus
+  pdf: ms/set16/2022-MS-7.pdf
+  question: Two complex numbers have absolute values of 5√3 and 2√3, and angles of 263 degrees and 158 degrees, respectively. What are the absolute value and the angle degree measure of their product?
+  answer: 'ABSOLUTE VALUE = 30; ANGLE = 61 (do not accept:
+
+    421)'
 - id: ms-set16-2022-ms-7-q10-tossup
   pdf: ms/set16/2022-MS-7.pdf
   question: Which of the following values is NOT in the range of f of x = eˣ – 2?

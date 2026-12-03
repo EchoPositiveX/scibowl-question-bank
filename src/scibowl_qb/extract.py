@@ -23,7 +23,7 @@ import pdfplumber
 from PIL import Image
 
 from .corrections import Corrections, apply_extract_corrections
-from .marks import is_symbol_minus, symbol_minus_pairs, SUBSCRIPTS, SUPERSCRIPTS, subscript_form, Mark, find_drawn, find_radicals, radical_signs, radical_text, find_images, find_marks, is_plain_raised, marks_in, script_runs, to_superscript
+from .marks import SUBSCRIPTS, SUPERSCRIPTS, subscript_form, Mark, find_drawn, find_radicals, radical_signs, radical_text, find_images, find_marks, is_plain_raised, marks_in, script_runs, to_superscript
 
 log = logging.getLogger(__name__)
 
@@ -127,8 +127,7 @@ def normalize_chars(chars: list[dict]) -> list[dict]:
     - A small raised "o" right after a digit is a degree sign typed as a superscript letter
       ("100oC"), and becomes "°".
     """
-    pairs = symbol_minus_pairs(chars)
-    out = [dict(c, text="−") if is_symbol_minus(c) else dict(c) for c in chars if id(c) not in pairs]
+    out = [dict(c) for c in chars]
     _raise_superscripts(out)  # first, while subscripts are still below their line
     _lower_subscripts(out)
     moved = None  # (last moved run's last char as it was, shift), to carry the shift on to "(l" + ")"
