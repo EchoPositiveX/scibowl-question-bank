@@ -9,7 +9,6 @@ How this file works:
 
 ## Now
 
-
 ## Later
 
 - QB-16 Difficulty from the round: each round gets a stage from its place in its set (round robin, early elimination, championship), scaled by the set's own number of rounds (or read from round names) so sets with 10 and 17 rounds line up; later refined from real usage
