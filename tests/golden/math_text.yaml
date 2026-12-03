@@ -1278,6 +1278,10 @@ questions:
     X: Carbon dioxide is transformed to sugar
     Y: NADP⁺ is converted to NADPH
     Z: ADP is converted to ATP
+- id: ms-set05-round15-q23-bonus
+  pdf: ms/set05/Round15.pdf
+  question: What are the coordinates of the foci of the hyperbola (x − 3)²/64 − (y + 2)²/36 = 1?
+  answer: (-7, -2) AND (13, -2)
 - id: ms-set05-round15-q25-bonus
   pdf: ms/set05/Round15.pdf
   question: The linear function f(x) contains the points (-1, 7) and (4, 3). What is f(10) in simplest form?
@@ -1291,6 +1295,10 @@ questions:
   question: 'Given f(x) = √x, express a single function g(x) that results from the transformations on f(x) in the following order: a horizontal shift of 5 units to the left, a vertical stretch by a factor
     of 3, and a reflection over the y-axis.'
   answer: g(x) = 3√(-x + 5)
+- id: ms-set05-round16-q20-bonus
+  pdf: ms/set05/Round16.pdf
+  question: If the real functions f and g are defined by f = 1/(x² − 6) and g = √(3x − 9), what is the domain of the composite function f(g(x))?
+  answer: '[3, 5) ∪ (5, ∞) OR ALL x ≥ 3, x ≠ 5'
 - id: ms-set05-round2-q06-bonus
   pdf: ms/set05/Round2.pdf
   question: In simplest radical form, what is the area, in square units, of a right triangle with a hypotenuse length of 12 and one leg with a length of 6?
@@ -1543,6 +1551,10 @@ questions:
     X: p² + 2pq + q² = (p + q)² [p squared plus 2 p q plus q squared equals, open parenthesis, p plus q, close parenthesis, squared]
     Y: 2p + pq + 2q = 1
     Z: p + q = 1
+- id: ms-set06-round16-q20-tossup
+  pdf: ms/set06/Round16.pdf
+  question: Given an ellipse with vertices (10, 0) and (-10, 0) and co-vertices (0, 9) and (0, -9), what is the standard form equation of the ellipse?
+  answer: 𝑥²/100+ 𝑦²/81 = 1
 - id: ms-set06-round16-q23-tossup
   pdf: ms/set06/Round16.pdf
   question: If the pH of a weak acid solution is equal to its pKₐ, what is the ratio of the concentrations of the acid and its conjugate base?
@@ -1889,6 +1901,10 @@ questions:
     X: '0.5'
     Y: '1'
     Z: '5'
+- id: ms-set08-round-13-a-q16-bonus
+  pdf: ms/set08/Round-13-A.pdf
+  question: 'Solve for x: 2⁴ˣ = 1/16 [2 to the 4x power equals 1/16].'
+  answer: '-1'
 - id: ms-set08-round-14-a-q10-tossup
   pdf: ms/set08/Round-14-A.pdf
   question: What is the remainder when 6⁴ [6 raised to the power of 4] is divided by 5?
