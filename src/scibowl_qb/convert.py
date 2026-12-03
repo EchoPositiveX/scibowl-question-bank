@@ -156,6 +156,11 @@ def _missing_marks(rq: RawQuestion, question_text: str, choices: dict | None, an
                 # Drawn math (a root sign), a pasted picture or a symbol-font code: the text can't show it.
                 missing.append(f"{where}: {m.describe()}")
                 continue
+            if m.kind == "mapped":  # a symbol code read as the character the PDF shows
+                forms = {m.text, to_superscript(m.text), subscript_form(m.text)} - {None}
+                if not any(squash(f) in texts[where] for f in forms):
+                    missing.append(f"{where}: {m.describe()}")
+                continue
             if m.kind == "root":
                 if squash(m.text)[:2] not in texts[where]:  # a root the text doesn't show: its sign and what follows
                     missing.append(f"{where}: {m.describe()}")

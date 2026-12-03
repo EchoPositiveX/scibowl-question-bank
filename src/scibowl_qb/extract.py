@@ -23,7 +23,7 @@ import pdfplumber
 from PIL import Image
 
 from .corrections import Corrections, apply_extract_corrections
-from .marks import SUBSCRIPTS, SUPERSCRIPTS, subscript_form, Mark, find_drawn, find_radicals, radical_signs, radical_text, find_images, find_marks, is_plain_raised, marks_in, script_runs, to_superscript
+from .marks import _ARROWS, SUBSCRIPTS, SUPERSCRIPTS, subscript_form, Mark, find_drawn, find_radicals, radical_signs, radical_text, find_images, find_marks, map_symbols, underlined_signs, glyph_roots, is_plain_raised, marks_in, script_runs, to_superscript
 
 log = logging.getLogger(__name__)
 
@@ -115,6 +115,23 @@ def _same_line(a: dict, b: dict) -> bool:
 
 def _x_adjacent(left: dict, right: dict) -> bool:
     return -1 <= right["x0"] - left["x1"] <= 2
+
+
+def fix_arrow_boxes(chars: list[dict]) -> None:
+    """Put arrows back on their line, in place (Sets 6 and 7).
+
+    Cambria Math's arrow has a font box about 20 points too low, so pdfplumber puts it on
+    the next line and the arrow lands at the end of the question. Its baseline is right: an
+    arrow on the same baseline as the character before it takes that character's box.
+    """
+    for i in range(1, len(chars)):
+        c, prev = chars[i], chars[i - 1]
+        if (c["text"] in _ARROWS and abs(c["matrix"][5] - prev["matrix"][5]) < 2
+                and abs(c["top"] - prev["top"]) > 0.8 * c["size"] and -1 < c["x0"] - prev["x1"] < 3):
+            shift = prev["bottom"] - c["bottom"]
+            for k in ("top", "bottom", "doctop"):
+                c[k] += shift
+            c["y0"], c["y1"] = prev["y0"], prev["y1"]
 
 
 def normalize_chars(chars: list[dict]) -> list[dict]:
@@ -426,11 +443,15 @@ def extract_round(
     results: list[RawQuestion] = []
     with pdfplumber.open(pdf_path) as pdf:
         for page_i, page in enumerate(pdf.pages):
+            map_symbols(page.chars)
+            underlined_signs(page)
+            root_parens = glyph_roots(page)
+            fix_arrow_boxes(page.chars)
             radicals = find_radicals(page)
             drawn_parts = [o for r in radicals for o in r.parts]
             added, dropped = radical_signs(page, radicals)
             dropped_ids = {id(c) for c in dropped}
-            chars = [c for c in page.chars if id(c) not in dropped_ids] + added
+            chars = [c for c in page.chars if id(c) not in dropped_ids and c["text"]] + added + root_parens
             lines = group_words_into_lines(pdfplumber.utils.extract_words(normalize_chars(chars)))
             render = _PageImage(page, resolution)
             bars = find_fraction_bars(page, skip=drawn_parts)
