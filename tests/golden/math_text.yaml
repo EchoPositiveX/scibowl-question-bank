@@ -1544,6 +1544,15 @@ questions:
   answer: 'DISCRIMINANT = 241; TWO IRRATIONAL SOLUTIONS (ACCEPT: 0 RATIONAL, 2
 
     IRRATIONAL, 0 IMAGINARY or 0, 2, 0)'
+- id: ms-set06-round14-q04-tossup
+  pdf: ms/set06/Round14.pdf
+  question: 'Which of the following best describes the graph of this system of equations: y = (3/4)x + 2 and y= (4/3)x + 4?'
+  answer: Z) THEY INTERSECT AT ONE POINT
+  choices:
+    W: They are parallel
+    X: They are perpendicular
+    Y: They are skewed
+    Z: They intersect at one point
 - id: ms-set06-round14-q05-bonus
   pdf: ms/set06/Round14.pdf
   question: Using proper chemical nomenclature and indicating the state of each substance as solid, liquid, aqueous [AY-kwee-uhs], or gas, what is a balanced equation for the reaction in which silver nitrate
@@ -1969,12 +1978,16 @@ questions:
 - id: ms-set07-ms-round-10-q23-bonus
   pdf: ms/set07/MS_Round-10.pdf
   question: What is the equation, in slope intercept form, of the perpendicular bisector of the segment whose endpoints are (-3, 5) and (7, 9)?
-  answer: 𝑦 = −5/2𝑥+12
+  answer: 𝑦 = −(5/2)𝑥+12
 - id: ms-set07-ms-round-11-q01-bonus
   pdf: ms/set07/MS_Round-11.pdf
   question: If x, y, and z are three consecutive integers with x < y < z, evaluate the product (x - y)(x - z)(y - z) [open parenthesis x minus y close parenthesis open parenthesis x minus z close parenthesis
     open parenthesis y minus z close parenthesis] .
   answer: −2
+- id: ms-set07-ms-round-11-q01-tossup
+  pdf: ms/set07/MS_Round-11.pdf
+  question: Assuming that a and b are non-negative, simplify √(72𝑎⁴𝑏³) [the square root of the quantity 72 a to the fourth b cubed].
+  answer: 6𝑎²𝑏√(2𝑏)
 - id: ms-set07-ms-round-11-q03-bonus
   pdf: ms/set07/MS_Round-11.pdf
   question: Which of the following electron configurations represents an excited state energy level?
@@ -1996,6 +2009,15 @@ questions:
   pdf: ms/set07/MS_Round-11.pdf
   question: What is the length in units of the longest diagonal of a cube whose edge measures 5 units?
   answer: 5√3
+- id: ms-set07-ms-round-11-q19-bonus
+  pdf: ms/set07/MS_Round-11.pdf
+  question: If 150% of 5c is b, what percentage of 2b is c?
+  answer: X) 6⅔%
+  choices:
+    W: 5½%
+    X: 6⅔%
+    Y: 15%
+    Z: 75%
 - id: ms-set07-ms-round-11-q19-tossup
   pdf: ms/set07/MS_Round-11.pdf
   question: Determine the value of the function (f/g)(4) [f over g of 4], if f(x) = x² + 2x and g(x) = 3x - 5.
@@ -2425,9 +2447,9 @@ questions:
 - id: ms-set08-round-15-a-q12-tossup
   pdf: ms/set08/Round-15-A.pdf
   question: If √x = √a +√b [the square root of x equals the square root of a plus the square root of b], then which of the following is equivalent to x?
-  answer: W) a + b + 2√ab
+  answer: W) a + b + 2√(ab)
   choices:
-    W: a + b+ 2√ab [a plus b plus two times the square root of the product of a and b]
+    W: a + b+ 2√(ab) [a plus b plus two times the square root of the product of a and b]
     X: a +b +2ab [a plus b plus two a b]
     Y: a +b +ab [a plus b plus a b]
     Z: a + b [a plus b]
