@@ -320,19 +320,27 @@ questions:
   - id: ms-set06-round7-q01-bonus
     set:
       question.text: 'What is the inverse of the 2 by 2 matrix: [1 −5; 2 −11] [the first row is 1, negative 5 and second row is 2, negative 11]?'
+      question.latex: 'What is the inverse of the 2 by 2 matrix: $\begin{bmatrix} 1 & -5 \\ 2 & -11 \end{bmatrix}$ \textbf{[the first row is 1, negative 5 and second row is 2, negative 11]}?'
       answer.text: '[11 −5; 2 −1]'
+      answer.latex: '$\begin{bmatrix} 11 & -5 \\ 2 & -1 \end{bmatrix}$'
       quality.text_status: verified
       quality.flags: []
       quality.notes: []
-    reason: 'Typed from the PDF image (QB-52 end list): the matrices are equation-editor objects; each is written row by row, rows separated by a semicolon.'
+    reason: 'Typed from the PDF image (QB-52 end list): the matrices are equation-editor objects. The site typesets them from the LaTeX; the plain text writes each row by row, rows separated by a semicolon.'
   - id: ms-set06-round7-q02-tossup
     set:
-      choices.Y.text: P_T = P_A + P_B + P_C…
-      answer.text: P_T = P_A + P_B + P_C…
+      question.latex: 'Which of the following equations represents Dalton’s law?'
+      choices.W.latex: '$\mathrm{PV = nRT}$'
+      choices.X.latex: '$\mathrm{P_1V_1 = P_2V_2}$'
+      choices.Y.text: 'P_T = P_A + P_B + P_C…'
+      choices.Y.latex: '$\mathrm{P_T = P_A + P_B + P_C}\ldots$'
+      choices.Z.latex: '$\mathrm{V_1/n_1 = V_2/n_2}$ \textbf{[V 1 over n 1 equals V 2 over n 2]}'
+      answer.text: 'P_T = P_A + P_B + P_C…'
+      answer.latex: '$\mathrm{P_T = P_A + P_B + P_C}\ldots$'
       quality.text_status: verified
       quality.flags: []
       quality.notes: []
-    reason: 'Typed from the PDF image (QB-52 end list): capital subscripts have no Unicode form, so they are written P_T.'
+    reason: 'Typed from the PDF image (QB-52 end list): capital subscripts have no Unicode form, so the site typesets this question from its LaTeX (P with subscript T); the plain text writes P_T.'
   - id: ms-set06-round8-q20-tossup
     set:
       question.text: Simplify 1,000,000^(1/6) [one million to the power of one sixth].
