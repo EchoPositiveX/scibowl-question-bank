@@ -5,6 +5,7 @@ Newest first. Each entry: date, decision, and why if it isn't obvious.
 ## 2026-12-03: Clearer fractions and roots in plain text (QB-52)
 
 - A fraction in front of a letter is written (3/4)x, a root over more than one number or letter √(2𝑏), and a mixed number with one small fraction, 6⅔% (⁵⁄₁₂ where Unicode has no single character). Plain "6 2/3%" and "√2𝑏" were hard to read on the site (John, 2026-12-03, after seeing site screenshots).
+- Math fixed by hand at the end (the end list) is typed into `corrections.yaml` as verified text. Set 5's blank boxes are minus signs. A power or subscript with no Unicode form is written x^(3/2) or P_T in plain text, and a question that needs real layout (a matrix, subscripts on letters) also gets LaTeX so the site typesets it (John checked these on site screenshots, 2026-12-03). Questions whose PDF prints a blank picture stay flagged.
 - Reviewed transcriptions write powers in their `text` as Unicode too (x², log₅); a power with no Unicode form, such as x^(1/2), stays as written. 2⁴ˣ keeps Unicode's raised x, though it sits a little low in some fonts (John's choice).
 
 ## 2026-12-02: Printed math in question text (QB-52)

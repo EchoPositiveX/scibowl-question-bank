@@ -9,7 +9,7 @@ How this file works:
 
 ## Now
 
-- QB-52 Printed math reads exactly as the PDF prints it in all 16 sets, fixed one kind at a time across every set; each batch is reviewed by John next to the PDF images, becomes regression tests and is released: 1 exponents (done, v1.8.0), 2 and 3 math and chemistry subscripts (log₃, H₂O; done, reviewed together, v1.9.0), 4 square roots (done, v1.10.0), 5 reaction arrows and symbol codes (done, v1.11.0), 6 fractions and equation-editor numbers (done, v1.12.0), 7 the x^2 notation in reviewed transcriptions to x² (done, v1.12.0); still left: the end list of questions fixed by hand, then a final scan; until its batch lands, every question with math the text can't show is flagged needs_review so the site shows its image (plan and open questions: `docs/math-text.md`)
+- QB-52 Printed math reads exactly as the PDF prints it in all 16 sets, fixed one kind at a time across every set; each batch is reviewed by John next to the PDF images, becomes regression tests and is released: 1 exponents (done, v1.8.0), 2 and 3 math and chemistry subscripts (log₃, H₂O; done, reviewed together, v1.9.0), 4 square roots (done, v1.10.0), 5 reaction arrows and symbol codes (done, v1.11.0), 6 fractions and equation-editor numbers (done, v1.12.0), 7 the x^2 notation in reviewed transcriptions to x² (done, v1.12.0), the end list of 50 questions fixed by hand (done, v1.13.0; 3 stay flagged because the PDF is blank); still left: a final scan; until its batch lands, every question with math the text can't show is flagged needs_review so the site shows its image (plan and open questions: `docs/math-text.md`)
 
 ## Later
 

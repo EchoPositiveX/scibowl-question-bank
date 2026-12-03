@@ -32,7 +32,7 @@ in its notes). The work is done when no question carries that note.
 | 2 | Math subscripts (log₃ 10, x₁) | Reviewed with batch 3 by John 2026-12-02: 235 of 259 match after one round of fixes; the rest are below |
 | 3 | Chemistry subscripts (H₂O, SO₄(aq)), reviewed together with batch 2 so both read the same way | Same review as batch 2 |
 | 4 | Square roots, including roots drawn as lines (√, ∛, and √(…) when the root covers more than one term) | Reviewed by John 2026-12-02: 84 match; the rest are below |
-| End | Questions too hard for their batch, fixed one by one by hand, including Set 5's blank boxes | Waiting |
+| End | Questions too hard for their batch, fixed one by one by hand, including Set 5's blank boxes | Reviewed by John 2026-12-03: all 50 typed or checked by hand; 3 stay flagged because the PDF itself is blank |
 | 5 | Reaction arrows (Wingdings "à") and symbol codes | Reviewed by John 2026-12-02: 30 of 31 match; the rest are below |
 | 6 | Fractions, pictures pasted into the text and other leftovers | Reviewed by John 2026-12-03: 109 of 112 match; his 3 notes were fixed and the 5 questions that changed approved from site screenshots |
 | 7 | Reviewed transcriptions that write powers as x^2 | Reviewed by John 2026-12-03: all 65 match |
@@ -171,7 +171,7 @@ rest are flagged, so the site shows the printed image. "End" means fixed by hand
 
 Set 5 prints some minus signs in a Symbol font that shows as an empty box, even in the PDF
 (the text reads "(cid:0)"). The "read as" notes say they are minus signs, but John chose to leave
-them for the end (2026-12-02). These 10 questions are flagged until then:
+them for the end (2026-12-02). These 10 questions were flagged until the end list (now fixed):
 `ms-set05-round1-q21-bonus`, `ms-set05-round1-q21-tossup`, `ms-set05-round11-q21-bonus`, `ms-set05-round12-q22-tossup`, `ms-set05-round13-q20-bonus`, `ms-set05-round14-q16-bonus`, `ms-set05-round16-q06-tossup`, `ms-set05-round3-q18-bonus`, `ms-set05-round9-q10-bonus`, `ms-set05-round9-q16-tossup`.
 
 ## Batch 5: arrows and symbol codes
@@ -217,3 +217,23 @@ the parser: x², 10⁻⁴, sin⁻¹, log₅, Cₚ. LaTeX is unchanged; the websi
 from it. A power with no Unicode form stays as written: x^(1/2), (k)^(−1/3), a^1.5. John
 approved all 65 changed questions (2026-12-03); for two in Set 5 whose PDF prints a blank box,
 the printed answer shows the box is a minus sign.
+
+## End list: fixed by hand
+
+The 53 questions still flagged after batch 7 were typed or checked by hand from the PDF images,
+as `corrections.yaml` entries marked verified, and reviewed by John in two parts (2026-12-03).
+50 now show text instead of the printed image:
+
+- Set 4's pasted pictures and Set 8's symbol-code fractions are typed as the PDF prints them.
+- Set 5's blank boxes are minus signs: the "read as" notes or the printed answers say so for every
+  one but `ms-set05-round12-q22-tossup`, where John chose minus signs for the last two.
+- Powers with no Unicode form are written x^(3/2); a subscript with no Unicode letter is written
+  P_T in the plain text. The site typesets the questions that need it from LaTeX: the matrix in
+  `ms-set06-round7-q01-bonus` and Dalton's law in `ms-set06-round7-q02-tossup` (upright letters,
+  as printed), checked by John on screenshots of the site.
+- Questions that were only flagged for an image the text already matched are unflagged.
+
+Three questions stay flagged, so the site keeps showing the printed image, because the PDF
+itself prints a blank picture where the math belongs: `ms-set04-round6-q18-tossup`,
+`ms-set04-round12-q10-bonus` and `ms-set04-round12-q13-bonus`. What's left is a final run of
+`math_scan` to confirm nothing was missed.
