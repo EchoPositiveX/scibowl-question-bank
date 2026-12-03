@@ -8,6 +8,8 @@ A "mark" is something on the page that a flat line of text can't show by itself:
 - ``arrow``: an arrow, including Wingdings arrows that extract as "à"
 - ``symbol``: a symbol-font character with no real Unicode meaning (private use area),
   a "(cid:NNNN)" code, or the replacement character
+- ``mapped``: a symbol-font code that ``map_symbols`` turned into the character the PDF
+  shows (a Wingdings arrow, a Symbol-font minus, a Cambria Math glyph code)
 
 Marks come from the PDF, not from the parsed text, so a scan of every page lists every
 place the text could be wrong, whether or not anyone has reported it.
@@ -22,6 +24,76 @@ from dataclasses import dataclass
 _HARMLESS_RAISED = set("®™°º˚*")
 _ARROWS = set("→←↔⇌⇒⇄⟶")
 _WINGDINGS_ARROWS = {"", "à"}  # Wingdings right arrow, as code point and as Latin-1
+
+
+# Adobe Symbol font codes, which some PDFs extract as private-use characters U+F0xx.
+_SYMBOL_GREEK = dict(zip("abgdezhqiklmnxprstufcywABGDEZHQIKLMNXPRSTUFCYW",
+                         "αβγδεζηθικλμνξπρστυφχψωΑΒΓΔΕΖΗΘΙΚΛΜΝΞΠΡΣΤΥΦΧΨΩ"))
+_SYMBOL_SIGNS = {0x2D: "−", 0xA3: "≤", 0xAE: "→", 0xB0: "°", 0xB1: "±", 0xB3: "≥", 0xB4: "×",
+                 0xB8: "÷", 0xB9: "≠", 0xD6: "√"}
+# Cambria Math glyph codes that Set 8's equations extract as "(cid:N)": italic letters at two
+# sizes, digits, signs, root signs of three sizes and tall parentheses.
+_CAMBRIA_CIDS = {**{1853 + k: chr(ord("a") + k) for k in range(26)},
+                 **{3028 + k: chr(ord("a") + k) for k in range(26)},
+                 **{2868 + k: str(k) for k in range(10)},
+                 2879: "−", 3397: "+", 3398: "−", 3404: "=", 3493: "√", 3495: "√", 3496: "√",
+                 4666: "(", 4667: ")"}
+_CID = re.compile(r"\(cid:(\d+)\)$")
+
+
+def symbol_text(c: dict) -> str | None:
+    """The character the PDF shows for a symbol-font code, or None if it isn't one we know.
+
+    - Wingdings right arrows (Sets 1 and 3), which extract as U+F0E0 or "à".
+    - Set 3's Symbol font, which numbers its glyphs from "!": "!" is a minus sign, '"' a
+      times sign, and "⏐" plus a private-use piece an absolute-value bar.
+    - Set 4's Cambria Math "!", a root sign.
+    - Adobe Symbol codes as U+F0xx (Set 8's θ, °, √ and minus).
+    - Set 8's Cambria Math glyph codes, "(cid:N)".
+    """
+    t, font = c["text"], c.get("fontname", "")
+    if "Wingdings" in font and t and set(t) <= _WINGDINGS_ARROWS:
+        return "→"
+    if font.endswith("+Symbol"):
+        if t == "!":
+            return "−"
+        if t == '"':
+            return "×"
+        if t.startswith("⏐"):
+            return "|"
+    if "CambriaMath" in font and t == "!":
+        return "√"
+    if len(t) == 1 and 0xF020 <= ord(t) <= 0xF0FF and "Symbol" in font:
+        code = ord(t) - 0xF000
+        return _SYMBOL_SIGNS.get(code) or _SYMBOL_GREEK.get(chr(code))
+    if "Cambria" in font and (m := _CID.match(t)):
+        return _CAMBRIA_CIDS.get(int(m.group(1)))
+    return None
+
+
+def map_symbols(chars: list[dict]) -> None:
+    """Replace known symbol-font codes with the characters the PDF shows, in place, keeping
+    the code under "mapped_from" so the mark scan can check the text shows it."""
+    for c in chars:
+        if "mapped_from" not in c and (real := symbol_text(c)) is not None:
+            c["mapped_from"] = c["text"]
+            c["text"] = real
+
+
+def underlined_signs(page) -> None:
+    """Read "<" or ">" with a short rule drawn under it as "≤" or "≥", in place (Set 2 prints
+    "numbers ≤ 10" as an underlined "<")."""
+    rules = [o for o in page.rects + page.lines if o["bottom"] - o["top"] < 1.5 and o["x1"] - o["x0"] < 15]
+    for c in page.chars:
+        if c["text"] not in "<>" or not c["text"] or "mapped_from" in c:
+            continue
+        width = c["x1"] - c["x0"]
+        for o in rules:
+            overlap = min(o["x1"], c["x1"]) - max(o["x0"], c["x0"])
+            if overlap >= 0.7 * width and c["bottom"] - 3 <= o["top"] <= c["bottom"] + 4:
+                c["mapped_from"] = c["text"] + "_"
+                c["text"] = "≤" if c["text"] == "<" else "≥"
+                break
 
 
 @dataclass
@@ -213,7 +285,9 @@ def find_marks(page_chars: list[dict]) -> list[Mark]:
         t = c["text"]
         kind = None
         font = c.get("fontname", "")
-        if t.startswith("(cid:") or "\ufffd" in t or (_is_private(t) and not set(t) & _WINGDINGS_ARROWS):
+        if "mapped_from" in c:
+            kind = "mapped"
+        elif t.startswith("(cid:") or "\ufffd" in t or (_is_private(t) and not set(t) & _WINGDINGS_ARROWS):
             kind = "symbol"
         elif t == "!" and ("Symbol" in font or "CambriaMath" in font):
             kind = "symbol"  # a math sign (minus, root) that extracts as "!" (Sets 3 and 4)
@@ -380,6 +454,40 @@ def radical_signs(page, radicals: list[Radical]) -> tuple[list[dict], list[dict]
             added.append(dict(first, **line, text="(", x0=x1 + 0.01, x1=x1 + 0.02, width=0.01, fontname="Radical"))
             added.append(dict(last, **line, text=")", x0=last["x1"] + 0.1, x1=last["x1"] + 0.2, width=0.1, fontname="Radical"))
     return added, dropped
+
+
+def glyph_roots(page) -> list[dict]:
+    """Root signs printed as characters, in place, and parentheses to add (Sets 4 and 8).
+
+    - A small 3 or 4 printed in the sign's crook is its index: the sign becomes ∛ or ∜ and the
+      index is blanked ("∜3⁴", not "√⁴3⁴").
+    - A bar drawn from the sign's right edge covers the radicand; one of more than one term
+      gets parentheses, as drawn roots do ("√(x−4)").
+    Returns the "(" and ")" characters to add.
+    """
+    added = []
+    rules = [o for o in page.rects + page.lines if o["bottom"] - o["top"] < 1.5 and o["x1"] - o["x0"] >= 3]
+    chars = page.chars
+    for c in chars:
+        if c["text"] != "√":
+            continue
+        for ix in chars:
+            if (ix["text"] in _INDEXED and ix.get("size", 0) < 0.75 * c.get("size", 0)
+                    and c["x0"] - 1 <= (ix["x0"] + ix["x1"]) / 2 <= c["x0"] + 0.6 * (c["x1"] - c["x0"])
+                    and ix["bottom"] <= c["bottom"] - 2 and ix["top"] >= c["top"] - 6):
+                c["text"] = _INDEXED[ix["text"]]
+                ix["text"] = ""
+                break
+        bar = next((o for o in rules if abs(o["x0"] - c["x1"]) <= 1.5 and abs(o["top"] - c["top"]) <= 3), None)
+        if bar is None:
+            continue
+        under = sorted((x for x in chars if x["text"].strip() and x is not c and x["x0"] >= bar["x0"] - 0.5
+                        and x["x1"] <= bar["x1"] + 1 and abs(_center(x) - _center(c)) <= 4), key=lambda x: x["x0"])
+        if under and _needs_parens("".join(x["text"] for x in under)):
+            first, last = under[0], under[-1]
+            added.append(dict(first, text="(", x0=first["x0"] - 0.02, x1=first["x0"] - 0.01, width=0.01, fontname="Radical"))
+            added.append(dict(last, text=")", x0=last["x1"] + 0.01, x1=last["x1"] + 0.02, width=0.01, fontname="Radical"))
+    return added
 
 
 def find_drawn(page, skip: list | None = None) -> list[Mark]:

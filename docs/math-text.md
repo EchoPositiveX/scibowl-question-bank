@@ -33,8 +33,8 @@ in its notes). The work is done when no question carries that note.
 | 3 | Chemistry subscripts (H₂O, SO₄(aq)), reviewed together with batch 2 so both read the same way | Same review as batch 2 |
 | 4 | Square roots, including roots drawn as lines (√, ∛, and √(…) when the root covers more than one term) | Reviewed by John 2026-12-02: 84 match; the rest are below |
 | End | Questions too hard for their batch, fixed one by one by hand, including Set 5's blank boxes | Waiting |
-| 5 | Reaction arrows (Wingdings "à") and symbol codes | Next |
-| 6 | Fractions, pictures pasted into the text and other leftovers | |
+| 5 | Reaction arrows (Wingdings "à") and symbol codes | Reviewed by John 2026-12-02: 30 of 31 match; the rest are below |
+| 6 | Fractions, pictures pasted into the text and other leftovers | Next |
 | 7 | Reviewed transcriptions that write powers as x^2 | |
 
 Superscripts use the Unicode characters that exist (digits, + − = ( ), and most lowercase
@@ -69,14 +69,14 @@ until its batch fixes it.
 | `ms-set04-round13-q11-tossup` | verified (transcribed) | 7 transcriptions | The answer was updated, but the choices also has exponents and wasn't updated |
 | `ms-set04-round14-q14-tossup` | flagged | 4 square roots | It gets the exponenet, but mess with the fourth root |
 | `ms-set04-round14-q25-tossup` | verified (transcribed) | 7 transcriptions | There are exponenets in the choices that aren't caught |
-| `ms-set05-round1-q21-bonus` | flagged | 5 arrows and symbol codes | same box issue in teh PDF |
+| `ms-set05-round1-q21-bonus` | flagged | end (Set 5 boxes) | same box issue in teh PDF |
 | `ms-set05-round1-q21-tossup` | flagged | 4 square roots | It gets the exponent. There is a box under the square root that is likely wrong, and square root is missed |
-| `ms-set05-round13-q20-bonus` | flagged | 5 arrows and symbol codes | This has boxes as well |
-| `ms-set05-round16-q06-tossup` | flagged | 5 arrows and symbol codes | This has boxes in the question |
+| `ms-set05-round13-q20-bonus` | flagged | end (Set 5 boxes) | This has boxes as well |
+| `ms-set05-round16-q06-tossup` | flagged | end (Set 5 boxes) | This has boxes in the question |
 | `ms-set05-round2-q25-bonus` | verified (transcribed) | 7 transcriptions | The question has exponenets taht arent'changed |
 | `ms-set05-round8-q20-bonus` | flagged | 4 square roots | Exponent is fixed, still an issue with the square root around it |
-| `ms-set05-round9-q10-bonus` | flagged | 5 arrows and symbol codes | This has a box in the PDF |
-| `ms-set05-round9-q16-tossup` | flagged | 5 arrows and symbol codes | This has a box in the PDF |
+| `ms-set05-round9-q10-bonus` | flagged | end (Set 5 boxes) | This has a box in the PDF |
+| `ms-set05-round9-q16-tossup` | flagged | end (Set 5 boxes) | This has a box in the PDF |
 | `ms-set06-round16-q20-tossup` | verified (transcribed) | 7 transcriptions | The exponenets are fixed but there is an issue with fractions in the answer |
 | `ms-set06-round3-q25-bonus` | flagged | 6 fractions, pictures and leftovers | This gets the exponents but there is a fraction that is messed up |
 | `ms-set06-round5-q04-bonus` | flagged | 6 fractions, pictures and leftovers | This question is messed up in many ways |
@@ -105,7 +105,7 @@ and 7) are for a separate fractions pass, as John asked on 2026-12-02.
 | `ms-set03-round-13c-ms-q03-bonus` | flagged | 5 arrows and symbol codes | Fixes the subscript but not the arrow |
 | `ms-set03-round-13c-ms-q15-bonus` | flagged | 6 fractions, pictures and leftovers | Fixes subscript, but still issues with the rest |
 | `ms-set03-round-15c-ms-q01-tossup` | flagged | 5 arrows and symbol codes | Fixes the subscript but not the arrow |
-| `ms-set05-round1-q21-tossup` | flagged | 5 arrows and symbol codes | Fixes one issue, still has the box problem |
+| `ms-set05-round1-q21-tossup` | flagged | end (Set 5 boxes) | Fixes one issue, still has the box problem |
 | `ms-set05-round8-q20-bonus` | flagged | 4 square roots | Still has a square root issue |
 | `ms-set06-round10-q03-bonus` | flagged | 5 arrows and symbol codes | Fixes some but not the arrow |
 | `ms-set06-round12-q12-tossup` | flagged | 6 fractions, pictures and leftovers | fixes the minus, but teh function fraction is not shown correctly |
@@ -115,7 +115,7 @@ and 7) are for a separate fractions pass, as John asked on 2026-12-02.
 | `ms-set06-round2-q04-bonus` | flagged | 6 fractions, pictures and leftovers | This should be a fraction, 1/4, not a sub / superscript issue |
 | `ms-set06-round2-q10-tossup` | flagged | 6 fractions, pictures and leftovers | This should be a fraction, 1/6, not a sub / superscript issue |
 | `ms-set06-round7-q02-tossup` | flagged | 6 fractions, pictures and leftovers | I don't see the answer updated or some of the choices |
-| `ms-set06-round8-q21-bonus` | flagged | 5 arrows and symbol codes | Fixed the subscript, has an arrow issue |
+| `ms-set06-round8-q21-bonus` | flagged | end (by hand): the arrow is drawn with lines | Fixed the subscript, has an arrow issue |
 | `ms-set06-round9-q04-bonus` | verified (transcribed) | 7 transcriptions | This is not correct at all. Needs different parsing |
 | `ms-set07-ms-round-11-q19-bonus` | flagged | 6 fractions, pictures and leftovers | These are parsing the fractions wrong |
 | `ms-set07-ms-round-14-q15-tossup` | flagged | 6 fractions, pictures and leftovers | These are parsing the fraction wrong |
@@ -140,7 +140,7 @@ rest are flagged, so the site shows the printed image. "End" means fixed by hand
 | `ms-set03-round-11c-ms-q07-tossup` | verified (transcribed) | 7 transcriptions | Is the question right? the answer is |
 | `ms-set03-round-12c-ms-q21-bonus` | verified (transcribed) | 7 transcriptions | Is the question right? the answer is |
 | `ms-set03-round-12c-ms-q21-tossup` | verified (transcribed) | 7 transcriptions | Is the question right? the answer is |
-| `ms-set03-round-13c-ms-q15-bonus` | flagged | 5 arrows and symbol codes | I need to see how the answer will look on the web page, this one is messy |
+| `ms-set03-round-13c-ms-q15-bonus` | flagged | end (by hand) | I need to see how the answer will look on the web page, this one is messy |
 | `ms-set03-round-13c-ms-q25-tossup` | flagged | end (by hand) | (no note) |
 | `ms-set03-round-14c-ms-q09-bonus` | verified (transcribed) | 7 transcriptions | Is the question right? the answer is |
 | `ms-set03-round-4c-ms-q11-bonus` | verified (transcribed) | 7 transcriptions | (no note) |
@@ -173,3 +173,21 @@ Set 5 prints some minus signs in a Symbol font that shows as an empty box, even 
 (the text reads "(cid:0)"). The "read as" notes say they are minus signs, but John chose to leave
 them for the end (2026-12-02). These 10 questions are flagged until then:
 `ms-set05-round1-q21-bonus`, `ms-set05-round1-q21-tossup`, `ms-set05-round11-q21-bonus`, `ms-set05-round12-q22-tossup`, `ms-set05-round13-q20-bonus`, `ms-set05-round14-q16-bonus`, `ms-set05-round16-q06-tossup`, `ms-set05-round3-q18-bonus`, `ms-set05-round9-q10-bonus`, `ms-set05-round9-q16-tossup`.
+
+## Batch 5: arrows and symbol codes
+
+Symbol-font codes now read as the characters the PDF shows: Wingdings arrows (Sets 1 and 3),
+Set 3's Symbol-font minus, times and absolute-value bars, Set 4's Cambria Math root, Adobe Symbol
+codes (θ, °, √, minus in Set 8) and Set 8's Cambria Math "(cid:N)" codes. Cambria Math arrows
+that pdfplumber placed on the next line are put back on theirs (Sets 6 and 7), an underlined "<"
+reads as "≤" (Set 2), and a root printed as a character takes its index (∜) and parentheses
+under its bar. John approved 30 of the 31 questions whose site view changed (2026-12-02). The
+4 he marked "solution isn't shown" match how the site handles every printed solution: it is
+kept in `answer.raw`, and showing it is website item WEB-114.
+
+| Question | Shown as | Batch | John's note |
+|---|---|---|---|
+| `ms-set08-round-11-a-q07-bonus` | flagged | waiting for John | Can't tell on this one, too confusing with the red and green |
+
+Still flagged after batch 5: Set 5's blank boxes, Set 6 Round 8 bonus 21 (an arrow drawn with
+lines) and the stacked fractions and pictures for batch 6.
