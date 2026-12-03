@@ -10,6 +10,7 @@ Newest first. Each entry: date, decision, and why if it isn't obvious.
 - Math the text can't show yet (drawn roots, pictures, symbol codes, equation-editor fractions) is flagged needs_review now, so the site shows the image until its batch lands. Details and the waiting list: `docs/math-text.md`.
 - Review pages show each question the way the website shows it (question, choices, answer, or a note that the site shows the printed image), and include only questions whose website view changes. Transcribed questions are left out, since the site shows their checked text (John, 2026-12-02).
 - Questions too hard to fix cleanly in their batch are flagged, so the site shows the image, and listed in `docs/math-text.md` to be fixed by hand at the end. That includes Set 5's blank boxes, which the PDF itself prints as empty boxes where a minus sign belongs (John, 2026-12-02).
+- A printed "(Solution: …)" stays out of `answer.text` (it is kept in `answer.raw`); a question whose only change is that its solution isn't shown counts as matching. Showing solutions on the site is website item WEB-114, not now (John, 2026-12-02).
 - Math and chemistry subscripts (batches 2 and 3) were fixed and reviewed together, so the same rule covers log₃, x₁, V₁/n₁ and H₂O. Stacked fractions are left for their own pass (John, 2026-12-02); until then they stay flagged.
 
 ## 2026-12-02: Answer keys that look wrong

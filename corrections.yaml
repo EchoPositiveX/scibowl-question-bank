@@ -80,6 +80,12 @@ questions:
       quality.notes: ["The x's and exponents are printed in a math font apart from the rest of the line, so the flat text loses where they go; see the image"]
     reason: "The PDF asks to factor x³ + 3x² – 4x – 12 (answer (x – 2)(x + 2)(x + 3)), but the x's are set apart from the rest, so the text reads 'x x x 3 2 / x x x + 3 – 4 – 12.' and '( - 2)( + 2)( + 3)'. Flagged until batch 6 (QB-52) fixes it. Found by John on 2026-12-02."
 
+  - id: ms-set08-round-11-a-q07-bonus
+    set:
+      quality.flags: [needs_review]
+      quality.notes: ["Nested square roots; see the image"]
+    reason: "The text reads √(617+√(48+√256) ), but John couldn't check it on the batch 5 review page (QB-52, 2026-12-02). Flagged until he confirms it matches the PDF."
+
   - id: ms-set06-round1-q16-bonus
     set:
       quality.flags: [needs_review]
