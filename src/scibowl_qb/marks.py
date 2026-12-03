@@ -114,6 +114,10 @@ def script_runs(page_chars: list[dict]):
             base = chars[i - 1]
         elif j < len(chars) and _bigger_beside(last, chars[j]) and -1 <= chars[j]["x0"] - last["x1"] <= 2:
             base = chars[j]
+        elif first["size"] <= 9.5:
+            # Some PDFs write an exponent before its base (the 2 of √4², Set 4): find the base by place.
+            left = [c for c in chars if _bigger_beside(first, c) and -1 <= first["x0"] - c["x1"] <= 4]
+            base = min(left, key=lambda c: first["x0"] - c["x1"]) if left else None
         if base is not None and first["size"] <= base["size"] * 0.85:
             kind = None
             if _center(first) < _center(base) - 1 and not set("".join(c["text"] for c in run)) <= _HARMLESS_RAISED:
@@ -195,6 +199,21 @@ def to_superscript(text: str) -> str | None:
     return "".join(_SUP[ch] for ch in text)
 
 
+def is_symbol_minus(c: dict) -> bool:
+    """Set 5 prints its minus signs in a Symbol font whose glyph extracts as "(cid:0)" (the PDF
+    itself shows an empty box); the "read as" notes beside them say minus."""
+    return c["text"] == "(cid:0)" and "Symbol" in c.get("fontname", "")
+
+
+def symbol_minus_pairs(chars: list[dict]) -> set[int]:
+    """ids of the second box of two side by side, which print as one minus (3x □□ 5 = 3x − 5)."""
+    out = set()
+    for a, b in zip(chars, chars[1:]):
+        if is_symbol_minus(a) and is_symbol_minus(b) and abs(a["top"] - b["top"]) < 1 and -3 <= b["x0"] - a["x1"] <= 2:
+            out.add(id(b))
+    return out
+
+
 def find_marks(page_chars: list[dict]) -> list[Mark]:
     """Every mark on one page."""
     chars = [c for c in page_chars if c["text"] and c["text"] != " "]
@@ -203,6 +222,9 @@ def find_marks(page_chars: list[dict]) -> list[Mark]:
         t = c["text"]
         kind = None
         font = c.get("fontname", "")
+        if is_symbol_minus(c) and not (i + 1 < len(chars) and is_symbol_minus(chars[i + 1])) and not (
+                i > 0 and is_symbol_minus(chars[i - 1])):
+            continue  # a lone box is a minus, written as "−"; a pair stays flagged so someone checks it
         if t.startswith("(cid:") or "\ufffd" in t or (_is_private(t) and not set(t) & _WINGDINGS_ARROWS):
             kind = "symbol"
         elif t == "!" and ("Symbol" in font or "CambriaMath" in font):
@@ -301,7 +323,7 @@ def _needs_parens(body: str) -> bool:
     """A radicand of more than one term needs parentheses, unless the PDF already prints them."""
     if body.startswith("(") and body.endswith(")") and body.count("(") == 1:
         return False
-    return bool(_OPERATOR.search(body)) or "(cid:" in body  # a symbol-font minus (Set 5)
+    return bool(_OPERATOR.search(body)) or "(cid:0)" in body  # a Symbol-font minus (Set 5)
 
 
 def radicand_chars(rad: Radical, chars: list[dict]) -> list[dict]:
