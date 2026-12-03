@@ -20,11 +20,12 @@ def _round(pdf_rel: str) -> dict:
     return {q["id"]: q for q in (to_question(rq) for rq in extract_round(RAW_DIR / pdf_rel, RAW_DIR))}
 
 
-def test_answer_numerator_in_question_is_marked():
-    # Change 0.88 to a fraction: the answer's numerator "22" sits above the ANSWER line.
+def test_answer_numerator_stays_with_its_fraction():
+    # Change 0.88 to a fraction: the answer's numerator "22" sits above the ANSWER line. Since
+    # QB-52 batch 6 the stacked fraction is read whole, so the numerator never reaches the question.
     q = _round("ms/set01/m_round03.pdf")["ms-set01-m-round03-q07-bonus"]
-    assert "needs_review" in q["quality"]["flags"]
-    assert any("ANSWER row" in n for n in q["quality"]["notes"])
+    assert q["question"]["text"] == "Change the decimal 0.88 to a fraction in lowest terms:"
+    assert q["answer"]["text"] == "22/25"
 
 
 def test_plain_questions_are_not_marked():

@@ -178,19 +178,19 @@ questions:
 
   - id: ms-set01-m-round13-q02-tossup
     question:
-      text: "Expand the following expression, giving your answer in standard form: (x − 1/4)^2"
+      text: "Expand the following expression, giving your answer in standard form: (x − 1/4)²"
       latex: "Expand the following expression, giving your answer in standard form: $\\left(x - \\frac{1}{4}\\right)^2$"
     answer:
-      text: "x^2 − x/2 + 1/16"
+      text: "x² − x/2 + 1/16"
       latex: "$x^2 - \\frac{x}{2} + \\frac{1}{16}$"
       accept:
-        - text: "x^2 − (1/2)x + 1/16"
+        - text: "x² − (1/2)x + 1/16"
           latex: "$x^2 - \\frac{1}{2}x + \\frac{1}{16}$"
     reviewed: true
 
   - id: ms-set01-m-round13-q12-tossup
     question:
-      text: "Express the following radical in simplified form for all positive values of x: √(x^2/16)"
+      text: "Express the following radical in simplified form for all positive values of x: √(x²/16)"
       latex: "Express the following radical in simplified form for all positive values of $x$: $\\sqrt{\\left(\\frac{x^2}{16}\\right)}$"
     answer:
       text: "x/4"
@@ -204,15 +204,15 @@ questions:
   # fix with a correction if John agrees it is a source error.
   - id: ms-set01-m-round13-q12-bonus
     question:
-      text: "Add the following rational expressions, giving your answer in reduced form: (6/(2x)) + (3/x^2)"
+      text: "Add the following rational expressions, giving your answer in reduced form: (6/(2x)) + (3/x²)"
       latex: "Add the following rational expressions, giving your answer in reduced form: $\\left(\\frac{6}{2x}\\right) + \\left(\\frac{3}{x^2}\\right)$"
     answer:
-      text: "3(x + 1)/x^2"
+      text: "3(x + 1)/x²"
       latex: "$\\frac{3(x + 1)}{x^2}$"
       accept:
-        - text: "3x + 3/x^2"
+        - text: "3x + 3/x²"
           latex: "$3x + \\frac{3}{x^2}$"
-        - text: "3x + 3x^−2"
+        - text: "3x + 3x⁻²"
           latex: "$3x + 3x^{-2}$"
     reviewed: true
 
@@ -230,16 +230,16 @@ questions:
 
   - id: ms-set01-m-round13-q23-bonus
     question:
-      text: "Arrange the following 4 choices in INCREASING order: 1/√0.2; 0.2^2; 0.2^3; 1/0.2"
+      text: "Arrange the following 4 choices in INCREASING order: 1/√0.2; 0.2²; 0.2³; 1/0.2"
       latex: "Arrange the following 4 choices in INCREASING order: $\\frac{1}{\\sqrt{0.2}}$; $0.2^2$; $0.2^3$; $\\frac{1}{0.2}$"
     answer:
-      text: "0.2^3; 0.2^2; 1/√0.2; 1/0.2"
+      text: "0.2³; 0.2²; 1/√0.2; 1/0.2"
       latex: "$0.2^3$; $0.2^2$; $\\frac{1}{\\sqrt{0.2}}$; $\\frac{1}{0.2}$"
     reviewed: true
 
   - id: ms-set01-m-round14-q16-bonus
     question:
-      text: "Solve the following equation for x: 9x^2 + 12x = −4"
+      text: "Solve the following equation for x: 9x² + 12x = −4"
       latex: "Solve the following equation for $x$: $9x^2 + 12x = -4$"
     answer:
       text: "−2/3"
@@ -248,10 +248,10 @@ questions:
 
   - id: ms-set01-m-round14-q21-bonus
     question:
-      text: "Arrange the following 4 choices in INCREASING order: 0.5/π; √0.5; 0.5^2; ∛5 (read as: the cube root of 5)"
+      text: "Arrange the following 4 choices in INCREASING order: 0.5/π; √0.5; 0.5²; ∛5 (read as: the cube root of 5)"
       latex: "Arrange the following 4 choices in INCREASING order: $\\frac{0.5}{\\pi}$; $\\sqrt{0.5}$; $0.5^2$; $\\sqrt[3]{5}$ (read as: the cube root of 5)"
     answer:
-      text: "0.5/π; 0.5^2; √0.5; ∛5"
+      text: "0.5/π; 0.5²; √0.5; ∛5"
       latex: "$\\frac{0.5}{\\pi}$; $0.5^2$; $\\sqrt{0.5}$; $\\sqrt[3]{5}$"
     reviewed: true
 
@@ -332,10 +332,10 @@ questions:
 
   - id: ms-set01-m-round05-q25-bonus
     question:
-      text: "Giving your answer in exponential form, simplify the following expression: (10^3 × 10^4)/10^2"
+      text: "Giving your answer in exponential form, simplify the following expression: (10³ × 10⁴)/10²"
       latex: "Giving your answer in exponential form, simplify the following expression: $\\frac{10^3 \\times 10^4}{10^2}$"
     answer:
-      text: "10^5"
+      text: "10⁵"
       latex: "$10^5$"
     reviewed: true
 
@@ -359,7 +359,7 @@ questions:
 
   - id: ms-set01-m-round10-q25-bonus
     question:
-      text: "Find the following product and give your answer to the first decimal place: (5/3)(3/5)^2"
+      text: "Find the following product and give your answer to the first decimal place: (5/3)(3/5)²"
       latex: "Find the following product and give your answer to the first decimal place: $\\left(\\frac{5}{3}\\right)\\left(\\frac{3}{5}\\right)^2$"
     answer:
       text: "0.6"
@@ -368,10 +368,10 @@ questions:
 
   - id: ms-set01-m-round13-q18-bonus
     question:
-      text: "Simplify the following completely: (2x^3 x^2)/x^−3"
+      text: "Simplify the following completely: (2x³ x²)/x⁻³"
       latex: "Simplify the following completely: $\\frac{(2x^3x^2)}{x^{-3}}$"
     answer:
-      text: "2x^8"
+      text: "2x⁸"
       latex: "$2x^8$"
     reviewed: true
 
@@ -386,19 +386,19 @@ questions:
 
   - id: ms-set01-m-round14-q01-bonus
     question:
-      text: "Simplify the following completely: −20x^6 y^2 z^3 / 2x^4 y^2 z^2"
+      text: "Simplify the following completely: −20x⁶ y² z³ / 2x⁴ y² z²"
       latex: "Simplify the following completely: $\\frac{-20x^6y^2z^3}{2x^4y^2z^2}$"
     answer:
-      text: "−10x^2 z"
+      text: "−10x² z"
       latex: "$-10x^2z$"
     reviewed: true
 
   - id: ms-set01-m-round14-q11-tossup
     question:
-      text: "Express the following radical in simplified form for all positive values of x and y: √(36x^4 y^6)"
+      text: "Express the following radical in simplified form for all positive values of x and y: √(36x⁴ y⁶)"
       latex: "Express the following radical in simplified form for all positive values of $x$ and $y$: $\\sqrt{(36x^4y^6)}$"
     answer:
-      text: "6x^2 y^3"
+      text: "6x² y³"
       latex: "$6x^2y^3$"
     reviewed: true
 
@@ -426,7 +426,7 @@ questions:
       latex: "$\\sqrt{x}$"
       choice: Y
     choices:
-      W: {text: "3x^2 y", latex: "$3x^2y$"}
+      W: {text: "3x² y", latex: "$3x^2y$"}
       X: {text: "1/2 x", latex: "$\\frac{1}{2}x$"}
       Y: {text: "√x", latex: "$\\sqrt{x}$"}
       Z: {text: "x", latex: "$x$"}
@@ -434,9 +434,9 @@ questions:
 
   - id: ms-set01-m-round18-q08-bonus
     question:
-      text: "Divide and simplify the following, combining like terms: (a^3 − b^3)/(a − b)"
+      text: "Divide and simplify the following, combining like terms: (a³ − b³)/(a − b)"
       latex: "Divide and simplify the following, combining like terms: $\\frac{a^3 - b^3}{a - b}$"
     answer:
-      text: "a^2 + ab + b^2"
+      text: "a² + ab + b²"
       latex: "$a^2 + ab + b^2$"
     reviewed: true

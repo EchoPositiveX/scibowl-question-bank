@@ -70,15 +70,15 @@ questions:
 
   - id: ms-set13-rr2-for-web-q13-tossup
     question:
-      text: "Simplify: x^8 x^4 / x^2 (quantity x to the 8th times x to the 4th divided by x squared)"
+      text: "Simplify: x⁸ x⁴ / x² (quantity x to the 8th times x to the 4th divided by x squared)"
       latex: "Simplify: $\\frac{x^8x^4}{x^2}$ (quantity x to the 8th times x to the 4th divided by x squared)"
     answer:
-      text: "x^10"
+      text: "x¹⁰"
       latex: "$x^{10}$"
       choice: X
     choices:
-      W: {text: "x^16", latex: "$x^{16}$"}
-      X: {text: "x^10", latex: "$x^{10}$"}
-      Y: {text: "x^6", latex: "$x^6$"}
-      Z: {text: "x^4", latex: "$x^4$"}
+      W: {text: "x¹⁶", latex: "$x^{16}$"}
+      X: {text: "x¹⁰", latex: "$x^{10}$"}
+      Y: {text: "x⁶", latex: "$x^6$"}
+      Z: {text: "x⁴", latex: "$x^4$"}
     reviewed: true

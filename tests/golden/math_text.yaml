@@ -1,7 +1,9 @@
 # Questions whose printed math a batch of the QB-45 to QB-51 fix changed, checked by John
 # against their PDF images on the review page (batch 1: exponents, 2026-12-02;
 # batches 2 and 3: subscripts, 2026-12-02; batch 4: square roots, 2026-12-02;
-# batch 5: arrows and symbol codes, 2026-12-02).
+# batch 5: arrows and symbol codes, 2026-12-02;
+# batch 6: fractions and equation-editor numbers, 2026-12-03;
+# batch 7: transcribed powers, 2026-12-03).
 # The text is exactly what the parser must keep producing. `flagged: true` means the question
 # also has math the text can't show yet (a root, fraction or symbol), so the site shows its image.
 questions:
@@ -65,7 +67,7 @@ questions:
   answer: 4 × 10⁵
 - id: ms-set01-m-round05-q25-bonus
   pdf: ms/set01/m_round05.pdf
-  question: 'Giving your answer in exponential form, simplify the following expression: (10^3 × 10^4)/10^2'
+  question: 'Giving your answer in exponential form, simplify the following expression: (10³ × 10⁴)/10²'
   answer: 10⁵
 - id: ms-set01-m-round06-q14-bonus
   pdf: ms/set01/m_round06.pdf
@@ -165,6 +167,10 @@ questions:
   pdf: ms/set01/m_round10.pdf
   question: 'Simplify the following completely: (–2x²y³)³'
   answer: –8x⁶y⁹
+- id: ms-set01-m-round10-q25-bonus
+  pdf: ms/set01/m_round10.pdf
+  question: 'Find the following product and give your answer to the first decimal place: (5/3)(3/5)²'
+  answer: '0.6'
 - id: ms-set01-m-round10-q25-tossup
   pdf: ms/set01/m_round10.pdf
   question: Find the product of (x³ʸ) (x²ʸ)
@@ -216,17 +222,33 @@ questions:
   pdf: ms/set01/m_round12.pdf
   question: 'Provide the prime factors over the integers for the following expression: 25x⁴ – 16y²'
   answer: (5x² + 4y)(5x² – 4y)
+- id: ms-set01-m-round13-q02-tossup
+  pdf: ms/set01/m_round13.pdf
+  question: 'Expand the following expression, giving your answer in standard form: (x − 1/4)²'
+  answer: 'x² – x/2+1/16 (ACCEPT: x² – (1/2)x+1/16)'
 - id: ms-set01-m-round13-q07-tossup
   pdf: ms/set01/m_round13.pdf
   question: 'Express the following square root in its simplest radical form: √27'
   answer: 3√3
+- id: ms-set01-m-round13-q12-bonus
+  pdf: ms/set01/m_round13.pdf
+  question: 'Add the following rational expressions, giving your answer in reduced form: (6/(2x)) + (3/x²)'
+  answer: '(3(x+1))/x² (ACCEPT: 3x + 3/x² or 3x + 3x⁻²)'
+- id: ms-set01-m-round13-q12-tossup
+  pdf: ms/set01/m_round13.pdf
+  question: 'Express the following radical in simplified form for all positive values of x: √(x²/16)'
+  answer: 'x/4 (ACCEPT: (1/4)x)'
 - id: ms-set01-m-round13-q18-bonus
   pdf: ms/set01/m_round13.pdf
-  question: 'Simplify the following completely: (2x^3 x^2)/x^−3'
+  question: 'Simplify the following completely: (2x³ x²)/x⁻³'
   answer: 2x⁸
+- id: ms-set01-m-round13-q23-bonus
+  pdf: ms/set01/m_round13.pdf
+  question: 'Arrange the following 4 choices in INCREASING order: 1/√0.2; 0.2²; 0.2³; 1/0.2'
+  answer: 0.2³; 0.2²; 1/0.2 ; 1/0.2
 - id: ms-set01-m-round14-q01-bonus
   pdf: ms/set01/m_round14.pdf
-  question: 'Simplify the following completely: −20x^6 y^2 z^3 / 2x^4 y^2 z^2'
+  question: 'Simplify the following completely: −20x⁶ y² z³ / 2x⁴ y² z²'
   answer: –10x²z
 - id: ms-set01-m-round14-q06-tossup
   pdf: ms/set01/m_round14.pdf
@@ -239,8 +261,12 @@ questions:
     Z: '7.1'
 - id: ms-set01-m-round14-q11-tossup
   pdf: ms/set01/m_round14.pdf
-  question: 'Express the following radical in simplified form for all positive values of x and y: √(36x^4 y^6)'
+  question: 'Express the following radical in simplified form for all positive values of x and y: √(36x⁴ y⁶)'
   answer: 6x²y³
+- id: ms-set01-m-round14-q16-bonus
+  pdf: ms/set01/m_round14.pdf
+  question: 'Solve the following equation for x: 9x² + 12x = −4'
+  answer: –2/3
 - id: ms-set01-m-round14-q16-tossup
   pdf: ms/set01/m_round14.pdf
   question: 'Which of the following is closest in value to 79²:'
@@ -250,6 +276,10 @@ questions:
     X: '6241'
     Y: '6399'
     Z: '6400'
+- id: ms-set01-m-round14-q21-bonus
+  pdf: ms/set01/m_round14.pdf
+  question: 'Arrange the following 4 choices in INCREASING order: 0.5/π; √0.5; 0.5²; ∛5 (read as: the cube root of 5)'
+  answer: 0.5/π; 0.5²; √0.5; ∛5
 - id: ms-set01-m-round14-q24-tossup
   pdf: ms/set01/m_round14.pdf
   question: 'Knowing that carbon is in group 4 and period 2 on the Periodic Table, give the electron configuration of the carbon atom:'
@@ -285,6 +315,15 @@ questions:
   pdf: ms/set01/m_round16.pdf
   question: 'Find the following product, giving your answer in simplified form: (9xy² + 4)(5xy² – 3)'
   answer: 45x²y⁴ – 7xy² – 12
+- id: ms-set01-m-round16-q09-tossup
+  pdf: ms/set01/m_round16.pdf
+  question: 'Which of the following expressions is NOT a monomial:'
+  answer: Y) √x
+  choices:
+    W: 3x² y
+    X: 1/2 x
+    Y: √x
+    Z: x
 - id: ms-set01-m-round16-q24-tossup
   pdf: ms/set01/m_round16.pdf
   question: 'What is the degree of the following monomial: 12x²y³z⁴'
@@ -346,7 +385,7 @@ questions:
     (Solution: [(0.1)(1 – 2⁶)]/(1 – 2) = 6.3)'
 - id: ms-set01-m-round18-q08-bonus
   pdf: ms/set01/m_round18.pdf
-  question: 'Divide and simplify the following, combining like terms: (a^3 − b^3)/(a − b)'
+  question: 'Divide and simplify the following, combining like terms: (a³ − b³)/(a − b)'
   answer: a² + ab + b²
 - id: ms-set01-m-round18-q10-bonus
   pdf: ms/set01/m_round18.pdf
@@ -398,6 +437,19 @@ questions:
   pdf: ms/set02/sample_questions_r1.pdf
   question: 'Find the value of x² – y² when x = -5 and y = -2:'
   answer: '21'
+- id: ms-set02-sample-questions-r10-q02-tossup
+  pdf: ms/set02/sample_questions_r10.pdf
+  question: 'Factor the following quadratic equation: x² + 6x + 9'
+  answer: x+3 x+3 x+3
+- id: ms-set02-sample-questions-r10-q03-tossup
+  pdf: ms/set02/sample_questions_r10.pdf
+  question: Which of the following is a binomial?
+  answer: Z) x−2
+  choices:
+    W: x²/2
+    X: x² + 5x − 2
+    Y: π
+    Z: x − 2
 - id: ms-set02-sample-questions-r2-q20-bonus
   pdf: ms/set02/sample_questions_r2.pdf
   question: 'Find the value of x² – y² when x = -5 and y = -2:'
@@ -431,13 +483,15 @@ questions:
 - id: ms-set02-sample-questions-r6-q18-tossup
   pdf: ms/set02/sample_questions_r6.pdf
   question: 'Convert the decimal fraction 0.055 into its common fraction:'
-  answer: '(ACCEPT: 55/10³ and 11/200)
-
-    1000'
+  answer: '55/1000 (ACCEPT: 55/10³ and 11/200)'
 - id: ms-set02-sample-questions-r6-q23-bonus
   pdf: ms/set02/sample_questions_r6.pdf
   question: 'Which of the following are rational numbers: -8, -√3 , 1/5, 0, π (pronounced: pie)'
   answer: -8, 1/5, 0
+- id: ms-set02-sample-questions-r6-q23-tossup
+  pdf: ms/set02/sample_questions_r6.pdf
+  question: 'What is the formula for the volume of a sphere of radius R:'
+  answer: (4/3)πR³
 - id: ms-set02-sample-questions-r7-q02-bonus
   pdf: ms/set02/sample_questions_r7.pdf
   question: 'Simplify the following algebraic expression: 3x² + 4 – (3x + 2 – x²)'
@@ -476,6 +530,10 @@ questions:
   pdf: ms/set02/sample_questions_r8.pdf
   question: 'Express the square root of 75 in its simplest radical form:'
   answer: 5√3
+- id: ms-set02-sample-questions-r9-q23-bonus
+  pdf: ms/set02/sample_questions_r9.pdf
+  question: 'Simplify the following equation: 7x²/x³'
+  answer: '7/x (ACCEPT: 7(x)⁻¹)'
 - id: ms-set03-round-10c-ms-q03-bonus
   pdf: ms/set03/Round-10C-MS.pdf
   question: 'Find the sum of all interior angles, in degrees, in a regular hexagon:'
@@ -486,6 +544,10 @@ questions:
   pdf: ms/set03/Round-10C-MS.pdf
   question: 'Name all of the following 4 choices that contain ionic bonds: NaCl; O₂; KBr; CO₂'
   answer: NaCl; KBr
+- id: ms-set03-round-10c-ms-q13-bonus
+  pdf: ms/set03/Round-10C-MS.pdf
+  question: 'Express the following radical in its simplest radical form if all variables represent positive quantities: 5√(16a² b⁴ c)'
+  answer: 20ab²√c
 - id: ms-set03-round-10c-ms-q18-tossup
   pdf: ms/set03/Round-10C-MS.pdf
   question: 'Find the value of the following logarithmic expression: log₂₅ 5'
@@ -522,10 +584,28 @@ questions:
   pdf: ms/set03/Round-11C-MS.pdf
   question: 'Solve the following inequality for x: |2x – 3| < 9 (read as: open absolute value, 2x minus 3, close absolute value, is less than 9)'
   answer: '–3 < x < 6 (ACCEPT: X IS GREATER THAN –3 AND LESS THAN 6)'
+- id: ms-set03-round-11c-ms-q12-tossup
+  pdf: ms/set03/Round-11C-MS.pdf
+  question: 'If k is an integer greater than 1, which of the following is greater than 1:'
+  answer: W) –(–k)³
+  choices:
+    W: '−(−k)³ Read as: negative - open parenthesis - negative k - closed parenthesis - to the third power'
+    X: '−(k)³ Read as: negative - open parenthesis - k - closed parenthesis - to the third power'
+    Y: '(k)^(−1/3) Read as: open parenthesis - k - closed parenthesis - to the negative one-third power'
+    Z: '−|k|³ Read as: negative - open absolute value - k - closed absolute value - to the third power'
 - id: ms-set03-round-11c-ms-q17-bonus
   pdf: ms/set03/Round-11C-MS.pdf
   question: 'Give the third term in the binomial expansion of the following: (x + y)⁵'
   answer: 10x³y²
+- id: ms-set03-round-11c-ms-q17-tossup
+  pdf: ms/set03/Round-11C-MS.pdf
+  question: 'Which of the following is equivalent to the radical expression, √(18¹⁸) Read as: square root of open parenthesis 18 to the 18th power closed parenthesis'
+  answer: Z) 18⁹
+  choices:
+    W: 3³
+    X: 9⁹
+    Y: 18³
+    Z: 18⁹
 - id: ms-set03-round-11c-ms-q22-tossup
   pdf: ms/set03/Round-11C-MS.pdf
   question: 'Factor the following polynomial over the integers: 49x² – 64'
@@ -542,6 +622,10 @@ questions:
   pdf: ms/set03/Round-12C-MS.pdf
   question: 'Expand the following expression, giving your answer in standard binomial form: (4x⁴y² + 3)²'
   answer: 16x⁸y⁴ + 24x⁴y² + 9
+- id: ms-set03-round-12c-ms-q11-tossup
+  pdf: ms/set03/Round-12C-MS.pdf
+  question: 'Remove all negative exponents and simplify the following expression: 4x⁰ y⁻³ z⁴ / 4x'
+  answer: 'z/(xy³) (ACCEPT: z/(y³x))'
 - id: ms-set03-round-13c-ms-q02-tossup
   pdf: ms/set03/Round-13C-MS.pdf
   question: Oxygen released by plants during photosynthesis originates from what substance?
@@ -568,6 +652,10 @@ questions:
   pdf: ms/set03/Round-13C-MS.pdf
   question: 'Expand the following expression, giving your answer in standard binomial form: (4x + 3y)²'
   answer: 16x² + 24xy + 9y²
+- id: ms-set03-round-13c-ms-q25-bonus
+  pdf: ms/set03/Round-13C-MS.pdf
+  question: 'Simplify the following expression if x represents a negative quantity: −(16x⁴)^(1/4)'
+  answer: 2x
 - id: ms-set03-round-14c-ms-q03-bonus
   pdf: ms/set03/Round-14C-MS.pdf
   question: When sulfur dioxide combines with atmospheric water, what acid is ultimately produced that has greatly contributed to the formation of acid rain?
@@ -615,15 +703,9 @@ questions:
 - id: ms-set03-round-14c-ms-q24-bonus
   pdf: ms/set03/Round-14C-MS.pdf
   question: 'In simplest terms, give the 6th term of the geometric sequence whose second term is −3 and whose third term is 3/2:'
-  answer: '–
+  answer: '–3/16
 
-    16
-
-    1 3
-
-    (Solution: aₓ = a(r)ˣ⁻¹; a₆ = 6(− )⁵; a = – )
-
-    2 16'
+    (Solution: aₓ = a(r)ˣ⁻¹; a₆ = 6(−1/2)⁵; a = –3/16)'
 - id: ms-set03-round-14c-ms-q24-tossup
   pdf: ms/set03/Round-14C-MS.pdf
   question: If the fourth term in the binomial expansion of (x + y)⁷ is 35x⁴y³, what is the 5th term?
@@ -660,6 +742,10 @@ questions:
   answer: '78π
 
     (Solution: SA = 2πr² + 2πrh; SA = 2(π)(3²) + 2(π)(3)(10) = 78π)'
+- id: ms-set03-round-15c-ms-q13-tossup
+  pdf: ms/set03/Round-15C-MS.pdf
+  question: 'Solve the following logarithmic equation for x: logₓ 1/25 = −2'
+  answer: '5'
 - id: ms-set03-round-15c-ms-q18-bonus
   pdf: ms/set03/Round-15C-MS.pdf
   question: A rectangular water storage tank measures 30 meters long, 10 meters wide and 12 meters deep. If water is leaking out at a constant rate of 0.5 cubic meters per minute, how many hours will it
@@ -813,6 +899,10 @@ questions:
   pdf: ms/set03/Round-8C-MS.pdf
   question: 'Divide the polynomial, x² + 12x + 32, by the quantity x + 4:'
   answer: x + 8
+- id: ms-set03-round-8c-ms-q25-tossup
+  pdf: ms/set03/Round-8C-MS.pdf
+  question: 'Simplify the following, giving your answer in standard form: (x + x²)/x'
+  answer: '1 + x (ACCEPT: x + 1)'
 - id: ms-set03-round-9c-ms-q07-bonus
   pdf: ms/set03/Round-9C-MS.pdf
   question: What 2 general products are formed by the reaction of hydrochloric acid and sodium hydroxide?
@@ -855,6 +945,10 @@ questions:
   pdf: ms/set04/Round10.pdf
   question: What is the chemical name for the compound Cd(MnO₄)₂?
   answer: CADMIUM PERMANGANATE
+- id: ms-set04-round11-q04-tossup
+  pdf: ms/set04/Round11.pdf
+  question: 'Expressing your answer in exponential form, simplify: (8⁵)(8⁵) (read as: 8 to the fifth times 8 to the fifth).'
+  answer: ''
 - id: ms-set04-round11-q20-bonus
   pdf: ms/set04/Round11.pdf
   question: Name two allotropes of oxygen.
@@ -865,11 +959,24 @@ questions:
     x squared plus 6 pi minus 8).'
   answer: '7x³ - 6x² - 20 + 3 (ACCEPT: OTHER ORDERS OF TERMS)'
   flagged: true
+- id: ms-set04-round13-q08-tossup
+  pdf: ms/set04/Round13.pdf
+  question: Simplify y² y⁻³ (read as y squared times y to the power of negative 3).
+  answer: '1/y ALSO ACCEPT: y⁻1'
 - id: ms-set04-round13-q11-bonus
   pdf: ms/set04/Round13.pdf
   question: 'The radius of the Earth is approximately 6.4 x 10⁶ meters (read as: 6.4 times 10 to the sixth). Giving your answer in scientific notation with one significant digit, what is the surface area
     of Earth in square meters?'
   answer: 5 × 10¹⁴
+- id: ms-set04-round13-q11-tossup
+  pdf: ms/set04/Round13.pdf
+  question: Which of the following values is smallest?
+  answer: Y) 14²
+  choices:
+    W: '200'
+    X: '(−16)² (read as: open parenthesis negative 16 close parenthesis squared)'
+    Y: '14² (read as: 14 squared)'
+    Z: '(120/8)² (read as: open parentheis120 over 8 close parenthesis squared)'
 - id: ms-set04-round13-q15-bonus
   pdf: ms/set04/Round13.pdf
   question: 'Factor completely over the integers: 15y² - y – 6.'
@@ -883,6 +990,15 @@ questions:
   pdf: ms/set04/Round14.pdf
   question: A triangle has an area of 9y² - 9y -10. The base of the triangle is 3y - 5. In terms of y, what is the height of the triangle?
   answer: 6y + 4
+- id: ms-set04-round14-q03-tossup
+  pdf: ms/set04/Round14.pdf
+  question: Which of the following can be equal to positive 4?
+  answer: Z) √4²
+  choices:
+    W: '|−3| × |1| (read as: the absolute value of negative 3 times the absolute value of 1)'
+    X: '2³ (read as: 2 cubed)'
+    Y: '√−16 (read as: the square root of negative 16)'
+    Z: '√(4²) (read as: the square root of 4 squared)'
 - id: ms-set04-round14-q06-bonus
   pdf: ms/set04/Round14.pdf
   question: On a coordinate grid, a dashed line passes through the points (-5, 0) and (0, 5), and everything is shaded beneath that line. What inequality is represented by this image?
@@ -895,6 +1011,15 @@ questions:
   pdf: ms/set04/Round14.pdf
   question: 'What is ∜3⁴ (read as: the fourth root of 3 to the fourth)?'
   answer: '3 (DO NOT ACCEPT: – 3)'
+- id: ms-set04-round14-q25-tossup
+  pdf: ms/set04/Round14.pdf
+  question: Which of the following is a polynomial?
+  answer: Z) a³
+  choices:
+    W: 'a² − 4/a + 3 (read as: a squared minus 4 over a plus 3)'
+    X: '3a² − a⁻² + 1 (read as: 3 a squared minus a to the minus 2 plus one)'
+    Y: '15a² − a^1.5 − 3 (read as: 15 a squared minus a to the 1.5 minus three)'
+    Z: a³
 - id: ms-set04-round15-q01-bonus
   pdf: ms/set04/Round15.pdf
   question: You have a cylinder with a radius of b and a height of (2b + 4). A rectangular prism has the same volume as the cylinder. The rectangular prism has a square base with side lengths of 2b. What
@@ -921,11 +1046,25 @@ questions:
   pdf: ms/set04/Round16.pdf
   question: 'What is the degree of the polynomial 7x²y⁴ + 6x+ 7y + 10 (read as: 7 x squared y to the fourth plus 6 x plus 7 y plus 10)?'
   answer: '6'
+- id: ms-set04-round16-q24-bonus
+  pdf: ms/set04/Round16.pdf
+  question: 'What is one equation in slope intercept form of an asymptote of the hyperbola (x − 3)²/25 − (y + 1)²/49 = 1 read as: the quantity x minus 3 squared over 25 minus the quantity y plus 1 squared
+    over 49 equals 1)?'
+  answer: y = OR y =
 - id: ms-set04-round17-q13-bonus
   pdf: ms/set04/Round17.pdf
   question: 'Assuming all functions are defined, and expressing your answer in simplest form, evaluate (n² + 7n – 8)/(n – 1) x (n² – 4)/(n² + 6n – 16) Read as: open parenthesis n squared plus 7n minus 8
     close parenthesis over open parenthesis n minus 1 close parenthesis times the quantity open parenthesis n squared minus 4 close parenthesis over open parenthesis n squared plus 6n minus 16 close parenthesis.'
   answer: n + 2
+- id: ms-set04-round17-q24-tossup
+  pdf: ms/set04/Round17.pdf
+  question: Which of the following is true about the function y = 6/5 x³ + 4?
+  answer: Z) THE FUNCTION IS NEITHER ODD NOR EVEN
+  choices:
+    W: The function is odd
+    X: The function is even
+    Y: The function is positive
+    Z: The function is neither odd nor even
 - id: ms-set04-round2-q13-bonus
   pdf: ms/set04/Round2.pdf
   question: 'Simplify 8 x 23 + 8 x 7 + 8 x 5 (read as: 8 times 23 plus 8 times 7 plus 8 times 5). Express the answer as a natural number.'
@@ -1011,6 +1150,11 @@ questions:
   pdf: ms/set05/Round12.pdf
   question: An isosceles trapezoid has sides of length 9√2 , 9√2, 30 and y units. Given that the two interior base angles measure 45°, what are all possible values of y in units?
   answer: 12 AND 48
+- id: ms-set05-round12-q22-bonus
+  pdf: ms/set05/Round12.pdf
+  question: 'How many vertical asymptotes does the function f(x) = (x² − 2x − 3)/(x⁴ − 13x² + 36) (read as: f of x equals open parenthesis x squared minus 2x minus 3 close parenthesis over open parenthesis
+    x to the fourth minus 13 x squared plus 36 close parenthesis) have?'
+  answer: '3'
 - id: ms-set05-round12-q22-tossup
   pdf: ms/set05/Round12.pdf
   question: The equation x² (cid:0) 3y²+ 2x (cid:0)(cid:0)4y (cid:0) 8 = 0 graphs as which of the following conic sections?
@@ -1055,6 +1199,15 @@ questions:
   pdf: ms/set05/Round14.pdf
   question: What is the oxidation state of tin in (NH₄)₂SnCl₆?
   answer: '+4'
+- id: ms-set05-round14-q10-tossup
+  pdf: ms/set05/Round14.pdf
+  question: 'If f(x) = 1/x, then f⁻¹(x) (read as: f inverse of x) equals which of the following?'
+  answer: Z) 1/x
+  choices:
+    W: x − 1
+    X: x
+    Y: 1/x²
+    Z: 1/x
 - id: ms-set05-round14-q12-tossup
   pdf: ms/set05/Round14.pdf
   question: Which of the following reactions is NOT an example of oxidation-reduction?
@@ -1126,6 +1279,10 @@ questions:
     X: Carbon dioxide is transformed to sugar
     Y: NADP⁺ is converted to NADPH
     Z: ADP is converted to ATP
+- id: ms-set05-round15-q23-bonus
+  pdf: ms/set05/Round15.pdf
+  question: What are the coordinates of the foci of the hyperbola (x − 3)²/64 − (y + 2)²/36 = 1?
+  answer: (-7, -2) AND (13, -2)
 - id: ms-set05-round15-q25-bonus
   pdf: ms/set05/Round15.pdf
   question: The linear function f(x) contains the points (-1, 7) and (4, 3). What is f(10) in simplest form?
@@ -1139,6 +1296,10 @@ questions:
   question: 'Given f(x) = √x, express a single function g(x) that results from the transformations on f(x) in the following order: a horizontal shift of 5 units to the left, a vertical stretch by a factor
     of 3, and a reflection over the y-axis.'
   answer: g(x) = 3√(-x + 5)
+- id: ms-set05-round16-q20-bonus
+  pdf: ms/set05/Round16.pdf
+  question: If the real functions f and g are defined by f = 1/(x² − 6) and g = √(3x − 9), what is the domain of the composite function f(g(x))?
+  answer: '[3, 5) ∪ (5, ∞) OR ALL x ≥ 3, x ≠ 5'
 - id: ms-set05-round2-q06-bonus
   pdf: ms/set05/Round2.pdf
   question: In simplest radical form, what is the area, in square units, of a right triangle with a hypotenuse length of 12 and one leg with a length of 6?
@@ -1151,6 +1312,14 @@ questions:
   pdf: ms/set05/Round2.pdf
   question: What is the empirical formula of C₆H₁₂O₆?
   answer: CH₂O
+- id: ms-set05-round2-q25-bonus
+  pdf: ms/set05/Round2.pdf
+  question: 'Express the following in standard polynomial form: 5x⁴y⁷ × zy × 11x²z²y (read as: 5x to the fourth y to the seventh times zy times 11 x squared z squared y).'
+  answer: 55x⁶y⁹z³
+- id: ms-set05-round3-q01-bonus
+  pdf: ms/set05/Round3.pdf
+  question: 'What real numbers cannot be part of the domain of the following function: f(x) = x/(x² + 3x − 10) (read as: f of x equals x over open parenthesis x squared plus 3x minus 10 close parenthesis).'
+  answer: -5 AND 2
 - id: ms-set05-round3-q08-bonus
   pdf: ms/set05/Round3.pdf
   question: What is the oxidation state of chromium in K₂Cr₂O₇?
@@ -1162,6 +1331,11 @@ questions:
   answer: '2K(s) + 2H₂O(l) → 2KOH(aq) + H₂(g)
 
     (NOTE: S = SOLID; L = LIQUID; AQ = AQUEOUS; G = GAS)'
+- id: ms-set05-round4-q11-bonus
+  pdf: ms/set05/Round4.pdf
+  question: 'Simplify the following expression completely if the denominator ≠ 0: (x³ + 2x² y + xy²)/(x² + yx) (read as: open parenthesis x cubed plus 2 x squared y plus x y squared close parenthesis over
+    open parenthesis x squared plus yx close parenthesis).'
+  answer: x + y
 - id: ms-set05-round4-q14-tossup
   pdf: ms/set05/Round4.pdf
   question: How many lone pairs of electrons are in NH₃?
@@ -1187,6 +1361,15 @@ questions:
   pdf: ms/set05/Round7.pdf
   question: 'What is the name of the ClO₄⁻ (read as: C-L-O-4 minus) ion?'
   answer: PERCHLORATE
+- id: ms-set05-round7-q06-tossup
+  pdf: ms/set05/Round7.pdf
+  question: 'Which of the following adjectives describes the function: y = 1/(3 − x²) (read as: y equals 1 over open parenthesis 3 minus x squared close parenthesis)?'
+  answer: W) EVEN
+  choices:
+    W: Even
+    X: Odd
+    Y: One-to-one
+    Z: Polynomial
 - id: ms-set05-round7-q17-bonus
   pdf: ms/set05/Round7.pdf
   question: What are the coordinates of the vertex of the parabola with equation y = x² + 6x + 4?
@@ -1213,6 +1396,18 @@ questions:
   pdf: ms/set05/Round9.pdf
   question: 'How many x-intercepts are there in the parabola with the equation: y = 7x² + 4x + 12?'
   answer: '0'
+- id: ms-set06-round1-q02-bonus
+  pdf: ms/set06/Round1.pdf
+  question: The perimeter of a rectangle is equal to 280 meters. The ratio of its length to its width is 5:2. What is the area of the rectangle in square meters?
+  answer: '4000'
+- id: ms-set06-round1-q04-bonus
+  pdf: ms/set06/Round1.pdf
+  question: The volume of cube C is 8 cubic centimeters. Cube D has an edge 3 times the edge of cube C. What is the volume of cube D in cubic centimeters?
+  answer: '216'
+- id: ms-set06-round1-q10-bonus
+  pdf: ms/set06/Round1.pdf
+  question: If ab = 12, a + b = 8, and a is greater than b, what is the value of a – b?
+  answer: '4'
 - id: ms-set06-round1-q21-tossup
   pdf: ms/set06/Round1.pdf
   question: Which of the following is an example of a compound?
@@ -1222,6 +1417,10 @@ questions:
     X: O₃
     Y: HCl
     Z: Cl₂
+- id: ms-set06-round1-q22-bonus
+  pdf: ms/set06/Round1.pdf
+  question: Given a triangle ABC in which side AB = 10 centimeters, side AC = 10 centimeters, and angle A = 72°, what is the measure in degrees of angle B?
+  answer: 54°
 - id: ms-set06-round1-q23-bonus
   pdf: ms/set06/Round1.pdf
   question: Providing your answer in scientific notation with the correct number of significant digits, what is the sum of 1.2 X 10⁻³ and 2.7 X 10⁻⁴?
@@ -1234,10 +1433,18 @@ questions:
   pdf: ms/set06/Round10.pdf
   question: Given the combustion equation 2C₄H₁₀ + 13O₂ → [yields] 8CO₂ + 10H₂O, how many moles of water can be produced by reacting 12.5 moles of C₄H₁₀ with excess oxygen?
   answer: '62.5'
+- id: ms-set06-round10-q04-bonus
+  pdf: ms/set06/Round10.pdf
+  question: Sam is going to sky dive out of a plane that is 8000 feet above sea level. Using g = 32 feet per second squared, find Sam’s height above sea level in feet after he has fallen 10 seconds.
+  answer: '6400'
 - id: ms-set06-round10-q05-tossup
   pdf: ms/set06/Round10.pdf
   question: What type of reaction is 2Al + Fe₂O₃ yields 2Fe + Al₂O₃?
   answer: 'REPLACEMENT (ACCEPT: SINGLE REPLACEMENT OR DISPLACEMENT)'
+- id: ms-set06-round10-q10-bonus
+  pdf: ms/set06/Round10.pdf
+  question: A circular pizza costs $19.99. Given that the diameter of the pizza is 36 centimeters, what is the cost to the nearest whole number of cents of one square centimeter of pizza?
+  answer: '2'
 - id: ms-set06-round10-q14-bonus
   pdf: ms/set06/Round10.pdf
   question: Which of the following has the highest kinetic energy?
@@ -1247,6 +1454,10 @@ questions:
     X: A 35-kilogram cheetah running at 30 meters per second
     Y: An 875-kilogram car traveling at 5 meters per second
     Z: A 148-gram pitched baseball moving at 45 meters per second
+- id: ms-set06-round10-q16-bonus
+  pdf: ms/set06/Round10.pdf
+  question: The first row in a theatre contains 8 seats. Each row contains 2 seats more than the one in front of it. How many total people can sit in the first 6 rows?
+  answer: '78'
 - id: ms-set06-round10-q23-tossup
   pdf: ms/set06/Round10.pdf
   question: Which of the following molecules is an alkene [AL- keen]?
@@ -1256,11 +1467,92 @@ questions:
     X: C₂H₄
     Y: C₃H₈
     Z: C₅H₁₂
+- id: ms-set06-round11-q06-tossup
+  pdf: ms/set06/Round11.pdf
+  question: 'In simplest form, what is the fifth number in the following geometric sequence: 1, -2/3, 4/9, -8/27?'
+  answer: 16/81
+- id: ms-set06-round11-q11-tossup
+  pdf: ms/set06/Round11.pdf
+  question: 'Which of the following values of x makes the following equation true: 2ˣ = 1/8 [2 to the power of x equals one eighth]?'
+  answer: X) -3
+  choices:
+    W: '-4'
+    X: '-3'
+    Y: 1/3
+    Z: '4'
 - id: ms-set06-round12-q06-bonus
   pdf: ms/set06/Round12.pdf
-  question: A tour bus traveled kilometers east, proceeded kilometers south, then kilometers west, and finally kilometers north. In simplest form, how far in kilometers is it from its starting point? 3
-    12 7 7
+  question: A tour bus traveled 3 kilometers east, proceeded 12 kilometers south, then 7 kilometers west, and finally 7 kilometers north. In simplest form, how far in kilometers is it from its starting
+    point?
   answer: √41
+- id: ms-set06-round12-q12-bonus
+  pdf: ms/set06/Round12.pdf
+  question: You have a sugar cone that has a radius of 3 inches, and a height of 8 inches. You drop a perfect sphere of ice cream with a radius of 3 inches onto the cone so that the ball of ice cream is
+    now half in the cone, half out. Providing your answer in terms of pi, what is the volume in cubic inches of the air space left in the cone?
+  answer: 6π
+- id: ms-set06-round12-q12-tossup
+  pdf: ms/set06/Round12.pdf
+  question: 'What values cannot be part of the domain for the following function: f(x) = (𝑥(𝑥 −2))/((𝑥 +3)(𝑥−5)) [f of x equals the fraction with numerator x times the quantity x minus 2 and denominator
+    open parenthesis, x plus 3, close parenthesis, open parenthesis, x minus 5, close parenthesis]?'
+  answer: -3 AND 5
+- id: ms-set06-round12-q20-tossup
+  pdf: ms/set06/Round12.pdf
+  question: Triangle CAT has sides measuring 6 inches, 8 inches, and 10 inches. Triangle DOG has sides measuring 3 inches, 4 inches, and 5 inches. In either order, what is the ratio of the measures of the
+    smallest angles in the two triangles?
+  answer: '1 TO 1 (ACCEPT: 1)'
+- id: ms-set06-round12-q24-bonus
+  pdf: ms/set06/Round12.pdf
+  question: An aquarium is 12 inches long, 10 inches wide, and 10 inches deep. It is filled with 8 inches of water. A rock is dropped into the water, and the water level rises 2 inches. What is the volume
+    of the rock in cubic inches?
+  answer: '240'
+- id: ms-set06-round12-q24-tossup
+  pdf: ms/set06/Round12.pdf
+  question: If 5x + 3y = 8 and 6x + 2y = 10, what is y – x?
+  answer: '-2'
+- id: ms-set06-round13-q04-bonus
+  pdf: ms/set06/Round13.pdf
+  question: What is the fiftieth term in the arithmetic sequence with first term -23 and second term -18?
+  answer: '222'
+- id: ms-set06-round13-q16-bonus
+  pdf: ms/set06/Round13.pdf
+  question: John sails his 10 meter sailboat due west for 10 kilometers, then due north for 7 kilometers, then another 14 kilometers due west. How far in kilometers is John from his original position?
+  answer: '25'
+- id: ms-set06-round13-q16-tossup
+  pdf: ms/set06/Round13.pdf
+  question: To which real number is 𝑖⁸ equivalent?
+  answer: '1'
+- id: ms-set06-round13-q21-bonus
+  pdf: ms/set06/Round13.pdf
+  question: A beam of light passes through a material A, with a refractive index of 1.5, to material B with a refractive index of 1. Which of the following is the critical angle of the light?
+  answer: W) sin⁻¹(2/3)
+  choices:
+    W: sin⁻¹(2/3) [inverse sine of two thirds]
+    X: cos⁻¹(2/3) [inverse cosine of two thirds]
+    Y: cos⁻¹(3/2) [inverse cosine of three halves]
+    Z: sin⁻¹(3/2) [inverse sine of three halves]
+- id: ms-set06-round13-q22-bonus
+  pdf: ms/set06/Round13.pdf
+  question: What are the coordinates of the image of the point (2, -4) after a 90° rotation clockwise around the origin?
+  answer: (-4, -2)
+- id: ms-set06-round13-q22-tossup
+  pdf: ms/set06/Round13.pdf
+  question: A circle of radius r is inscribed in a square. What is the area of the square in terms of r?
+  answer: 4r²
+- id: ms-set06-round14-q04-bonus
+  pdf: ms/set06/Round14.pdf
+  question: 'Find the discriminant of the following equation, and then state the number of rational, irrational, and imaginary solutions, respectively: 6n² + n – 3 = 7 + 2n.'
+  answer: 'DISCRIMINANT = 241; TWO IRRATIONAL SOLUTIONS (ACCEPT: 0 RATIONAL, 2
+
+    IRRATIONAL, 0 IMAGINARY or 0, 2, 0)'
+- id: ms-set06-round14-q04-tossup
+  pdf: ms/set06/Round14.pdf
+  question: 'Which of the following best describes the graph of this system of equations: y = (3/4)x + 2 and y= (4/3)x + 4?'
+  answer: Z) THEY INTERSECT AT ONE POINT
+  choices:
+    W: They are parallel
+    X: They are perpendicular
+    Y: They are skewed
+    Z: They intersect at one point
 - id: ms-set06-round14-q05-bonus
   pdf: ms/set06/Round14.pdf
   question: Using proper chemical nomenclature and indicating the state of each substance as solid, liquid, aqueous [AY-kwee-uhs], or gas, what is a balanced equation for the reaction in which silver nitrate
@@ -1277,10 +1569,28 @@ questions:
     X: NADH
     Y: FAD⁺
     Z: FADH₂
+- id: ms-set06-round14-q10-bonus
+  pdf: ms/set06/Round14.pdf
+  question: A parabola, when graphed on a coordinate plane, has a vertex at (-1, 3) and opens to the right. Which of the following could possibly be the equation for this parabola?
+  answer: Y) x = y² –6y + 8
+  choices:
+    W: x = y² + 2y - 2
+    X: x = y² + 2y + 4
+    Y: x = y² - 6y + 8
+    Z: x = y² - 6y + 10
 - id: ms-set06-round14-q10-tossup
   pdf: ms/set06/Round14.pdf
-  question: What is log_5 625 [log base 5 of 625]?
-  answer: log⁵625
+  question: What is log₅ 625 [log base 5 of 625]?
+  answer: '4'
+- id: ms-set06-round14-q16-tossup
+  pdf: ms/set06/Round14.pdf
+  question: Which of the following is equal to the imaginary number i³?
+  answer: Z) -i
+  choices:
+    W: '-1'
+    X: '1'
+    Y: i
+    Z: -i
 - id: ms-set06-round14-q18-tossup
   pdf: ms/set06/Round14.pdf
   question: What are the two most abundant ions found in seawater?
@@ -1300,6 +1610,52 @@ questions:
     X: NH₄
     Y: N₃
     Z: CN₃
+- id: ms-set06-round14-q22-bonus
+  pdf: ms/set06/Round14.pdf
+  question: 'Classify the following conic section and provide its equation in vertex form: -x² + 10x + y - 21 = 0.'
+  answer: PARABOLA; y = (x – 5)² – 4
+- id: ms-set06-round15-q05-tossup
+  pdf: ms/set06/Round15.pdf
+  question: What is the numerical value of 85² [85 squared]?
+  answer: '7225'
+- id: ms-set06-round15-q11-tossup
+  pdf: ms/set06/Round15.pdf
+  question: In simplest radical form, what is √4/(2√20) [the square root of 4 over the quantity 2 times the square root of 20]?
+  answer: √5/10
+- id: ms-set06-round15-q19-bonus
+  pdf: ms/set06/Round15.pdf
+  question: Which of the following real-number functions is continuous at x = -1?
+  answer: Y) (x² +3x+5)/(x² +3x-4)
+  choices:
+    W: (x + 1)/(x³ + 1) [the fraction with numerator x plus 1 and denominator x cubed plus 1]
+    X: 15/(x + 1) [the fraction with numerator 15 and denominator x plus 1]
+    Y: (x² + 3x + 5)/(x² + 3x - 4) [the fraction with numerator x squared plus 3 x plus 5 and denominator x squared plus 3 x minus 4]
+    Z: √(x³ - 7) [the square root of the quantity x cubed minus 7]
+- id: ms-set06-round15-q25-bonus
+  pdf: ms/set06/Round15.pdf
+  question: The areas on three sides of a box are 6 square inches, 14 square inches, and 21 square inches, respectively. What is the volume of the box in cubic inches?
+  answer: '42'
+- id: ms-set06-round16-q01-bonus
+  pdf: ms/set06/Round16.pdf
+  question: Three fair six sided dice are rolled. Providing your answer as a fraction in lowest terms, what is the probability they will sum to 4?
+  answer: 3/216
+- id: ms-set06-round16-q01-tossup
+  pdf: ms/set06/Round16.pdf
+  question: 'Factor completely over the integers: x³ – 27.'
+  answer: (x – 3)(x² + 3x + 9)
+- id: ms-set06-round16-q06-bonus
+  pdf: ms/set06/Round16.pdf
+  question: What are the vertex, axis of symmetry, and maximum value, respectively, of f(x) = -6x² + 12x – 4?
+  answer: 'VERTEX: (1, 2); AXIS OF SYMMETRY: x = 1; MAXIMUM VALUE: 2'
+- id: ms-set06-round16-q06-tossup
+  pdf: ms/set06/Round16.pdf
+  question: Providing your answer as a fraction in lowest terms, 32 square inches is equal to how many square feet?
+  answer: 2/9
+- id: ms-set06-round16-q12-bonus
+  pdf: ms/set06/Round16.pdf
+  question: Two coins are removed at random and without replacement from a box that contains 2 dimes, 3 nickels, and 1 token coin whose value is 0. Providing your answer as a fraction in lowest terms, what
+    is the probability that the value of one of the two removed coins is five cents more than the value of the other removed coin?
+  answer: 3/5
 - id: ms-set06-round16-q15-bonus
   pdf: ms/set06/Round16.pdf
   question: Infrared spectroscopy is used to help identify various chemical compounds. Each functional group is identified by a peak at a particular wavelength. If a scientist synthesizes a fatty acid in
@@ -1310,19 +1666,87 @@ questions:
     X: A peak indicating a carboxylic acid –OH stretch
     Y: A peak indicating a carbon-carbon double bond
     Z: A peak indicating sp²-hybridized carbon-hydrogen bonds
+- id: ms-set06-round16-q19-bonus
+  pdf: ms/set06/Round16.pdf
+  question: Given that p equals the frequency of the dominant allele and that q equals the frequency of the recessive allele, which of the following equations does NOT correctly represent a Hardy-Weinberg
+    equilibrium?
+  answer: Y)p2 +pq +q2 = 1
+  choices:
+    W: p² + 2pq + q² = 1
+    X: p² + 2pq + q² = (p + q)² [p squared plus 2 p q plus q squared equals, open parenthesis, p plus q, close parenthesis, squared]
+    Y: 2p + pq + 2q = 1
+    Z: p + q = 1
+- id: ms-set06-round16-q20-tossup
+  pdf: ms/set06/Round16.pdf
+  question: Given an ellipse with vertices (10, 0) and (-10, 0) and co-vertices (0, 9) and (0, -9), what is the standard form equation of the ellipse?
+  answer: 𝑥²/100+ 𝑦²/81 = 1
 - id: ms-set06-round16-q23-tossup
   pdf: ms/set06/Round16.pdf
   question: If the pH of a weak acid solution is equal to its pKₐ, what is the ratio of the concentrations of the acid and its conjugate base?
   answer: '1 (ACCEPT: 1 TO 1)'
 - id: ms-set06-round17-q04-bonus
   pdf: ms/set06/Round17.pdf
-  question: 'Quadrilateral ABCD has the following properties: angles D and BCA are right angles, CD = meters, AD = meters, and AB = meters. Expressed in simplest form, what is the length of BC, in meters?
-    7 6 13'
+  question: 'Quadrilateral ABCD has the following properties: angles D and BCA are right angles, CD = 7 meters, AD = 6 meters, and AB = 13 meters. Expressed in simplest form, what is the length of BC, in
+    meters?'
   answer: 2√21
+- id: ms-set06-round17-q04-tossup
+  pdf: ms/set06/Round17.pdf
+  question: What is the eccentricity of the figure with equation x = 2y²?
+  answer: '1'
+- id: ms-set06-round17-q16-bonus
+  pdf: ms/set06/Round17.pdf
+  question: How many positive integer factors does 120 have?
+  answer: '16'
+- id: ms-set06-round17-q21-bonus
+  pdf: ms/set06/Round17.pdf
+  question: Calculate the gravitational acceleration to the nearest whole number of meters per second squared on the surface of a small planet with a mass of 2 x 10²³ kilograms and a radius of 2000 kilometers,
+    given 6.7 x 10⁻¹¹ meters cubed per kilogram second squared as the gravitational constant G.
+  answer: '3'
+- id: ms-set06-round17-q22-bonus
+  pdf: ms/set06/Round17.pdf
+  question: If you travel from your house 15 miles due east, return, then proceed to travel 15 miles due west and return, what are your average speed and the magnitude of your average velocity in miles
+    per hour, if your travels occurred over a 6-hour period?
+  answer: AVERAGE SPEED = 10, MAGNITUDE OF AVERAGE VELOCITY = 0
+- id: ms-set06-round17-q22-tossup
+  pdf: ms/set06/Round17.pdf
+  question: What is the standard form of the equation of the circle with center (-1, 0) and radius 4?
+  answer: (x + 1)² + y² = 16
+- id: ms-set06-round17-q24-bonus
+  pdf: ms/set06/Round17.pdf
+  question: Given a is a fixed real number that is greater than one, how many real numbers b are there such that the equation 𝑎ˣ + 𝑎⁻ˣ = 𝑏 [a to the power of x plus a to the power of negative x equals b]
+    has a unique real solution x?
+  answer: Y) THERE ARE INFINITELY MANY SUCH VALUES OF b
+  choices:
+    W: There are no such values of b
+    X: There is exactly one such value of b
+    Y: There are infinitely many such values of b
+    Z: The number of such values of b depends on the value of a
+- id: ms-set06-round17-q24-tossup
+  pdf: ms/set06/Round17.pdf
+  question: How many real numbers b are there such that the equation 3ˣ + 3⁻ˣ = 𝑏 [3 to the power of x plus 3 to the power of negative x equals b] has a unique real solution x?
+  answer: X) THERE IS EXACTLY ONE SUCH VALUE OF b
+  choices:
+    W: There are no such values of b
+    X: There is exactly one such value of b
+    Y: There are exactly two such values of b
+    Z: There are infinitely many such values of b
 - id: ms-set06-round2-q03-tossup
   pdf: ms/set06/Round2.pdf
   question: What is the molecular formula for magnesium chloride?
   answer: MgCl₂
+- id: ms-set06-round2-q04-bonus
+  pdf: ms/set06/Round2.pdf
+  question: A gumball machine contains 30 green, 14 red, and 12 blue gumballs. Providing your answer as a fraction in lowest terms, if you put enough money in for one gumball, what is the probability that
+    you will get a red gumball?
+  answer: 1/4
+- id: ms-set06-round2-q04-tossup
+  pdf: ms/set06/Round2.pdf
+  question: When 10⁻⁴ is written in decimal form, how many zeroes are to the right of the decimal?
+  answer: '3'
+- id: ms-set06-round2-q10-tossup
+  pdf: ms/set06/Round2.pdf
+  question: Providing your answer as a fraction in lowest terms, what is the probability that, if you toss a standard die once, you roll a two?
+  answer: 1/6
 - id: ms-set06-round2-q11-bonus
   pdf: ms/set06/Round2.pdf
   question: Which of the following is the pH of a substance with a hydronium concentration of 1 × 10⁻¹³ moles per liter?
@@ -1332,6 +1756,18 @@ questions:
     X: '5'
     Y: '9'
     Z: '13'
+- id: ms-set06-round2-q16-tossup
+  pdf: ms/set06/Round2.pdf
+  question: What is the slope of a line passing through the points with coordinates (0, 0) and (4, 8)?
+  answer: '2'
+- id: ms-set06-round2-q22-bonus
+  pdf: ms/set06/Round2.pdf
+  question: Express the product of the two binomials 3x + 4 and 2x +1 in standard polynomial form.
+  answer: 6x² + 11x + 4
+- id: ms-set06-round3-q11-tossup
+  pdf: ms/set06/Round3.pdf
+  question: If |200−𝑥|= 10 [the absolute value of the quantity 200 minus x equals 10], what are the possible values for x?
+  answer: 190 AND 210
 - id: ms-set06-round3-q16-tossup
   pdf: ms/set06/Round3.pdf
   question: Einstein concluded that E = mc², where m is mass and c is speed of light. According to this formula, which of the following statements is true?
@@ -1341,6 +1777,23 @@ questions:
     X: An object at rest cannot possess an amount of energy due to its mass
     Y: All objects have energy of being, or rest mass energy
     Z: Small relativistic objects all propagate at the speed of light
+- id: ms-set06-round3-q19-tossup
+  pdf: ms/set06/Round3.pdf
+  question: Evaluate 12𝑦/(5𝑥) [the fraction with numerator 12 y and denominator 5 x] when y = 2 and x = 0.
+  answer: UNDEFINED
+- id: ms-set06-round3-q25-bonus
+  pdf: ms/set06/Round3.pdf
+  question: For positive values of x, the function f(x) = (𝑥⁶ −𝑥³)/𝑥² [the fraction with numerator x to the sixth minus x cubed and denominator x squared] is which of the following types?
+  answer: W) QUARTIC
+  choices:
+    W: Quartic
+    X: Cubic
+    Y: Hyperbolic
+    Z: Parabolic
+- id: ms-set06-round4-q02-bonus
+  pdf: ms/set06/Round4.pdf
+  question: What is the surface area, in feet squared and to the nearest integer, of a sphere with a radius of 1 foot?
+  answer: '13'
 - id: ms-set06-round4-q07-bonus
   pdf: ms/set06/Round4.pdf
   question: Which of the following represents a synthesis reaction?
@@ -1351,21 +1804,190 @@ questions:
     Y: 2KClO₃ 2KCl + 3O₂
     Z: N₂ + 3H₂ 2NH₃
   flagged: true
+- id: ms-set06-round4-q12-bonus
+  pdf: ms/set06/Round4.pdf
+  question: What is the height in centimeters of a trapezoid for which the two bases measure 13 centimeters and 27 centimeters, and its area is equal to 400 square centimeters?
+  answer: '20'
+- id: ms-set06-round4-q12-tossup
+  pdf: ms/set06/Round4.pdf
+  question: Providing your answer in terms of pi and in centimeters, what is the circumference of a circular disk whose area is 100π square centimeters?
+  answer: 20π
 - id: ms-set06-round4-q20-bonus
   pdf: ms/set06/Round4.pdf
-  question: Given the parallelogram with vertices , and , what are the coordinates of the fourth vertex if the sum of those two coordinates is as small as possible? (2, 6) (8, 6), (7, 2)
-  answer: '( )
-
-    1, 2'
+  question: Given the parallelogram with vertices (2, 6), (8, 6), and (7, 2), what are the coordinates of the fourth vertex if the sum of those two coordinates is as small as possible?
+  answer: (1, 2)
+- id: ms-set06-round4-q20-tossup
+  pdf: ms/set06/Round4.pdf
+  question: Given a triangle FGE, such that GT is one of its medians, if TE = 8, what is the length of FE?
+  answer: '16'
+- id: ms-set06-round4-q24-bonus
+  pdf: ms/set06/Round4.pdf
+  question: The length of rectangle A is 24 centimeters, and the length of rectangle B is 96 centimeters. Given that the two rectangles are similar, what is the ratio of the area of A to the area of B?
+  answer: '1:16 (ACCEPT: 1/16)'
+- id: ms-set06-round5-q04-bonus
+  pdf: ms/set06/Round5.pdf
+  question: 'Consider the following equation: 𝑦 = (24𝑥−36)/𝑥² [y equals open parenthesis 24 x minus 36 close parenthesis over x squared]. When y = 3, what are the possible values for x?'
+  answer: 6 AND 2
+- id: ms-set06-round5-q04-tossup
+  pdf: ms/set06/Round5.pdf
+  question: What is the slope of the line through the points (17, -13) and (17, 8)?
+  answer: 'UNDEFINED (ACCEPT: NO SLOPE)'
+- id: ms-set06-round5-q10-tossup
+  pdf: ms/set06/Round5.pdf
+  question: When sketching the line y = 10x − 10, the line will go through which quadrants?
+  answer: 'I, III, AND IV (ACCEPT: FIRST, THIRD, AND FOURTH)'
 - id: ms-set06-round5-q11-bonus
   pdf: ms/set06/Round5.pdf
   question: Given the balanced chemical equation 4P + 5O₂ yields 2P₂Oₓ, what should x equal?
   answer: '5'
+- id: ms-set06-round5-q16-tossup
+  pdf: ms/set06/Round5.pdf
+  question: The equation 𝑥²/4+ 𝑦²/9 = 1 [x squared over 4 plus y squared over 9 equals 1] has a graph that is an example of which of the following shapes?
+  answer: X) ELLIPSE
+  choices:
+    W: Parabola
+    X: Ellipse
+    Y: Circle
+    Z: Torus
+- id: ms-set06-round5-q22-bonus
+  pdf: ms/set06/Round5.pdf
+  question: Given two coplanar angles whose sides are all noncollinear. What are all of the different numbers of points in which the angles can intersect?
+  answer: 0, 1, 2, 3, AND 4
+- id: ms-set06-round5-q24-bonus
+  pdf: ms/set06/Round5.pdf
+  question: If 273 students, or 7/8 of a graduating class, plan to attend college, how many students are there in the graduating class?
+  answer: '312'
+- id: ms-set06-round5-q24-tossup
+  pdf: ms/set06/Round5.pdf
+  question: If 8 is 20% of a given number, what is 10% of the number?
+  answer: '4'
+- id: ms-set06-round6-q10-bonus
+  pdf: ms/set06/Round6.pdf
+  question: Vince mixed together 9 gallons of Brand A fruit drink and 6 gallons of Brand B fruit drink, which contains 5% juice. What is the percent of fruit juice in Brand A if the mixture contained 11%
+    fruit juice?
+  answer: '15'
 - id: ms-set06-round6-q12-bonus
   pdf: ms/set06/Round6.pdf
-  question: Providing your answer in simplest radical form, if the lengths of one leg and the hypotenuse of a right triangle are meters and meters, respectively, what is the length of the other leg, in
-    meters? 8 16
+  question: Providing your answer in simplest radical form, if the lengths of one leg and the hypotenuse of a right triangle are 8 meters and 16 meters, respectively, what is the length of the other leg,
+    in meters?
   answer: 8√3
+- id: ms-set06-round6-q16-bonus
+  pdf: ms/set06/Round6.pdf
+  question: Given a parallelogram WXYZ, such that angle Z is 80 degrees and angle Y is (11x -10) degrees, solve for x.
+  answer: '10 (DO NOT ACCEPT: 10 DEGREES)'
+- id: ms-set06-round6-q22-bonus
+  pdf: ms/set06/Round6.pdf
+  question: One pair of corresponding sides of two similar polygons has lengths of 12 centimeters and 18 centimeters, respectively. If the perimeter of the smaller polygon is 100 centimeters, what is the
+    perimeter in centimeters of the larger one?
+  answer: '150'
+- id: ms-set06-round6-q22-tossup
+  pdf: ms/set06/Round6.pdf
+  question: Providing your answer in terms of pi, what is the volume in cubic meters of a sphere that has a radius of 1 meter?
+  answer: 4/3π
+- id: ms-set06-round7-q11-bonus
+  pdf: ms/set06/Round7.pdf
+  question: For what value of c does the line -4x + cy = 2 pass through the point with coordinates (2, -3)?
+  answer: '-10/3 (ACCEPT: -3 1/3)'
+- id: ms-set06-round7-q19-bonus
+  pdf: ms/set06/Round7.pdf
+  question: What are the coordinates of the vertex of y = x² + 16x + 70?
+  answer: (-8, 6)
+- id: ms-set06-round7-q25-bonus
+  pdf: ms/set06/Round7.pdf
+  question: 'Solve for v: v² – 2v – 35 = 0.'
+  answer: 7, -5
+- id: ms-set06-round8-q02-bonus
+  pdf: ms/set06/Round8.pdf
+  question: Given that one liter of water weighs one kilogram, providing your answer in terms of pi and in simplest form, what is the weight in kilograms of the water contained in a full cylindrical container
+    with a radius of 50 centimeters and a height of 1 meter?
+  answer: 250π
+- id: ms-set06-round8-q02-tossup
+  pdf: ms/set06/Round8.pdf
+  question: Find the value of c that completes the square of r² + 32r +c .
+  answer: '256'
+- id: ms-set06-round8-q12-bonus
+  pdf: ms/set06/Round8.pdf
+  question: What number is 1/2 of 1/3 of 1/4 of 1/5 of 1,800?
+  answer: '15'
+- id: ms-set06-round8-q20-bonus
+  pdf: ms/set06/Round8.pdf
+  question: Evaluate f(x) = -x³ + 6x + 7 [f of x equals negative x cubed plus 6 x plus 7] at x = 6.
+  answer: '-173'
+- id: ms-set06-round8-q24-tossup
+  pdf: ms/set06/Round8.pdf
+  question: What is the x intercept of the line -3x + y = 3?
+  answer: '(-1, 0) (ACCEPT: -1)'
+- id: ms-set06-round9-q02-bonus
+  pdf: ms/set06/Round9.pdf
+  question: What is the vertex form of the equation y = x² + 16x + 71?
+  answer: y = (x + 8)² + 7
+- id: ms-set06-round9-q02-tossup
+  pdf: ms/set06/Round9.pdf
+  question: A colony of bacteria is growing in a culture under controlled conditions with a doubling period of two days. If, on a given day, there are 100 bacteria present, how many bacteria will there
+    be 8 days later?
+  answer: '1600'
+- id: ms-set06-round9-q04-bonus
+  pdf: ms/set06/Round9.pdf
+  question: Providing your answer in simplest radical form, where does the graph of y = 2x² - 5x - 1 cross the x-axis?
+  answer: (5+√33)/4 AND (5–√33)/4
+- id: ms-set06-round9-q04-tossup
+  pdf: ms/set06/Round9.pdf
+  question: Find g(1) [g of 1] when g(a) = 3³ᵃ⁻² [g of a equals 3 to the power of the quantity 3 a minus 2].
+  answer: '3'
+- id: ms-set06-round9-q16-bonus
+  pdf: ms/set06/Round9.pdf
+  question: What is the slope of a line perpendicular to the line passing through the points with coordinates (-6, 0) and (-2, 3)?
+  answer: -4/3
+- id: ms-set06-round9-q22-bonus
+  pdf: ms/set06/Round9.pdf
+  question: A ball bounces to half its height when dropped from a 20 foot porch. What is the total distance, in feet, the ball will have traveled when it hits the ground for the third time?
+  answer: '50'
+- id: ms-set06-round9-q22-tossup
+  pdf: ms/set06/Round9.pdf
+  question: What is the interior angle sum in degrees in a regular dodecagon?
+  answer: '1800° (ACCEPT: 1800 WITHOUT DEGREE SIGN)'
+- id: ms-set07-ms-round-1-q03-tossup
+  pdf: ms/set07/MS_Round-1.pdf
+  question: What is the slope of a line parallel to the line 3x – y = 8?
+  answer: '3'
+- id: ms-set07-ms-round-1-q09-bonus
+  pdf: ms/set07/MS_Round-1.pdf
+  question: Given points A with coordinates (5, k), B with coordinates (2, 0), and C with coordinates (-2, 6), what is the value of k for which the measure of angle ABC = 90°?
+  answer: W) 2
+  choices:
+    W: '2'
+    X: ½
+    Y: '-2'
+    Z: '-3'
+- id: ms-set07-ms-round-1-q15-bonus
+  pdf: ms/set07/MS_Round-1.pdf
+  question: Find all real numbers that satisfy the inequality |3−2𝑥| > 7 [the absolute value of the quantity 3 minus 2 x is greater than 7].
+  answer: x < -2 OR x > 5 (MUST GIVE BOTH ANSWERS)
+- id: ms-set07-ms-round-10-q05-bonus
+  pdf: ms/set07/MS_Round-10.pdf
+  question: If the area of a sector of a circle with a central angle of 60º is 24π, what is the radius of the circle?
+  answer: '12'
+- id: ms-set07-ms-round-10-q12-bonus
+  pdf: ms/set07/MS_Round-10.pdf
+  question: In degrees, what is the supplement of the complement of x + 20°?
+  answer: 110 + x
+- id: ms-set07-ms-round-10-q16-bonus
+  pdf: ms/set07/MS_Round-10.pdf
+  question: If a square inscribed in a circle has a side length equal to 8 inches, what is the area in square inches inside the circle but outside the square?
+  answer: 32π – 64
+- id: ms-set07-ms-round-10-q23-bonus
+  pdf: ms/set07/MS_Round-10.pdf
+  question: What is the equation, in slope intercept form, of the perpendicular bisector of the segment whose endpoints are (-3, 5) and (7, 9)?
+  answer: 𝑦 = −(5/2)𝑥+12
+- id: ms-set07-ms-round-11-q01-bonus
+  pdf: ms/set07/MS_Round-11.pdf
+  question: If x, y, and z are three consecutive integers with x < y < z, evaluate the product (x - y)(x - z)(y - z) [open parenthesis x minus y close parenthesis open parenthesis x minus z close parenthesis
+    open parenthesis y minus z close parenthesis] .
+  answer: −2
+- id: ms-set07-ms-round-11-q01-tossup
+  pdf: ms/set07/MS_Round-11.pdf
+  question: Assuming that a and b are non-negative, simplify √(72𝑎⁴𝑏³) [the square root of the quantity 72 a to the fourth b cubed].
+  answer: 6𝑎²𝑏√(2𝑏)
 - id: ms-set07-ms-round-11-q03-bonus
   pdf: ms/set07/MS_Round-11.pdf
   question: Which of the following electron configurations represents an excited state energy level?
@@ -1375,10 +1997,31 @@ questions:
     X: '[He]2s²2p⁴3s¹'
     Y: '[Ne]3s²'
     Z: '[Ne]3s²3p⁶'
+- id: ms-set07-ms-round-11-q07-tossup
+  pdf: ms/set07/MS_Round-11.pdf
+  question: Providing your answer in scientific notation, simplify the quotient 240,000/(2×10⁻⁶) [240 thousand over open parenthesis 2 times 10 to the power of negative 6 close parenthesis].
+  answer: 1.2×10¹¹
+- id: ms-set07-ms-round-11-q13-tossup
+  pdf: ms/set07/MS_Round-11.pdf
+  question: Evaluate cos60°(sin45°) [cosine of 60 degrees times sine of 45 degrees].
+  answer: √2/4
 - id: ms-set07-ms-round-11-q15-bonus
   pdf: ms/set07/MS_Round-11.pdf
   question: What is the length in units of the longest diagonal of a cube whose edge measures 5 units?
   answer: 5√3
+- id: ms-set07-ms-round-11-q19-bonus
+  pdf: ms/set07/MS_Round-11.pdf
+  question: If 150% of 5c is b, what percentage of 2b is c?
+  answer: X) 6⅔%
+  choices:
+    W: 5½%
+    X: 6⅔%
+    Y: 15%
+    Z: 75%
+- id: ms-set07-ms-round-11-q19-tossup
+  pdf: ms/set07/MS_Round-11.pdf
+  question: Determine the value of the function (f/g)(4) [f over g of 4], if f(x) = x² + 2x and g(x) = 3x - 5.
+  answer: '24/7 (ACCEPT: 3 3/7)'
 - id: ms-set07-ms-round-11-q20-bonus
   pdf: ms/set07/MS_Round-11.pdf
   question: Light with a frequency of 7.5 x 10¹⁴ hertz strikes a plate. What is this light’s wavelength, to the nearest 100 nanometers?
@@ -1387,13 +2030,39 @@ questions:
   pdf: ms/set07/MS_Round-12.pdf
   question: In the coordinate plane, the coordinates of P are (1, 4) and the coordinates of Q are (5, 0). What are the coordinates of the midpoint of segment PQ?
   answer: (3, 2)
+- id: ms-set07-ms-round-12-q09-bonus
+  pdf: ms/set07/MS_Round-12.pdf
+  question: 'Solve the following equation for x over the real numbers: x² + 8x = 4.'
+  answer: −4±2√5
+- id: ms-set07-ms-round-12-q21-bonus
+  pdf: ms/set07/MS_Round-12.pdf
+  question: Find all points of intersection of the graphs of the two equations x² + y² = 20 and x - y = 2.
+  answer: (4, 2) AND (-2,-4)
+- id: ms-set07-ms-round-12-q21-tossup
+  pdf: ms/set07/MS_Round-12.pdf
+  question: If x lies between 1 and 2, which of the following is the smallest?
+  answer: X) −𝑥²
+  choices:
+    W: -1/x
+    X: -x²
+    Y: -x
+    Z: -√x
+- id: ms-set07-ms-round-13-q02-tossup
+  pdf: ms/set07/MS_Round-13.pdf
+  question: Two perpendicular lines are represented by the equations 2–x 3y= 6 and 6x + ky = 4. What is the value of k?
+  answer: X) 4
+  choices:
+    W: '-4'
+    X: '4'
+    Y: '-9'
+    Z: '9'
 - id: ms-set07-ms-round-13-q08-bonus
   pdf: ms/set07/MS_Round-13.pdf
   question: What is the fourth vertex, K, of parallelogram HIJK, if point H is (-2, -3), point I is (4, 4), and point J is (6, 7)?
   answer: Y) (0, 0)
 - id: ms-set07-ms-round-13-q20-tossup
   pdf: ms/set07/MS_Round-13.pdf
-  question: What is the coefficient of x² in the expansion of [open parenthesis 2 x minus 3 close parenthesis cubed]? 3 (2𝑥−3)
+  question: What is the coefficient of x² in the expansion of (2𝑥−3)³ [open parenthesis 2 x minus 3 close parenthesis cubed]?
   answer: '-36'
 - id: ms-set07-ms-round-14-q02-bonus
   pdf: ms/set07/MS_Round-14.pdf
@@ -1415,6 +2084,19 @@ questions:
   pdf: ms/set07/MS_Round-14.pdf
   question: The midpoint of a segment is the point (-1, 5). If one endpoint of the segment is (-3, 2), what are the coordinates of the other endpoint?
   answer: (1, 8)
+- id: ms-set07-ms-round-14-q15-tossup
+  pdf: ms/set07/MS_Round-14.pdf
+  question: 'Solve the following equation for x over the real numbers: 8ˣ = 16 [8 to the power of x equals 16]?'
+  answer: Y) 4/3
+  choices:
+    W: 1/2
+    X: 3/4
+    Y: 4/3
+    Z: '2'
+- id: ms-set07-ms-round-14-q21-bonus
+  pdf: ms/set07/MS_Round-14.pdf
+  question: Given that x is positive, x – y = 4 and xy = 60, what is x + y?
+  answer: '16'
 - id: ms-set07-ms-round-15-q01-tossup
   pdf: ms/set07/MS_Round-15.pdf
   question: In a milliliter of seawater one might expect to find 10⁴ members of the SAR11 clade of marine bacteria. Expressing your answer in scientific notation, how many SAR11 bacteria would one expect
@@ -1429,6 +2111,19 @@ questions:
     X: 10²⁰
     Y: 10⁴⁰
     Z: 10¹⁰⁰
+- id: ms-set07-ms-round-15-q10-bonus
+  pdf: ms/set07/MS_Round-15.pdf
+  question: If f(x) = x² + 2x for x > 0, and g(x) = 2x - 5, determine the value of g⁻¹(f⁻¹(15)) [g inverse of f inverse of 15].
+  answer: '4'
+- id: ms-set07-ms-round-15-q16-tossup
+  pdf: ms/set07/MS_Round-15.pdf
+  question: The product of two polynomials is x⁵ - 1. One of the polynomials is x - 1. What is the other polynomial?
+  answer: Y) 𝑥⁴+𝑥³+𝑥²+𝑥+1
+  choices:
+    W: x⁴ - x³ + x² - x + 1
+    X: x⁴ - x² + 1
+    Y: x⁴ + x³ + x² + x + 1
+    Z: x⁴ + x² + 1
 - id: ms-set07-ms-round-15-q21-bonus
   pdf: ms/set07/MS_Round-15.pdf
   question: What form of nitrogen results from the reactions catalyzed by denitrifying bacteria?
@@ -1437,6 +2132,10 @@ questions:
   pdf: ms/set07/MS_Round-15.pdf
   question: Determine the area in square units for a triangle whose sides have lengths 7, 8, and 9 units, respectively.
   answer: 12√5
+- id: ms-set07-ms-round-3-q01-tossup
+  pdf: ms/set07/MS_Round-3.pdf
+  question: What is the x-intercept of the graph with equation y = 7?
+  answer: THERE IS NONE
 - id: ms-set07-ms-round-3-q06-tossup
   pdf: ms/set07/MS_Round-3.pdf
   question: A proton exchange membrane fuel cell exchanges which of the following ions?
@@ -1446,12 +2145,99 @@ questions:
     X: Cl⁻
     Y: H⁺
     Z: Al
+- id: ms-set07-ms-round-3-q07-bonus
+  pdf: ms/set07/MS_Round-3.pdf
+  question: For what value of k does kx + 7y = 10 have a slope of 3?
+  answer: '-21'
 - id: ms-set07-ms-round-3-q20-bonus
   pdf: ms/set07/MS_Round-3.pdf
   question: Electromagnetic radiation that has a wavelength of 10⁻⁴ meters is in which region of the spectrum?
   answer: 'INFRARED (ACCEPT: INFRARED REGION, INFRARED BAND, IR, IR REGION,
 
     AND IR BAND)'
+- id: ms-set07-ms-round-3-q20-tossup
+  pdf: ms/set07/MS_Round-3.pdf
+  question: A student is standing in an elevator that is moving. Taking upward to be positive and downward to be negative, which of the following could NOT be true?
+  answer: 'W) THE STUDENT HAS A VELOCITY EQUAL TO ZERO AND A POSITIVE
+
+    ACCELERATION VECTOR'
+  choices:
+    W: The student has a velocity equal to zero and a positive acceleration vector
+    X: The student has an acceleration equal to zero and a positive velocity vector
+    Y: The student has a positive acceleration vector and a negative velocity vector
+    Z: The student has a negative acceleration vector and is slowing down
+- id: ms-set07-ms-round-4-q03-bonus
+  pdf: ms/set07/MS_Round-4.pdf
+  question: What is the total surface area of a cylinder with a base radius of 2 and a height equal to the diameter of the base?
+  answer: 24π
+- id: ms-set07-ms-round-4-q09-tossup
+  pdf: ms/set07/MS_Round-4.pdf
+  question: 'Simplify the following, if y is not equal to 1: y/(y - 1) – 1/(y - 1) [y over open parenthesis y minus 1 close parenthesis minus 1 over the quantity y minus 1].'
+  answer: '1'
+- id: ms-set07-ms-round-4-q16-tossup
+  pdf: ms/set07/MS_Round-4.pdf
+  question: Subtract -97 + a from 3 + a.
+  answer: '100'
+- id: ms-set07-ms-round-4-q21-tossup
+  pdf: ms/set07/MS_Round-4.pdf
+  question: If the point (-2, y) lies on the line with equation 5x + 3y = 5, what is the value of y?
+  answer: Z) 5
+  choices:
+    W: '-5'
+    X: -5/3
+    Y: 3/5
+    Z: '5'
+- id: ms-set07-ms-round-5-q02-tossup
+  pdf: ms/set07/MS_Round-5.pdf
+  question: 'Express the following product in scientific notation: (4×10⁸)(8×10⁻³) [4 times 10 to the 8th times 8 times 10 to the negative 3].'
+  answer: 3.2×10⁶
+- id: ms-set07-ms-round-5-q08-tossup
+  pdf: ms/set07/MS_Round-5.pdf
+  question: 'Solve the following equation for x over the real numbers: x⁻² = 81.'
+  answer: 𝑥 = ±1/9
+- id: ms-set07-ms-round-5-q20-tossup
+  pdf: ms/set07/MS_Round-5.pdf
+  question: If a and b are two rational numbers such that a < b, then which of the following is true about (a+b)/2?
+  answer: X) IT IS BETWEEN A AND B
+  choices:
+    W: It is less than both a and b
+    X: It is between a and b
+    Y: It is greater than both a and b
+    Z: Its size relative to a and b can’t be determined from the given information
+- id: ms-set07-ms-round-6-q10-bonus
+  pdf: ms/set07/MS_Round-6.pdf
+  question: In terms of n, what is the number of diagonals that can be drawn from any one vertex of a convex polygon with n sides?
+  answer: n– 3
+- id: ms-set07-ms-round-6-q10-tossup
+  pdf: ms/set07/MS_Round-6.pdf
+  question: On the graph of the function y = (x + 2)², what is the x-value of the point with the least y-value?
+  answer: W) -2
+  choices:
+    W: '-2'
+    X: '0'
+    Y: '2'
+    Z: '4'
+- id: ms-set07-ms-round-6-q16-bonus
+  pdf: ms/set07/MS_Round-6.pdf
+  question: For the equation y = x² + 6x – 3, what is the axis of symmetry of its graph?
+  answer: x = -3
+- id: ms-set07-ms-round-6-q23-bonus
+  pdf: ms/set07/MS_Round-6.pdf
+  question: What are the coordinates for the point of intersection in the first quadrant of the graphs with equations xy =4 and y =x +3?
+  answer: (1, 4)
+- id: ms-set07-ms-round-6-q23-tossup
+  pdf: ms/set07/MS_Round-6.pdf
+  question: Providing your answer in slope intercept form, what is the equation of the line passing through the points (6, -5) and (2, 7)?
+  answer: y= -3x + 13
+- id: ms-set07-ms-round-7-q07-tossup
+  pdf: ms/set07/MS_Round-7.pdf
+  question: 'Solve for x over the real numbers: |𝑥−5| ≧ −7 [the absolute value of the quantity x minus 5 is greater than or equal to negative 7.'
+  answer: Z) ALL REAL NUMBERS
+  choices:
+    W: x > -2
+    X: 𝑥 ≧ −2 and 𝑥 ≦ 12
+    Y: Null set
+    Z: All real numbers
 - id: ms-set07-ms-round-7-q09-tossup
   pdf: ms/set07/MS_Round-7.pdf
   question: 'Which of the following types of reaction is represented by the example: N₂ + 3H₂ → [yields] 2NH₃?'
@@ -1461,6 +2247,24 @@ questions:
     X: Combustion
     Y: Synthesis
     Z: Substitution
+- id: ms-set07-ms-round-7-q13-bonus
+  pdf: ms/set07/MS_Round-7.pdf
+  question: If (x – y)/(x + y) = 2/3, what is the ratio of x to y?
+  answer: W) 5:1
+  choices:
+    W: '5:1'
+    X: '5:3'
+    Y: '3:5'
+    Z: '1:5'
+- id: ms-set07-ms-round-7-q13-tossup
+  pdf: ms/set07/MS_Round-7.pdf
+  question: A side of a square is represented by (x - 5). Which of the following expressions represents the area of the square?
+  answer: Y) x² – 10x + 25
+  choices:
+    W: x² - 25
+    X: x² + 25
+    Y: x² - 10x + 25
+    Z: x² + 10x + 25
 - id: ms-set07-ms-round-7-q17-tossup
   pdf: ms/set07/MS_Round-7.pdf
   question: Which of the following is NOT one of the functions of water in photosynthesis?
@@ -1483,18 +2287,60 @@ questions:
     X: H₂O
     Y: C₆H₁₂O₂
     Z: Photons
+- id: ms-set07-ms-round-7-q19-bonus
+  pdf: ms/set07/MS_Round-7.pdf
+  question: A square with sides of length x + 2 and an equilateral triangle with sides of length 2x have equal perimeters. What is the value of x?
+  answer: '4'
+- id: ms-set07-ms-round-8-q03-bonus
+  pdf: ms/set07/MS_Round-8.pdf
+  question: 'Solve the following equation for x over the real numbers: 1/x² = 25?'
+  answer: '1/5 AND -1/5 (ACCEPT: 0.2 AND -0.2)'
+- id: ms-set07-ms-round-8-q03-tossup
+  pdf: ms/set07/MS_Round-8.pdf
+  question: If x/2, x/5, and x/7 are whole numbers, x may be which of the following?
+  answer: X) 70
+  choices:
+    W: '20'
+    X: '70'
+    Y: '100'
+    Z: '8000'
+- id: ms-set07-ms-round-8-q10-bonus
+  pdf: ms/set07/MS_Round-8.pdf
+  question: 'To be able to quantify the energy produced by a solar collector, the following formula is utilized: Q = (m)(Cₚ)(Tᵣ - Tₛ) [Q equals m times C sub p times the quantity T sub r minus T sub s],
+    where Q is the collector heat rate; m is the mass flowrate, Cₚ is the specific heat, Tᵣ is the temperature of the liquid in the return path, and Tₛ is the temperature of the liquid in the supply path.
+    Using 3000 operating hours in a year, compute the yearly heat rate production in kilojoules of a solar collector if m = 2 kilograms per hour, Cₚ = 4 kilojoules over kilograms Kelvin, Tᵣ = 425 Kelvin,
+    and Tₛ = 375 Kelvin.'
+  answer: 1,200,000
 - id: ms-set07-ms-round-8-q21-bonus
   pdf: ms/set07/MS_Round-8.pdf
   question: What is the geometric mean of 8 and 4?
   answer: 4√2
 - id: ms-set07-ms-round-9-q09-tossup
   pdf: ms/set07/MS_Round-9.pdf
-  question: What is the equation of the line tangent to the circle x y at the point with coordinates (3, 0)? 2 2 + = 9
-  answer: x
+  question: What is the equation of the line tangent to the circle x² + y² = 9 at the point with coordinates (3, 0)?
+  answer: x = 3
 - id: ms-set07-ms-round-9-q13-tossup
   pdf: ms/set07/MS_Round-9.pdf
   question: A single-cell organism, Escherichia coli [e-schuh-ri-KEE-uh koh-LY], contains DNA molecules of about 5 X 10⁶ nucleotides [NOO-klee-uh-tyds]. What is the shape of nuclear material in E. coli?
   answer: CIRCULAR
+- id: ms-set07-ms-round-9-q15-bonus
+  pdf: ms/set07/MS_Round-9.pdf
+  question: A jar contains 50 buttons. Exactly 10% are green, 20% are blue, 30% are yellow, and the rest are orange. What is the probability of randomly picking first a blue button, replacing it, and then
+    picking an orange button?
+  answer: '2/25 (ACCEPT: 0.08 OR 8%)'
+- id: ms-set07-ms-round-9-q15-tossup
+  pdf: ms/set07/MS_Round-9.pdf
+  question: Find the value of k for which the quadratic equation x² - x + k = 0 has a repeated root.
+  answer: k =¼
+- id: ms-set07-ms-round-9-q21-tossup
+  pdf: ms/set07/MS_Round-9.pdf
+  question: Two raised to what power is equal to 4ˣ ÷ 1/8 [4 to the power of x divided by one eighth]?
+  answer: Y) 2x + 3
+  choices:
+    W: 2x - 6
+    X: 2x - 3
+    Y: 2x + 3
+    Z: 2x + 6
 - id: ms-set08-round-1-a-q07-bonus
   pdf: ms/set08/Round-1-A.pdf
   question: How many positive integers are between √3 and√82?
@@ -1577,6 +2423,10 @@ questions:
     X: '0.5'
     Y: '1'
     Z: '5'
+- id: ms-set08-round-13-a-q16-bonus
+  pdf: ms/set08/Round-13-A.pdf
+  question: 'Solve for x: 2⁴ˣ = 1/16 [2 to the 4x power equals 1/16].'
+  answer: '-1'
 - id: ms-set08-round-14-a-q10-tossup
   pdf: ms/set08/Round-14-A.pdf
   question: What is the remainder when 6⁴ [6 raised to the power of 4] is divided by 5?
@@ -1597,9 +2447,9 @@ questions:
 - id: ms-set08-round-15-a-q12-tossup
   pdf: ms/set08/Round-15-A.pdf
   question: If √x = √a +√b [the square root of x equals the square root of a plus the square root of b], then which of the following is equivalent to x?
-  answer: W) a + b + 2√ab
+  answer: W) a + b + 2√(ab)
   choices:
-    W: a + b+ 2√ab [a plus b plus two times the square root of the product of a and b]
+    W: a + b+ 2√(ab) [a plus b plus two times the square root of the product of a and b]
     X: a +b +2ab [a plus b plus two a b]
     Y: a +b +ab [a plus b plus a b]
     Z: a + b [a plus b]
@@ -2833,6 +3683,15 @@ questions:
     X: methane
     Y: H₂
     Z: NACl
+- id: ms-set13-rr2-for-web-q13-tossup
+  pdf: ms/set13/rr2_for_web.pdf
+  question: 'Simplify: x⁸ x⁴ / x² (quantity x to the 8th times x to the 4th divided by x squared)'
+  answer: Y) x⁶
+  choices:
+    W: x¹⁶
+    X: x¹⁰
+    Y: x⁶
+    Z: x⁴
 - id: ms-set13-rr2-for-web-q20-bonus
   pdf: ms/set13/rr2_for_web.pdf
   question: What aqueous acid primarily results from the production of acid rain?

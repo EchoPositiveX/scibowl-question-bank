@@ -76,7 +76,7 @@ questions:
 
   - id: ms-set08-round-13-a-q16-bonus
     question:
-      text: "Solve for x: 2^(4x) = 1/16 [2 to the 4x power equals 1/16]."
+      text: "Solve for x: 2⁴ˣ = 1/16 [2 to the 4x power equals 1/16]."
       latex: "Solve for $x$: $2^{4x} = \\frac{1}{16}$ \\textbf{[2 to the 4x power equals 1/16]}."
     answer:
       text: "−1"

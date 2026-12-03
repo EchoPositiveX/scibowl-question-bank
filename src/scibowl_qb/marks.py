@@ -239,9 +239,24 @@ _SUB = dict(zip("0123456789+-−–=()aehijklmnoprstuvx",
 SUBSCRIPTS = set(_SUB.values())
 
 
+def _plain_letters(text: str) -> str:
+    """Equation-editor italic letters (𝑥, 𝑎, U+1D44E on) as plain ones, for raising or lowering."""
+    out = []
+    for ch in text:
+        o = ord(ch)
+        if 0x1D44E <= o <= 0x1D467:
+            ch = "h" if o == 0x1D455 else chr(ord("a") + o - 0x1D44E)  # U+1D455 is unassigned (ℎ)
+        elif 0x1D434 <= o <= 0x1D44D:
+            ch = chr(ord("A") + o - 0x1D434)
+        elif ch == "ℎ":
+            ch = "h"
+        out.append(ch)
+    return "".join(out)
+
+
 def to_subscript(text: str) -> str | None:
     """Text in Unicode subscript characters, or None if any character has none (q, A, ...)."""
-    text = text.replace(" ", "")
+    text = _plain_letters(text.replace(" ", ""))
     if not text or any(ch not in _SUB for ch in text):
         return None
     return "".join(_SUB[ch] for ch in text)
@@ -271,7 +286,7 @@ def is_plain_raised(text: str, before: str) -> bool:
 
 def to_superscript(text: str) -> str | None:
     """Text in Unicode superscript characters, or None if any character has none (q, A, ...)."""
-    text = text.replace(" ", "")
+    text = _plain_letters(text.replace(" ", ""))
     if not text or any(ch not in _SUP for ch in text):
         return None
     return "".join(_SUP[ch] for ch in text)
@@ -388,6 +403,17 @@ def _needs_parens(body: str) -> bool:
     return bool(_OPERATOR.search(body)) or "(cid:0)" in body  # Set 5's boxed minus sign
 
 
+def _root_needs_parens(body: str) -> bool:
+    """A radicand needs parentheses unless it is one number or one letter (with any exponent):
+    √27, √x², but √(5x), √(72𝑎⁴𝑏³), √(x + 1), so the reader can tell where the root ends."""
+    if body.startswith("(") and body.endswith(")") and body.count("(") == 1:
+        return False
+    if re.fullmatch(r"[\d.,]+", body):
+        return False
+    core = re.sub(r"[⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁼⁽⁾ⁿⁱˣʸᵃᵇᶜᵈᵉᶠᵍʰʲᵏˡᵐᵒᵖʳˢᵗᵘᵛʷᶻ]+$", "", body)
+    return len(core) != 1
+
+
 def radicand_chars(rad: Radical, chars: list[dict]) -> list[dict]:
     """The printed characters under a radical's bar, left to right."""
     return sorted((c for c in chars if c["text"].strip() and c["x0"] >= rad.x1 - 1.5 and c["x1"] <= rad.bar_x1 + 1.5
@@ -395,15 +421,15 @@ def radicand_chars(rad: Radical, chars: list[dict]) -> list[dict]:
 
 
 def radical_text(rad: Radical, chars: list[dict]) -> str | None:
-    """How a drawn root reads as text: √27, √5x, or √(x + 1) when the bar covers more than one
-    term, so the reader can tell where the root ends. None if nothing is printed under the bar."""
+    """How a drawn root reads as text: √27, or √(5x) and √(x + 1) when the bar covers more than
+    one number or letter, so the reader can tell where the root ends. None if nothing is printed under the bar."""
     under = radicand_chars(rad, chars)
     if not under:
         return None
     body = "".join(c["text"] for c in under)
     index = root_index(rad, chars)
     sign = _INDEXED[index["text"]] if index else "√"
-    return f"{sign}({body})" if _needs_parens(body) else f"{sign}{body}"
+    return f"{sign}({body})" if _root_needs_parens(_row_text(under)) else f"{sign}{body}"
 
 
 _INDEXED = {"3": "∛", "4": "∜"}
@@ -450,10 +476,144 @@ def radical_signs(page, radicals: list[Radical]) -> tuple[list[dict], list[dict]
         # stays attached ("2√7", "5x√x").
         if len(prev2) == 2 and (prev2.isalpha() or (prev2[1] == ")" and prev2[0] in "WXYZ")):
             added.append(dict(first, **line, text=" ", x0=x0 - 0.2, x1=x0 - 0.1, width=0.1, fontname="Radical"))
-        if _needs_parens("".join(c["text"] for c in under)):
+        if _root_needs_parens(_row_text(under)):
             added.append(dict(first, **line, text="(", x0=x1 + 0.01, x1=x1 + 0.02, width=0.01, fontname="Radical"))
             added.append(dict(last, **line, text=")", x0=last["x1"] + 0.1, x1=last["x1"] + 0.2, width=0.1, fontname="Radical"))
     return added, dropped
+
+
+def _row_text(row: list[dict]) -> str:
+    """One numerator or denominator as text: raised smaller characters become superscripts."""
+    base = max(c["bottom"] for c in row if c["size"] >= max(x["size"] for x in row) - 0.5)
+    big = max(c["size"] for c in row)
+    out = ""
+    for i, c in enumerate(row):
+        if i and c["x0"] - row[i - 1]["x1"] > 0.25 * c.get("size", 10):
+            out += " "
+        t = c["text"]
+        if c["size"] < 0.85 * big and c["bottom"] < base - 0.2 * big:
+            t = to_superscript(t) or t
+        out += t
+    return out.strip()
+
+
+def _single_factor(t: str) -> bool:
+    """A number (2, 0.5, 1,000), or one letter or root with any exponent (𝑥², √5, π)."""
+    if re.fullmatch(r"[\d.,]+", t):
+        return True
+    core = re.sub(r"[⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁼⁽⁾ⁿⁱˣʸᵃᵇᶜᵈᵉᶠᵍʰʲᵏˡᵐᵒᵖʳˢᵗᵘᵛʷᶻ]+$", "", t)
+    return len(core) == 1 or bool(re.fullmatch(r"√[\d.]+|√.", core))
+
+
+def _runs_past(row: list[dict], chars: list[dict], x0: float, x1: float) -> bool:
+    """True if the row's line goes on past the bar: a header or words above or below it, not a
+    numerator or denominator."""
+    tops = {round(c["top"], 1) for c in row}
+    for o in chars:
+        if not o["text"].strip() or not any(abs(o["top"] - t) < 0.6 for t in tops):
+            continue
+        mid = (o["x0"] + o["x1"]) / 2
+        if (x0 - 6 <= o["x1"] and mid < x0 - 0.5) and o["x1"] <= x0 + 1:
+            return True
+        if (o["x0"] <= x1 + 6 and mid > x1 + 0.5) and o["x0"] >= x1 - 1:
+            return True
+    return False
+
+
+_VULGAR = {"1/2": "½", "1/3": "⅓", "2/3": "⅔", "1/4": "¼", "3/4": "¾", "1/5": "⅕", "2/5": "⅖", "3/5": "⅗",
+           "4/5": "⅘", "1/6": "⅙", "5/6": "⅚", "1/7": "⅐", "1/8": "⅛", "3/8": "⅜", "5/8": "⅝", "7/8": "⅞",
+           "1/9": "⅑", "1/10": "⅒"}
+
+
+def _small_fraction(n: str, d: str) -> str:
+    """The fraction of a mixed number as one small fraction: ⅔, or ⁵⁄₁₂ where Unicode has no
+    single character for it (John's choice, 2026-12-03)."""
+    return _VULGAR.get(f"{n}/{d}") or f"{to_superscript(n)}\u2044{to_subscript(d)}"
+
+
+def _is_variable(after: list[dict]) -> bool:
+    """True if the characters after a fraction start with a variable (𝑥, x, πr²), not a word
+    such as "cup": an equation-editor letter, or one plain letter not followed by more."""
+    first = after[0]["text"]
+    if not (len(first) == 1 and first.isalpha()):
+        return False
+    if _plain_letters(first) != first or first == "π":
+        return True
+    nxt = after[1] if len(after) > 1 else None
+    return not (nxt and nxt["text"].isalpha() and nxt["x0"] - after[0]["x1"] < 0.15 * after[0]["size"])
+
+
+def stacked_fractions(page) -> tuple[list[dict], list]:
+    """Write a fraction printed as a numerator over a bar over a denominator as "a/b", in place.
+
+    The numerator and denominator characters are blanked, and characters reading "a/b" (with
+    parentheses around a part of more than one term, "(x + 2)/(x√2)") are returned to add on the
+    line the bar sits on. Returns those characters and the bars used, so the fraction-bar check
+    doesn't flag them again.
+    """
+    chars = [c for c in page.chars if c["text"].strip()]
+    added, used = [], []
+    for r in page.lines + page.rects:
+        if r["bottom"] - r["top"] >= 2 or not 3 < r["x1"] - r["x0"] < 120:
+            continue
+        x0, x1, y = r["x0"], r["x1"], (r["top"] + r["bottom"]) / 2
+        inside = [c for c in chars if c["x0"] >= x0 - 2 and c["x1"] <= x1 + 2]
+        num = [c for c in inside if 0 <= r["top"] - c["bottom"] < 4 + 0.3 * c["size"]]
+        den = [c for c in inside if 0 <= c["top"] - r["bottom"] < 4 + 0.3 * c["size"]]
+        if not num or not den:
+            continue
+        # Each part is one row of text: everything on the numerator's and the denominator's line
+        # within the bar (a superscript in the numerator rides along).
+        ntop = max(c["bottom"] for c in num)
+        num = [c for c in inside if c["bottom"] <= r["top"] + 0.5 and c["bottom"] >= ntop - 0.5 * num[0]["size"]]
+        dtop = min(c["top"] for c in den)
+        den = [c for c in inside if c["top"] >= r["bottom"] - 0.5 and c["top"] <= dtop + 0.6 * den[0]["size"]]
+        if _runs_past(num, chars, x0, x1) or _runs_past(den, chars, x0, x1):
+            continue
+        num.sort(key=lambda c: c["x0"]); den.sort(key=lambda c: c["x0"])
+        n, d = _row_text(num), _row_text(den)
+        if not n or not d:
+            continue
+        # Bars wider than both parts by a lot are rules or table lines, not fraction bars.
+        if max(num[-1]["x1"] - num[0]["x0"], den[-1]["x1"] - den[0]["x0"]) < 0.4 * (x1 - x0):
+            continue
+        if any("\ufffd" in c["text"] or c["text"].startswith("(cid:") for c in num + den):
+            continue  # an unknown symbol: leave it for the mark scan to flag
+        wrap = lambda t: f"({t})" if _needs_parens(t) else t
+        # A denominator of more than one factor (5𝑥, 2√20) gets parentheses too: 12𝑦/(5𝑥).
+        text = f"{wrap(n)}/{d if _single_factor(d) else '(' + d + ')' if not _needs_parens(d) else wrap(d)}"
+        size = max(c["size"] for c in num + den)
+        # The line the bar sits on: a character beside the bar whose box covers it.
+        beside = [c for c in chars if c not in num and c not in den and c["top"] - 1 <= y <= c["bottom"] + 1
+                  and (abs(c["x1"] - x0) < 40 or abs(c["x0"] - x1) < 40)]
+        a0, a1 = x0, x1
+        if beside:
+            ref = min(beside, key=lambda c: min(abs(c["x1"] - x0), abs(c["x0"] - x1)))
+            top, bottom, size = ref["top"], ref["bottom"], ref["size"]
+            before = max((c for c in beside if c["x1"] <= x0 + 1), key=lambda c: c["x1"], default=None)
+            after = sorted((c for c in beside if c["x0"] >= x1 - 1), key=lambda c: c["x0"])
+            if (before is not None and before["text"].isdigit() and x0 - before["x1"] < 0.6 * size
+                    and n.isdigit() and d.isdigit()):
+                # A mixed number (6 2/3): one small fraction joined to the whole number, 6⅔.
+                text = _small_fraction(n, d)
+                a0 = before["x1"] + 0.01
+            elif after and after[0]["x0"] - x1 < size and _is_variable(after):
+                # A fraction in front of a letter multiplies it: (3/4)x, not 3/4 x.
+                text = f"({text})"
+                a1 = after[0]["x0"] - 0.01
+        else:
+            base = y + 0.25 * size
+            top, bottom = base - 0.68 * size, base + 0.32 * size
+        step = (a1 - a0) / max(len(text), 1)
+        for k, ch in enumerate(text):
+            a = a0 + k * step
+            added.append(dict(num[0], text=ch, x0=a, x1=a + step * 0.98, width=step * 0.98, top=top, bottom=bottom,
+                              doctop=num[0]["doctop"] + (top - num[0]["top"]), size=size,
+                              y0=page.height - bottom, y1=page.height - top, fontname="Fraction"))
+        for c in num + den:
+            c["text"] = ""
+        used.append(r)
+    return added, used
 
 
 def glyph_roots(page) -> list[dict]:
@@ -461,8 +621,8 @@ def glyph_roots(page) -> list[dict]:
 
     - A small 3 or 4 printed in the sign's crook is its index: the sign becomes ∛ or ∜ and the
       index is blanked ("∜3⁴", not "√⁴3⁴").
-    - A bar drawn from the sign's right edge covers the radicand; one of more than one term
-      gets parentheses, as drawn roots do ("√(x−4)").
+    - A bar drawn from the sign's right edge covers the radicand; one of more than one number
+      or letter gets parentheses, as drawn roots do ("√(x−4)", "√(2𝑏)").
     Returns the "(" and ")" characters to add.
     """
     added = []
@@ -483,7 +643,9 @@ def glyph_roots(page) -> list[dict]:
             continue
         under = sorted((x for x in chars if x["text"].strip() and x is not c and x["x0"] >= bar["x0"] - 0.5
                         and x["x1"] <= bar["x1"] + 1 and abs(_center(x) - _center(c)) <= 4), key=lambda x: x["x0"])
-        if under and _needs_parens("".join(x["text"] for x in under)):
+        while under and under[-1]["text"] == "|":  # an absolute value bar printed under the root's bar
+            under = under[:-1]
+        if under and _root_needs_parens(_row_text(under)):
             first, last = under[0], under[-1]
             added.append(dict(first, text="(", x0=first["x0"] - 0.02, x1=first["x0"] - 0.01, width=0.01, fontname="Radical"))
             added.append(dict(last, text=")", x0=last["x1"] + 0.01, x1=last["x1"] + 0.02, width=0.01, fontname="Radical"))

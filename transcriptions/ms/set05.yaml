@@ -7,16 +7,16 @@ source: Read from the printed question images by Claude (no API), 2026-11-24
 questions:
   - id: ms-set05-round2-q25-bonus
     question:
-      text: "Express the following in standard polynomial form: 5x^4y^7 × zy × 11x^2z^2y (read as: 5x to the fourth y to the seventh times zy times 11 x squared z squared y)."
+      text: "Express the following in standard polynomial form: 5x⁴y⁷ × zy × 11x²z²y (read as: 5x to the fourth y to the seventh times zy times 11 x squared z squared y)."
       latex: "Express the following in standard polynomial form: $5x^4y^7 \\times zy \\times 11x^2z^2y$ (read as: 5x to the fourth y to the seventh times zy times 11 x squared z squared y)."
     answer:
-      text: "55x^6y^9z^3"
+      text: "55x⁶y⁹z³"
       latex: "$55x^6y^9z^3$"
     reviewed: true
 
   - id: ms-set05-round14-q10-tossup
     question:
-      text: "If f(x) = 1/x, then f^-1(x) (read as: f inverse of x) equals which of the following?"
+      text: "If f(x) = 1/x, then f⁻¹(x) (read as: f inverse of x) equals which of the following?"
       latex: "If $f(x) = 1/x$, then $f^{-1}(x)$ (read as: f inverse of x) equals which of the following?"
     answer:
       text: "1/x"
@@ -25,7 +25,7 @@ questions:
     choices:
       W: {text: "x − 1", latex: "$x - 1$"}
       X: {text: "x", latex: "$x$"}
-      Y: {text: "1/x^2", latex: "$\\frac{1}{x^2}$"}
+      Y: {text: "1/x²", latex: "$\\frac{1}{x^2}$"}
       Z: {text: "1/x", latex: "$\\frac{1}{x}$"}
     reviewed: true
 
@@ -55,7 +55,7 @@ questions:
 
   - id: ms-set05-round3-q01-bonus
     question:
-      text: "What real numbers cannot be part of the domain of the following function: f(x) = x/(x^2 + 3x − 10) (read as: f of x equals x over open parenthesis x squared plus 3x minus 10 close parenthesis)."
+      text: "What real numbers cannot be part of the domain of the following function: f(x) = x/(x² + 3x − 10) (read as: f of x equals x over open parenthesis x squared plus 3x minus 10 close parenthesis)."
       latex: "What real numbers cannot be part of the domain of the following function: $f(x) = \\frac{x}{x^2 + 3x - 10}$ (read as: $f$ of $x$ equals $x$ over open parenthesis $x$ squared plus 3$x$ minus 10 close parenthesis)."
     answer:
       text: "−5 AND 2"
@@ -64,7 +64,7 @@ questions:
 
   - id: ms-set05-round4-q11-bonus
     question:
-      text: "Simplify the following expression completely if the denominator ≠ 0: (x^3 + 2x^2 y + xy^2)/(x^2 + yx) (read as: open parenthesis x cubed plus 2 x squared y plus x y squared close parenthesis over open parenthesis x squared plus yx close parenthesis)."
+      text: "Simplify the following expression completely if the denominator ≠ 0: (x³ + 2x² y + xy²)/(x² + yx) (read as: open parenthesis x cubed plus 2 x squared y plus x y squared close parenthesis over open parenthesis x squared plus yx close parenthesis)."
       latex: "Simplify the following expression completely if the denominator $\\neq 0$: $\\frac{x^3 + 2x^2y + xy^2}{x^2 + yx}$ (read as: open parenthesis $x$ cubed plus 2 $x$ squared $y$ plus $x$ $y$ squared close parenthesis over open parenthesis $x$ squared plus $yx$ close parenthesis)."
     answer:
       text: "x + y"
@@ -73,7 +73,7 @@ questions:
 
   - id: ms-set05-round7-q06-tossup
     question:
-      text: "Which of the following adjectives describes the function: y = 1/(3 − x^2) (read as: y equals 1 over open parenthesis 3 minus x squared close parenthesis)?"
+      text: "Which of the following adjectives describes the function: y = 1/(3 − x²) (read as: y equals 1 over open parenthesis 3 minus x squared close parenthesis)?"
       latex: "Which of the following adjectives describes the function: $y = \\frac{1}{3 - x^2}$ (read as: $y$ equals 1 over open parenthesis 3 minus $x$ squared close parenthesis)?"
     answer:
       text: "EVEN"
@@ -97,7 +97,7 @@ questions:
 
   - id: ms-set05-round12-q22-bonus
     question:
-      text: "How many vertical asymptotes does the function f(x) = (x^2 − 2x − 3)/(x^4 − 13x^2 + 36) (read as: f of x equals open parenthesis x squared minus 2x minus 3 close parenthesis over open parenthesis x to the fourth minus 13 x squared plus 36 close parenthesis) have?"
+      text: "How many vertical asymptotes does the function f(x) = (x² − 2x − 3)/(x⁴ − 13x² + 36) (read as: f of x equals open parenthesis x squared minus 2x minus 3 close parenthesis over open parenthesis x to the fourth minus 13 x squared plus 36 close parenthesis) have?"
       latex: "How many vertical asymptotes does the function $f(x) = \\frac{x^2 - 2x - 3}{x^4 - 13x^2 + 36}$ (read as: $f$ of $x$ equals open parenthesis $x$ squared minus 2$x$ minus 3 close parenthesis over open parenthesis $x$ to the fourth minus 13 $x$ squared plus 36 close parenthesis) have?"
     answer:
       text: "3"
@@ -115,7 +115,7 @@ questions:
 
   - id: ms-set05-round15-q23-bonus
     question:
-      text: "What are the coordinates of the foci of the hyperbola (x − 3)^2/64 − (y + 2)^2/36 = 1?"
+      text: "What are the coordinates of the foci of the hyperbola (x − 3)²/64 − (y + 2)²/36 = 1?"
       latex: "What are the coordinates of the foci of the hyperbola $\\frac{(x - 3)^2}{64} - \\frac{(y + 2)^2}{36} = 1$?"
     answer:
       text: "(−7, −2) AND (13, −2)"
@@ -124,7 +124,7 @@ questions:
 
   - id: ms-set05-round16-q20-bonus
     question:
-      text: "If the real functions f and g are defined by f = 1/(x^2 − 6) and g = √(3x − 9), what is the domain of the composite function f(g(x))?"
+      text: "If the real functions f and g are defined by f = 1/(x² − 6) and g = √(3x − 9), what is the domain of the composite function f(g(x))?"
       latex: "If the real functions $f$ and $g$ are defined by $f = \\frac{1}{x^2 - 6}$ and $g = \\sqrt{3x - 9}$, what is the domain of the composite function $f(g(x))$?"
     answer:
       text: "[3, 5) ∪ (5, ∞) OR ALL x ≥ 3, x ≠ 5"

@@ -34,8 +34,8 @@ in its notes). The work is done when no question carries that note.
 | 4 | Square roots, including roots drawn as lines (√, ∛, and √(…) when the root covers more than one term) | Reviewed by John 2026-12-02: 84 match; the rest are below |
 | End | Questions too hard for their batch, fixed one by one by hand, including Set 5's blank boxes | Waiting |
 | 5 | Reaction arrows (Wingdings "à") and symbol codes | Reviewed by John 2026-12-02: 30 of 31 match; the rest are below |
-| 6 | Fractions, pictures pasted into the text and other leftovers | Next |
-| 7 | Reviewed transcriptions that write powers as x^2 | |
+| 6 | Fractions, pictures pasted into the text and other leftovers | Reviewed by John 2026-12-03: 109 of 112 match; his 3 notes were fixed and the 5 questions that changed approved from site screenshots |
+| 7 | Reviewed transcriptions that write powers as x^2 | Reviewed by John 2026-12-03: all 65 match |
 
 Superscripts use the Unicode characters that exist (digits, + − = ( ), and most lowercase
 letters). A raised run with no Unicode form, such as 5 raised to n/k (Set 8 Round 9 toss-up 21),
@@ -55,39 +55,39 @@ until its batch fixes it.
 
 | Question | Shown as | Batch | John's note |
 |---|---|---|---|
-| `ms-set01-m-round13-q02-tossup` | verified (transcribed) | 7 transcriptions | This one is still wrong.  There is an issue with the fractions across multiple lines |
-| `ms-set01-m-round13-q12-bonus` | verified (transcribed) | 7 transcriptions | This one is still wrong.  There is an issue with the fractions across multiple lines |
-| `ms-set01-m-round13-q23-bonus` | verified (transcribed) | 7 transcriptions | This one is still wrong.  There is an issue with the fractions across multiple lines |
-| `ms-set01-m-round14-q21-bonus` | verified (transcribed) | 7 transcriptions | This fixes teh exponenet issue, but the rest has other problems |
-| `ms-set02-sample-questions-r6-q23-tossup` | verified (transcribed) | 7 transcriptions | The exponenet is better, but it should be 4/3 pi r squared |
-| `ms-set02-sample-questions-r9-q23-bonus` | verified (transcribed) | 7 transcriptions | The exponenet is fixed, but there is an issue with the fractions |
-| `ms-set03-round-10c-ms-q13-bonus` | verified (transcribed) | 7 transcriptions | Exponenet in the answer is fixed, but still issues with it. Also the question could be wrong. That also has exponents but wasn't flagged |
-| `ms-set03-round-11c-ms-q12-tossup` | verified (transcribed) | 7 transcriptions | The answer is fixed, but I would guess the question and choices would need to be fixed as well |
-| `ms-set03-round-11c-ms-q17-tossup` | verified (transcribed) | 7 transcriptions | The answer is fixed, but I would guess the question and choices would need to be fixed as well |
-| `ms-set04-round11-q04-bonus` | flagged | 6 fractions, pictures and leftovers | The answer was updated, but the question also has exponents and wasn't updated |
-| `ms-set04-round13-q08-tossup` | verified (transcribed) | 7 transcriptions | The answer was updated, but the question also has exponents and wasn't updated. The answer is also 1/y, not sure if that is parsing correctly |
-| `ms-set04-round13-q11-tossup` | verified (transcribed) | 7 transcriptions | The answer was updated, but the choices also has exponents and wasn't updated |
+| `ms-set01-m-round13-q02-tossup` | verified (transcribed) | done (batch 7; the site shows the reviewed transcription) | This one is still wrong.  There is an issue with the fractions across multiple lines |
+| `ms-set01-m-round13-q12-bonus` | verified (transcribed) | done (batch 7; the site shows the reviewed transcription) | This one is still wrong.  There is an issue with the fractions across multiple lines |
+| `ms-set01-m-round13-q23-bonus` | verified (transcribed) | done (batch 7; the site shows the reviewed transcription) | This one is still wrong.  There is an issue with the fractions across multiple lines |
+| `ms-set01-m-round14-q21-bonus` | verified (transcribed) | done (batch 7; the site shows the reviewed transcription) | This fixes teh exponenet issue, but the rest has other problems |
+| `ms-set02-sample-questions-r6-q23-tossup` | verified (transcribed) | done (batch 7; the site shows the reviewed transcription) | The exponenet is better, but it should be 4/3 pi r squared |
+| `ms-set02-sample-questions-r9-q23-bonus` | verified (transcribed) | done (batch 7; the site shows the reviewed transcription) | The exponenet is fixed, but there is an issue with the fractions |
+| `ms-set03-round-10c-ms-q13-bonus` | verified (transcribed) | done (batch 7; the site shows the reviewed transcription) | Exponenet in the answer is fixed, but still issues with it. Also the question could be wrong. That also has exponents but wasn't flagged |
+| `ms-set03-round-11c-ms-q12-tossup` | verified (transcribed) | done (batch 7; the site shows the reviewed transcription) | The answer is fixed, but I would guess the question and choices would need to be fixed as well |
+| `ms-set03-round-11c-ms-q17-tossup` | verified (transcribed) | done (batch 7; the site shows the reviewed transcription) | The answer is fixed, but I would guess the question and choices would need to be fixed as well |
+| `ms-set04-round11-q04-bonus` | flagged | end (by hand) | The answer was updated, but the question also has exponents and wasn't updated |
+| `ms-set04-round13-q08-tossup` | verified (transcribed) | done (batch 7; the site shows the reviewed transcription) | The answer was updated, but the question also has exponents and wasn't updated. The answer is also 1/y, not sure if that is parsing correctly |
+| `ms-set04-round13-q11-tossup` | verified (transcribed) | done (batch 7; the site shows the reviewed transcription) | The answer was updated, but the choices also has exponents and wasn't updated |
 | `ms-set04-round14-q14-tossup` | flagged | 4 square roots | It gets the exponenet, but mess with the fourth root |
-| `ms-set04-round14-q25-tossup` | verified (transcribed) | 7 transcriptions | There are exponenets in the choices that aren't caught |
+| `ms-set04-round14-q25-tossup` | verified (transcribed) | done (batch 7; the site shows the reviewed transcription) | There are exponenets in the choices that aren't caught |
 | `ms-set05-round1-q21-bonus` | flagged | end (Set 5 boxes) | same box issue in teh PDF |
 | `ms-set05-round1-q21-tossup` | flagged | 4 square roots | It gets the exponent. There is a box under the square root that is likely wrong, and square root is missed |
 | `ms-set05-round13-q20-bonus` | flagged | end (Set 5 boxes) | This has boxes as well |
 | `ms-set05-round16-q06-tossup` | flagged | end (Set 5 boxes) | This has boxes in the question |
-| `ms-set05-round2-q25-bonus` | verified (transcribed) | 7 transcriptions | The question has exponenets taht arent'changed |
+| `ms-set05-round2-q25-bonus` | verified (transcribed) | done (batch 7; the site shows the reviewed transcription) | The question has exponenets taht arent'changed |
 | `ms-set05-round8-q20-bonus` | flagged | 4 square roots | Exponent is fixed, still an issue with the square root around it |
 | `ms-set05-round9-q10-bonus` | flagged | end (Set 5 boxes) | This has a box in the PDF |
 | `ms-set05-round9-q16-tossup` | flagged | end (Set 5 boxes) | This has a box in the PDF |
-| `ms-set06-round16-q20-tossup` | verified (transcribed) | 7 transcriptions | The exponenets are fixed but there is an issue with fractions in the answer |
-| `ms-set06-round3-q25-bonus` | flagged | 6 fractions, pictures and leftovers | This gets the exponents but there is a fraction that is messed up |
-| `ms-set06-round5-q04-bonus` | flagged | 6 fractions, pictures and leftovers | This question is messed up in many ways |
-| `ms-set06-round5-q16-tossup` | flagged | 6 fractions, pictures and leftovers | This question is messed up in many ways |
-| `ms-set07-ms-round-11-q07-tossup` | flagged | 6 fractions, pictures and leftovers | This has farction issues |
-| `ms-set07-ms-round-4-q16-bonus` | flagged | 6 fractions, pictures and leftovers | This has a lot of issues |
+| `ms-set06-round16-q20-tossup` | verified (transcribed) | done (batch 7; the site shows the reviewed transcription) | The exponenets are fixed but there is an issue with fractions in the answer |
+| `ms-set06-round3-q25-bonus` | text | done (batch 6) | This gets the exponents but there is a fraction that is messed up |
+| `ms-set06-round5-q04-bonus` | text | done (batch 6) | This question is messed up in many ways |
+| `ms-set06-round5-q16-tossup` | text | done (batch 6) | This question is messed up in many ways |
+| `ms-set07-ms-round-11-q07-tossup` | text | done (batch 6) | This has farction issues |
+| `ms-set07-ms-round-4-q16-bonus` | flagged | end (by hand) | This has a lot of issues |
 | `ms-set08-round-10-a-q01-bonus` | flagged | 4 square roots | sq root |
-| `ms-set08-round-14-a-q10-tossup` | flagged | 6 fractions, pictures and leftovers | (no note) |
-| `ms-set08-round-3-a-q21-bonus` | flagged | 6 fractions, pictures and leftovers | The answer wasn't updated |
-| `ms-set08-round-9-a-q15-bonus` | flagged | 6 fractions, pictures and leftovers | Lots of issues with this one |
-| `ms-set08-round-9-a-q21-tossup` | flagged | 6 fractions, pictures and leftovers | why does this need review as the flag? |
+| `ms-set08-round-14-a-q10-tossup` | text | done (batch 5) | (no note) |
+| `ms-set08-round-3-a-q21-bonus` | text | done (batch 5) | The answer wasn't updated |
+| `ms-set08-round-9-a-q15-bonus` | text | done (batch 5) | Lots of issues with this one |
+| `ms-set08-round-9-a-q21-tossup` | flagged | end (by hand) | why does this need review as the flag? |
 
 ## Marked wrong in batches 2 and 3, waiting for a later batch
 
@@ -103,24 +103,24 @@ and 7) are for a separate fractions pass, as John asked on 2026-12-02.
 | `ms-set01-m-round18-q15-bonus` | flagged | 5 arrows and symbol codes | This has a box instead of an arrow. The subscripts look good |
 | `ms-set02-sample-questions-r8-q01-tossup` | flagged | 5 arrows and symbol codes | Less than or equal to is wrong. The fix does improve, but only partially |
 | `ms-set03-round-13c-ms-q03-bonus` | flagged | 5 arrows and symbol codes | Fixes the subscript but not the arrow |
-| `ms-set03-round-13c-ms-q15-bonus` | flagged | 6 fractions, pictures and leftovers | Fixes subscript, but still issues with the rest |
+| `ms-set03-round-13c-ms-q15-bonus` | flagged | end (by hand) | Fixes subscript, but still issues with the rest |
 | `ms-set03-round-15c-ms-q01-tossup` | flagged | 5 arrows and symbol codes | Fixes the subscript but not the arrow |
 | `ms-set05-round1-q21-tossup` | flagged | end (Set 5 boxes) | Fixes one issue, still has the box problem |
 | `ms-set05-round8-q20-bonus` | flagged | 4 square roots | Still has a square root issue |
 | `ms-set06-round10-q03-bonus` | flagged | 5 arrows and symbol codes | Fixes some but not the arrow |
-| `ms-set06-round12-q12-tossup` | flagged | 6 fractions, pictures and leftovers | fixes the minus, but teh function fraction is not shown correctly |
+| `ms-set06-round12-q12-tossup` | text | done (batch 6) | fixes the minus, but teh function fraction is not shown correctly |
 | `ms-set06-round14-q05-bonus` | flagged | 5 arrows and symbol codes | subscripts are fixed, issues with arrows (one added, one dropped) |
-| `ms-set06-round16-q06-tossup` | flagged | 6 fractions, pictures and leftovers | Wrong, should just be a fraction |
-| `ms-set06-round16-q12-tossup` | verified (transcribed) | 7 transcriptions | Wrong, should just be a fraction |
-| `ms-set06-round2-q04-bonus` | flagged | 6 fractions, pictures and leftovers | This should be a fraction, 1/4, not a sub / superscript issue |
-| `ms-set06-round2-q10-tossup` | flagged | 6 fractions, pictures and leftovers | This should be a fraction, 1/6, not a sub / superscript issue |
-| `ms-set06-round7-q02-tossup` | flagged | 6 fractions, pictures and leftovers | I don't see the answer updated or some of the choices |
+| `ms-set06-round16-q06-tossup` | text | done (batch 6) | Wrong, should just be a fraction |
+| `ms-set06-round16-q12-tossup` | verified (transcribed) | done (batch 7; the site shows the reviewed transcription) | Wrong, should just be a fraction |
+| `ms-set06-round2-q04-bonus` | text | done (batch 6) | This should be a fraction, 1/4, not a sub / superscript issue |
+| `ms-set06-round2-q10-tossup` | text | done (batch 6) | This should be a fraction, 1/6, not a sub / superscript issue |
+| `ms-set06-round7-q02-tossup` | flagged | end (by hand) | I don't see the answer updated or some of the choices |
 | `ms-set06-round8-q21-bonus` | flagged | end (by hand): the arrow is drawn with lines | Fixed the subscript, has an arrow issue |
-| `ms-set06-round9-q04-bonus` | verified (transcribed) | 7 transcriptions | This is not correct at all. Needs different parsing |
-| `ms-set07-ms-round-11-q19-bonus` | flagged | 6 fractions, pictures and leftovers | These are parsing the fractions wrong |
-| `ms-set07-ms-round-14-q15-tossup` | flagged | 6 fractions, pictures and leftovers | These are parsing the fraction wrong |
+| `ms-set06-round9-q04-bonus` | verified (transcribed) | done (batch 7; the site shows the reviewed transcription) | This is not correct at all. Needs different parsing |
+| `ms-set07-ms-round-11-q19-bonus` | text | done (batch 6) | These are parsing the fractions wrong |
+| `ms-set07-ms-round-14-q15-tossup` | text | done (batch 6) | These are parsing the fraction wrong |
 | `ms-set07-ms-round-7-q09-tossup` | flagged | 5 arrows and symbol codes | Fixes sub script, still has an arrow issue |
-| `ms-set07-ms-round-8-q09-bonus` | flagged | 6 fractions, pictures and leftovers | The answer is totally wrong, the parenthesis are meesed up |
+| `ms-set07-ms-round-8-q09-bonus` | flagged | end (by hand) | The answer is totally wrong, the parenthesis are meesed up |
 | `ms-set08-round-10-a-q01-tossup` | flagged | 5 arrows and symbol codes | This has theta issues, but the subscripts are good |
 
 ## Marked wrong in batch 4, waiting for a later batch or the end
@@ -132,21 +132,21 @@ rest are flagged, so the site shows the printed image. "End" means fixed by hand
 
 | Question | Shown as | Batch | John's note |
 |---|---|---|---|
-| `ms-set01-m-round13-q23-bonus` | verified (transcribed) | 7 transcriptions | (no note) |
+| `ms-set01-m-round13-q23-bonus` | verified (transcribed) | done (batch 7; the site shows the reviewed transcription) | (no note) |
 | `ms-set01-m-round14-q11-bonus` | flagged | end (by hand) | Square root is right but it is missing the superscript on the x |
-| `ms-set01-m-round14-q21-bonus` | verified (transcribed) | 7 transcriptions | (no note) |
-| `ms-set01-m-round16-q09-tossup` | verified (transcribed) | 7 transcriptions | I want to verify the choices too |
-| `ms-set03-round-10c-ms-q13-bonus` | verified (transcribed) | 7 transcriptions | Is the question right? the answer is |
-| `ms-set03-round-11c-ms-q07-tossup` | verified (transcribed) | 7 transcriptions | Is the question right? the answer is |
-| `ms-set03-round-12c-ms-q21-bonus` | verified (transcribed) | 7 transcriptions | Is the question right? the answer is |
-| `ms-set03-round-12c-ms-q21-tossup` | verified (transcribed) | 7 transcriptions | Is the question right? the answer is |
+| `ms-set01-m-round14-q21-bonus` | verified (transcribed) | done (batch 7; the site shows the reviewed transcription) | (no note) |
+| `ms-set01-m-round16-q09-tossup` | verified (transcribed) | done (batch 7; the site shows the reviewed transcription) | I want to verify the choices too |
+| `ms-set03-round-10c-ms-q13-bonus` | verified (transcribed) | done (batch 7; the site shows the reviewed transcription) | Is the question right? the answer is |
+| `ms-set03-round-11c-ms-q07-tossup` | verified (transcribed) | done (batch 7; the site shows the reviewed transcription) | Is the question right? the answer is |
+| `ms-set03-round-12c-ms-q21-bonus` | verified (transcribed) | done (batch 7; the site shows the reviewed transcription) | Is the question right? the answer is |
+| `ms-set03-round-12c-ms-q21-tossup` | verified (transcribed) | done (batch 7; the site shows the reviewed transcription) | Is the question right? the answer is |
 | `ms-set03-round-13c-ms-q15-bonus` | flagged | end (by hand) | I need to see how the answer will look on the web page, this one is messy |
 | `ms-set03-round-13c-ms-q25-tossup` | flagged | end (by hand) | (no note) |
-| `ms-set03-round-14c-ms-q09-bonus` | verified (transcribed) | 7 transcriptions | Is the question right? the answer is |
-| `ms-set03-round-4c-ms-q11-bonus` | verified (transcribed) | 7 transcriptions | (no note) |
-| `ms-set03-round-7c-ms-q23-bonus` | verified (transcribed) | 7 transcriptions | Is the question right? the answer is |
+| `ms-set03-round-14c-ms-q09-bonus` | verified (transcribed) | done (batch 7; the site shows the reviewed transcription) | Is the question right? the answer is |
+| `ms-set03-round-4c-ms-q11-bonus` | verified (transcribed) | done (batch 7; the site shows the reviewed transcription) | (no note) |
+| `ms-set03-round-7c-ms-q23-bonus` | verified (transcribed) | done (batch 7; the site shows the reviewed transcription) | Is the question right? the answer is |
 | `ms-set04-round16-q15-tossup` | flagged | 5 arrows and symbol codes | What about choice y? |
-| `ms-set04-round5-q20-tossup` | verified (transcribed) | 7 transcriptions | Is the question right? the answer is |
+| `ms-set04-round5-q20-tossup` | verified (transcribed) | done (batch 7; the site shows the reviewed transcription) | Is the question right? the answer is |
 | `ms-set05-round1-q21-tossup` | flagged | end (Set 5 boxes) | Better, sill has the cid issue |
 | `ms-set05-round16-q06-tossup` | flagged | end (Set 5 boxes) | still has the boxes |
 | `ms-set05-round9-q16-tossup` | flagged | end (Set 5 boxes) | still has teh box |
@@ -191,3 +191,29 @@ kept in `answer.raw`, and showing it is website item WEB-114.
 
 Still flagged after batch 5: Set 5's blank boxes, Set 6 Round 8 bonus 21 (an arrow drawn with
 lines) and the stacked fractions and pictures for batch 6.
+
+## Batch 6: fractions and equation-editor numbers
+
+A fraction printed as a numerator over a bar over a denominator now reads as "a/b", with
+parentheses around a part of more than one term: (x + 2)/(x√2). Equation-editor (Cambria Math)
+characters in Sets 5 to 7, which pdfplumber reports about one and a half lines too low, are put
+back on their line; before this, about 90 questions in Sets 6 and 7 showed text with numbers
+missing ("the points and?"). John approved 109 of the 112 questions whose site view changed
+(2026-12-03). His three notes asked for clearer text, now the rule everywhere:
+
+- A fraction in front of a letter gets parentheses: y = (3/4)x + 2, not 3/4 x.
+- A root over more than one number or letter gets parentheses: √(72𝑎⁴𝑏³), 6𝑎²𝑏√(2𝑏). One number
+  or one letter with its exponent stays bare: √27, √x².
+- A mixed number's fraction is one small fraction: 6⅔%, 5½%, or ⁵⁄₁₂ where Unicode has no single
+  character. John checked these on screenshots of the site before approving them.
+
+Fractions whose parts include a symbol code, pasted pictures (Set 4), matrices and drawn
+arrows stay flagged and are on the end list.
+
+## Batch 7: transcribed powers
+
+The plain `text` of reviewed transcriptions writes powers and subscripts as Unicode, like
+the parser: x², 10⁻⁴, sin⁻¹, log₅, Cₚ. LaTeX is unchanged; the website typesets these questions
+from it. A power with no Unicode form stays as written: x^(1/2), (k)^(−1/3), a^1.5. John
+approved all 65 changed questions (2026-12-03); for two in Set 5 whose PDF prints a blank box,
+the printed answer shows the box is a minus sign.
