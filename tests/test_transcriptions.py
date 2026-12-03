@@ -59,6 +59,43 @@ def test_reviewed_transcription_is_verified(tmp_path):
     assert any("checked against it" in n for n in q["quality"]["notes"])
 
 
+def with_parser_notes():
+    q = parsed()
+    q["quality"]["notes"] = ["Corrected: a typo in the PDF",
+                             "Printed math missing from the text: question: 3[drawn '']; see the image",
+                             "Fraction or root bar in the question; the text may be wrong, see the image",
+                             "Could not read the answer's choice letter"]
+    return q
+
+
+def test_reviewed_transcription_drops_notes_about_the_parsed_text(tmp_path):
+    # The text these notes describe is replaced, so they would only mislead (code review, 2026-12-03).
+    q = tr.apply(with_parser_notes(), tr.load(write(tmp_path, ENTRY % "true")))
+    assert q["quality"]["notes"] == ["Corrected: a typo in the PDF",
+                                     "Could not read the answer's choice letter",  # no transcribed choices
+                                     tr.NOTE_REVIEWED]
+
+
+def test_reviewed_choices_drop_notes_about_the_parsed_choices(tmp_path):
+    entry = (ENTRY % "true").replace("    reviewed:", CHOICES).replace('latex: "$\\\\frac{22}{25}$"}', 'latex: "$\\\\frac{22}{25}$", choice: X}')
+    q = tr.apply(with_parser_notes(), tr.load(write(tmp_path, entry)))
+    assert q["quality"]["notes"][0] == "Corrected: a typo in the PDF"
+    assert not any(n.startswith(tr.PARSED_CHOICE_NOTES + tr.PARSED_TEXT_NOTES) for n in q["quality"]["notes"])
+
+
+def test_unreviewed_transcription_keeps_parser_notes(tmp_path):
+    q = tr.apply(with_parser_notes(), tr.load(write(tmp_path, ENTRY % "false")))
+    assert any(n.startswith("Printed math missing") for n in q["quality"]["notes"])
+
+
+def test_stale_note_prefixes_match_what_the_parser_writes():
+    from pathlib import Path
+    import scibowl_qb.convert as convert
+    source = Path(convert.__file__).read_text(encoding="utf-8")
+    for prefix in tr.PARSED_TEXT_NOTES + tr.PARSED_CHOICE_NOTES:
+        assert f'"{prefix}' in source or f"f\"{prefix}" in source, prefix
+
+
 def test_transcribed_question_is_valid(tmp_path):
     q = tr.apply(parsed(), tr.load(write(tmp_path, ENTRY % "true")))
     problems = validate_question_set({"schema_version": 1, "generator": "test", "generated_at": "2026-11-23T00:00:00Z", "questions": [q]})

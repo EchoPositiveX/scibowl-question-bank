@@ -25,6 +25,7 @@ How this file works:
 
 ## Done
 
+- QB-53 Reviewed transcriptions drop the parser's notes about the text they replace ("Printed math missing from the text ... see the image" and the like), which 44 verified questions still carried in v1.13.0 (found in the 2026-12-03 code review)
 - QB-52 Printed math reads as the PDF prints it in all 16 sets: batches 1 to 7 and the hand-fixed end list (v1.8.0 to v1.13.0), each reviewed by John; the final scan found only two Set 5 degree signs (31o for 31°), fixed for v1.14.0; 3 Set 4 questions keep their image because the PDF prints a blank picture (`docs/math-text.md`)
 - QB-44 Chosen links for the other middle school sets, one set at a time, each reviewed by John: all 16 sets released (v1.3.0 to v1.7.0)
 - QB-45 to QB-51 Garbled math found set by set (cid codes in Sets 5 and 8, equations in the answer field, lost roots, exponents, subscripts and arrows in Sets 1 to 5) folded into QB-52, which fixes each kind across all 16 sets; a scan of every PDF found the same problems in Sets 6 to 16

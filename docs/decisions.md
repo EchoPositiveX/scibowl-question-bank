@@ -2,6 +2,10 @@
 
 Newest first. Each entry: date, decision, and why if it isn't obvious.
 
+## 2026-12-03: Reviewed transcriptions clear stale parser notes (QB-53)
+
+- When a transcription is reviewed, the parser's notes about the text it replaced are removed (the list is `PARSED_TEXT_NOTES` in `transcriptions.py`, and `PARSED_CHOICE_NOTES` when the transcription gives the choices). "Corrected: ..." notes and notes about the subject stay. Unreviewed transcriptions keep every note, since the site still shows their images.
+
 ## 2026-12-03: Clearer fractions and roots in plain text (QB-52)
 
 - A fraction in front of a letter is written (3/4)x, a root over more than one number or letter √(2𝑏), and a mixed number with one small fraction, 6⅔% (⁵⁄₁₂ where Unicode has no single character). Plain "6 2/3%" and "√2𝑏" were hard to read on the site (John, 2026-12-03, after seeing site screenshots).
