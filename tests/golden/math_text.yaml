@@ -225,7 +225,7 @@ questions:
 - id: ms-set01-m-round13-q02-tossup
   pdf: ms/set01/m_round13.pdf
   question: 'Expand the following expression, giving your answer in standard form: (x − 1/4)²'
-  answer: 'x² – x/2+1/16 (ACCEPT: x² – 1/2x+1/16)'
+  answer: 'x² – x/2+1/16 (ACCEPT: x² – (1/2)x+1/16)'
 - id: ms-set01-m-round13-q07-tossup
   pdf: ms/set01/m_round13.pdf
   question: 'Express the following square root in its simplest radical form: √27'
@@ -237,7 +237,7 @@ questions:
 - id: ms-set01-m-round13-q12-tossup
   pdf: ms/set01/m_round13.pdf
   question: 'Express the following radical in simplified form for all positive values of x: √(x²/16)'
-  answer: 'x/4 (ACCEPT: 1/4x)'
+  answer: 'x/4 (ACCEPT: (1/4)x)'
 - id: ms-set01-m-round13-q18-bonus
   pdf: ms/set01/m_round13.pdf
   question: 'Simplify the following completely: (2x³ x²)/x⁻³'
@@ -491,7 +491,7 @@ questions:
 - id: ms-set02-sample-questions-r6-q23-tossup
   pdf: ms/set02/sample_questions_r6.pdf
   question: 'What is the formula for the volume of a sphere of radius R:'
-  answer: 4/3 πR³
+  answer: (4/3)πR³
 - id: ms-set02-sample-questions-r7-q02-bonus
   pdf: ms/set02/sample_questions_r7.pdf
   question: 'Simplify the following algebraic expression: 3x² + 4 – (3x + 2 – x²)'
