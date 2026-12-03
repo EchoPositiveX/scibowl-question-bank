@@ -36,6 +36,7 @@ in its notes). The work is done when no question carries that note.
 | 5 | Reaction arrows (Wingdings "à") and symbol codes | Reviewed by John 2026-12-02: 30 of 31 match; the rest are below |
 | 6 | Fractions, pictures pasted into the text and other leftovers | Reviewed by John 2026-12-03: 109 of 112 match; his 3 notes were fixed and the 5 questions that changed approved from site screenshots |
 | 7 | Reviewed transcriptions that write powers as x^2 | Reviewed by John 2026-12-03: all 65 match |
+| Scan | Final `math_scan` of every PDF | 2026-12-03: two Set 5 degree signs fixed; nothing else missed |
 
 Superscripts use the Unicode characters that exist (digits, + − = ( ), and most lowercase
 letters). A raised run with no Unicode form, such as 5 raised to n/k (Set 8 Round 9 toss-up 21),
@@ -235,5 +236,18 @@ as `corrections.yaml` entries marked verified, and reviewed by John in two parts
 
 Three questions stay flagged, so the site keeps showing the printed image, because the PDF
 itself prints a blank picture where the math belongs: `ms-set04-round6-q18-tossup`,
-`ms-set04-round12-q10-bonus` and `ms-set04-round12-q13-bonus`. What's left is a final run of
-`math_scan` to confirm nothing was missed.
+`ms-set04-round12-q10-bonus` and `ms-set04-round12-q13-bonus`.
+
+## Final scan (2026-12-03)
+
+`math_scan` against the v1.13.0 release found 2,016 marks in 672 questions. Every mark is either
+shown in the text, in a hand-checked transcription, or in one of the three blank-PDF questions
+above, with one exception: two Set 5 questions printed a degree sign as a raised "o" followed by
+a raised space ("31o Celsius"), which the degree rule didn't expect. The parser now allows the
+space, so `ms-set05-round10-q12-bonus` reads 31° Celsius, 74° and 84° Fahrenheit and
+`ms-set05-round11-q24-bonus` reads 45°. A full parse changes no other question.
+
+Ordinals after a number (4th, 21st) stay plain text, as decided above. The 29 transcribed
+questions still carry the scan's `Printed math missing from the text` note, but their checked
+transcription replaces the parsed text, so only the three blank-PDF questions are flagged and
+QB-52 is done.

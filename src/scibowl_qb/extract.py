@@ -145,7 +145,7 @@ def normalize_chars(chars: list[dict]) -> list[dict]:
       text. A run of small characters whose bottom lines up with a larger neighbour's is
       moved onto that neighbour's line.
     - A small raised "o" right after a digit is a degree sign typed as a superscript letter
-      ("100oC"), and becomes "°".
+      ("100oC"), and becomes "°", also when a raised space follows it ("31o Celsius").
     """
     out = [dict(c) for c in chars]
     _raise_superscripts(out)  # first, while subscripts are still below their line
@@ -181,7 +181,9 @@ def normalize_chars(chars: list[dict]) -> list[dict]:
                     c["bottom"] += shift
                 moved = (dict(chars[j - 1]), shift)
                 break
-            if (left and len(run) == 1 and run[0]["text"] == "o" and nb["text"].isdigit()
+            # The raised "o" can carry a raised space after it ("31o Celsius" in Set 5).
+            if (left and run[0]["text"] == "o" and not "".join(c["text"] for c in run[1:]).strip()
+                    and nb["text"].isdigit()
                     and run[0]["bottom"] < nb["bottom"] - 2):
                 run[0]["text"] = "°"
                 break

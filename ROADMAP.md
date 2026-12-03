@@ -9,8 +9,6 @@ How this file works:
 
 ## Now
 
-- QB-52 Printed math reads exactly as the PDF prints it in all 16 sets, fixed one kind at a time across every set; each batch is reviewed by John next to the PDF images, becomes regression tests and is released: 1 exponents (done, v1.8.0), 2 and 3 math and chemistry subscripts (log₃, H₂O; done, reviewed together, v1.9.0), 4 square roots (done, v1.10.0), 5 reaction arrows and symbol codes (done, v1.11.0), 6 fractions and equation-editor numbers (done, v1.12.0), 7 the x^2 notation in reviewed transcriptions to x² (done, v1.12.0), the end list of 50 questions fixed by hand (done, v1.13.0; 3 stay flagged because the PDF is blank); still left: a final scan; until its batch lands, every question with math the text can't show is flagged needs_review so the site shows its image (plan and open questions: `docs/math-text.md`)
-
 ## Later
 
 - QB-16 Difficulty from the round: each round gets a stage from its place in its set (round robin, early elimination, championship), scaled by the set's own number of rounds (or read from round names) so sets with 10 and 17 rounds line up; later refined from real usage
@@ -27,6 +25,7 @@ How this file works:
 
 ## Done
 
+- QB-52 Printed math reads as the PDF prints it in all 16 sets: batches 1 to 7 and the hand-fixed end list (v1.8.0 to v1.13.0), each reviewed by John; the final scan found only two Set 5 degree signs (31o for 31°), fixed for v1.14.0; 3 Set 4 questions keep their image because the PDF prints a blank picture (`docs/math-text.md`)
 - QB-44 Chosen links for the other middle school sets, one set at a time, each reviewed by John: all 16 sets released (v1.3.0 to v1.7.0)
 - QB-45 to QB-51 Garbled math found set by set (cid codes in Sets 5 and 8, equations in the answer field, lost roots, exponents, subscripts and arrows in Sets 1 to 5) folded into QB-52, which fixes each kind across all 16 sets; a scan of every PDF found the same problems in Sets 6 to 16
 - QB-42 Chosen article links: `links/` format, validator and the optional `links` field; all 782 Set 11 questions have Start here, Go deeper and Wikipedia links (90 have only Wikipedia because no approved page teaches them), every link opened and checked
