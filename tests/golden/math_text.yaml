@@ -439,7 +439,7 @@ questions:
   answer: 'CARBON DIOXIDE (ACCEPT: CO₂)'
 - id: ms-set03-round-11c-ms-q02-tossup
   pdf: ms/set03/Round-11C-MS.pdf
-  question: 'Add and simplify the following 2 polynomials, giving your answer in standard form: (9x3 +6x2 +10x)+(!3x3 +9x!10x2)'
+  question: 'Add and simplify the following 2 polynomials, giving your answer in standard form: (9x³ +6x² +10x)+(!3x³ +9x!10x²)'
   answer: 6x³ – 4x² + 19x
   flagged: true
 - id: ms-set03-round-11c-ms-q05-tossup
@@ -868,7 +868,7 @@ questions:
   answer: 6.2 x 10¹⁸
 - id: ms-set05-round12-q22-tossup
   pdf: ms/set05/Round12.pdf
-  question: The equation x² (cid:0) 3y²+ 2x (cid:0)(cid:0)4y (cid:0) 8 = 0 graphs as which of the following conic sections?
+  question: The equation x² − 3y²+ 2x − 4y − 8 = 0 graphs as which of the following conic sections?
   answer: W) HYPERBOLA
   choices:
     W: Hyperbola
@@ -2417,13 +2417,14 @@ questions:
   answer: 'CARBONIC (ACCEPT: H₂CO₃).'
 - id: ms-set13-rr2-for-web-q23-tossup
   pdf: ms/set13/rr2_for_web.pdf
-  question: 'Simplify: ( )−10 1010 (Read as: parentheses ten to the tenth power close parentheses to the negative tenth power) 20'
+  question: 'Simplify: ( )−10 10¹⁰ (Read as: parentheses ten to the tenth power close parentheses to the negative tenth power) 20'
   answer: Y) 10⁻100
   choices:
     W: 10 2
     X: '10'
     Y: 10⁻100
     Z: 10 billion
+  flagged: true
 - id: ms-set13-rr5-for-web-q20-bonus
   pdf: ms/set13/rr5_for_web.pdf
   question: How many molecules of CO₂ are present in 1 mole of CO₂?
