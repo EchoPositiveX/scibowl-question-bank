@@ -23,7 +23,7 @@ import pdfplumber
 from PIL import Image
 
 from .corrections import Corrections, apply_extract_corrections
-from .marks import SUBSCRIPTS, SUPERSCRIPTS, subscript_form, Mark, find_drawn, find_images, find_marks, is_plain_raised, marks_in, script_runs, to_superscript
+from .marks import SUBSCRIPTS, SUPERSCRIPTS, subscript_form, Mark, find_drawn, find_radicals, radical_signs, radical_text, find_images, find_marks, is_plain_raised, marks_in, script_runs, to_superscript
 
 log = logging.getLogger(__name__)
 
@@ -256,13 +256,14 @@ class _Box:
         self.y1 = max(self.y1, line["y1"])
 
 
-def find_fraction_bars(page) -> list[tuple[float, float, float]]:
+def find_fraction_bars(page, skip: list | None = None) -> list[tuple[float, float, float]]:
     """(x0, x1, y) of each fraction or root bar on a page: a short horizontal rule with printed
     characters just above and just below it, as in 1 over 3 or the top of a square root."""
     chars = [c for c in page.chars if c["text"].strip()]
+    skip_ids = {id(o) for o in skip or []}  # the bars of roots already written as √
     bars = []
     for r in page.lines + page.rects:
-        if r["bottom"] - r["top"] >= 2 or not 3 < r["x1"] - r["x0"] < 80:
+        if id(r) in skip_ids or r["bottom"] - r["top"] >= 2 or not 3 < r["x1"] - r["x0"] < 80:
             continue
         over = [c for c in chars if c["x0"] >= r["x0"] - 2 and c["x1"] <= r["x1"] + 2]
         if (any(0 < r["top"] - c["bottom"] < 6 for c in over)
@@ -425,10 +426,17 @@ def extract_round(
     results: list[RawQuestion] = []
     with pdfplumber.open(pdf_path) as pdf:
         for page_i, page in enumerate(pdf.pages):
-            lines = group_words_into_lines(pdfplumber.utils.extract_words(normalize_chars(page.chars)))
+            radicals = find_radicals(page)
+            drawn_parts = [o for r in radicals for o in r.parts]
+            added, dropped = radical_signs(page, radicals)
+            dropped_ids = {id(c) for c in dropped}
+            chars = [c for c in page.chars if id(c) not in dropped_ids] + added
+            lines = group_words_into_lines(pdfplumber.utils.extract_words(normalize_chars(chars)))
             render = _PageImage(page, resolution)
-            bars = find_fraction_bars(page)
-            page_marks = find_marks(page.chars) + find_drawn(page) + find_images(page)
+            bars = find_fraction_bars(page, skip=drawn_parts)
+            page_marks = (find_marks(page.chars) + find_drawn(page, skip=drawn_parts) + find_images(page)
+                          + [Mark("root", text, "", r.x0, r.top, r.bar_x1, r.bottom)
+                             for r in radicals if (text := radical_text(r, page.chars))])
             i = 0
             while i < len(lines):
                 part = _is_header(lines[i]["text"])

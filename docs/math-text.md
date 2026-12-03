@@ -31,8 +31,9 @@ in its notes). The work is done when no question carries that note.
 | 1 | Exponents and ion charges, written as Unicode superscripts (2³, 10⁻⁴, PO₄³⁻'s ³⁻) | Reviewed by John 2026-12-02: 334 of 370 match; the rest are below |
 | 2 | Math subscripts (log₃ 10, x₁) | Reviewed with batch 3 by John 2026-12-02: 235 of 259 match after one round of fixes; the rest are below |
 | 3 | Chemistry subscripts (H₂O, SO₄(aq)), reviewed together with batch 2 so both read the same way | Same review as batch 2 |
-| 4 | Square roots, including roots drawn as lines | Next |
-| 5 | Reaction arrows (Wingdings "à") and symbol codes | |
+| 4 | Square roots, including roots drawn as lines (√, ∛, and √(…) when the root covers more than one term) | Reviewed by John 2026-12-02: 84 match; the rest are below |
+| End | Questions too hard for their batch, fixed one by one by hand, including Set 5's blank boxes | Waiting |
+| 5 | Reaction arrows (Wingdings "à") and symbol codes | Next |
 | 6 | Fractions, pictures pasted into the text and other leftovers | |
 | 7 | Reviewed transcriptions that write powers as x^2 | |
 
@@ -121,3 +122,54 @@ and 7) are for a separate fractions pass, as John asked on 2026-12-02.
 | `ms-set07-ms-round-7-q09-tossup` | flagged | 5 arrows and symbol codes | Fixes sub script, still has an arrow issue |
 | `ms-set07-ms-round-8-q09-bonus` | flagged | 6 fractions, pictures and leftovers | The answer is totally wrong, the parenthesis are meesed up |
 | `ms-set08-round-10-a-q01-tossup` | flagged | 5 arrows and symbol codes | This has theta issues, but the subscripts are good |
+
+## Marked wrong in batch 4, waiting for a later batch or the end
+
+Roots drawn with lines (Sets 1 to 5) now read as √, ∛ or √(…). The questions below still don't
+match their PDF for another reason. Transcribed ones show their checked text on the site; the
+rest are flagged, so the site shows the printed image. "End" means fixed by hand at the end
+(John, 2026-12-02).
+
+| Question | Shown as | Batch | John's note |
+|---|---|---|---|
+| `ms-set01-m-round13-q23-bonus` | verified (transcribed) | 7 transcriptions | (no note) |
+| `ms-set01-m-round14-q11-bonus` | flagged | end (by hand) | Square root is right but it is missing the superscript on the x |
+| `ms-set01-m-round14-q21-bonus` | verified (transcribed) | 7 transcriptions | (no note) |
+| `ms-set01-m-round16-q09-tossup` | verified (transcribed) | 7 transcriptions | I want to verify the choices too |
+| `ms-set03-round-10c-ms-q13-bonus` | verified (transcribed) | 7 transcriptions | Is the question right? the answer is |
+| `ms-set03-round-11c-ms-q07-tossup` | verified (transcribed) | 7 transcriptions | Is the question right? the answer is |
+| `ms-set03-round-12c-ms-q21-bonus` | verified (transcribed) | 7 transcriptions | Is the question right? the answer is |
+| `ms-set03-round-12c-ms-q21-tossup` | verified (transcribed) | 7 transcriptions | Is the question right? the answer is |
+| `ms-set03-round-13c-ms-q15-bonus` | flagged | 5 arrows and symbol codes | I need to see how the answer will look on the web page, this one is messy |
+| `ms-set03-round-13c-ms-q25-tossup` | flagged | end (by hand) | (no note) |
+| `ms-set03-round-14c-ms-q09-bonus` | verified (transcribed) | 7 transcriptions | Is the question right? the answer is |
+| `ms-set03-round-4c-ms-q11-bonus` | verified (transcribed) | 7 transcriptions | (no note) |
+| `ms-set03-round-7c-ms-q23-bonus` | verified (transcribed) | 7 transcriptions | Is the question right? the answer is |
+| `ms-set04-round16-q15-tossup` | flagged | 5 arrows and symbol codes | What about choice y? |
+| `ms-set04-round5-q20-tossup` | verified (transcribed) | 7 transcriptions | Is the question right? the answer is |
+| `ms-set05-round1-q21-tossup` | flagged | end (Set 5 boxes) | Better, sill has the cid issue |
+| `ms-set05-round16-q06-tossup` | flagged | end (Set 5 boxes) | still has the boxes |
+| `ms-set05-round9-q16-tossup` | flagged | end (Set 5 boxes) | still has teh box |
+| `ms-set06-round1-q16-bonus` | flagged | end (by hand) | The qusetion and the answer are mixed |
+| `ms-set06-round14-q22-tossup` | flagged | end (by hand) | how do these look on the website |
+| `ms-set06-round15-q11-tossup` | flagged | end (by hand) | (no note) |
+| `ms-set06-round3-q19-bonus` | flagged | end (by hand) | (no note) |
+| `ms-set06-round8-q12-bonus` | flagged | end (by hand) | What needs review? |
+| `ms-set07-ms-round-10-q05-tossup` | flagged | end (by hand) | (no note) |
+| `ms-set07-ms-round-11-q01-bonus` | flagged | end (by hand) | Why is it needs review |
+| `ms-set07-ms-round-11-q01-tossup` | flagged | end (by hand) | (no note) |
+| `ms-set07-ms-round-11-q13-tossup` | flagged | end (by hand) | (no note) |
+| `ms-set07-ms-round-14-q03-bonus` | flagged | end (by hand) | mixing answer and question |
+| `ms-set07-ms-round-15-q05-bonus` | flagged | end (by hand) | what changed? |
+| `ms-set07-ms-round-15-q08-bonus` | flagged | end (by hand) | What changed? |
+| `ms-set08-round-15-a-q12-tossup` | flagged | 5 arrows and symbol codes | (no note) |
+| `ms-set08-round-4-a-q21-bonus` | flagged | 5 arrows and symbol codes | (no note) |
+| `ms-set08-round-9-a-q15-bonus` | flagged | 5 arrows and symbol codes | (no note) |
+| `ms-set09-regionalms-9a-q06-tossup` | flagged | end (by hand) | (no note) |
+
+### Set 5's blank boxes
+
+Set 5 prints some minus signs in a Symbol font that shows as an empty box, even in the PDF
+(the text reads "(cid:0)"). The "read as" notes say they are minus signs, but John chose to leave
+them for the end (2026-12-02). These 10 questions are flagged until then:
+`ms-set05-round1-q21-bonus`, `ms-set05-round1-q21-tossup`, `ms-set05-round11-q21-bonus`, `ms-set05-round12-q22-tossup`, `ms-set05-round13-q20-bonus`, `ms-set05-round14-q16-bonus`, `ms-set05-round16-q06-tossup`, `ms-set05-round3-q18-bonus`, `ms-set05-round9-q10-bonus`, `ms-set05-round9-q16-tossup`.
