@@ -28,6 +28,22 @@ CHOICE_LETTERS = ("W", "X", "Y", "Z")
 ALT_KEYS = ("accept", "do_not_accept")
 NOTE_UNREVIEWED = "Text and LaTeX transcribed from the question image (QB-10); not reviewed yet, so the images are still shown"
 NOTE_REVIEWED = "Text and LaTeX transcribed from the question image (QB-10) and checked against it"
+# Notes convert.to_question writes about the parsed text ("Printed math missing from the text: ...;
+# see the image"). A reviewed transcription replaces that text, so they no longer apply.
+PARSED_TEXT_NOTES = (
+    "Some question text sits in the ANSWER row",
+    "Fraction or root bar in the",
+    "Raised text with no superscript form",
+    "Printed math missing from the text",
+    "The ANSWER line has no text",
+    "No ANSWER line found",
+)
+# Notes about the parsed choices, which a reviewed transcription replaces only when it gives them.
+PARSED_CHOICE_NOTES = (
+    "Choice text missing for",
+    "Multiple choice but choices found were",
+    "Could not read the answer's choice letter",
+)
 
 
 class TranscriptionError(ValueError):
@@ -150,6 +166,8 @@ def apply(question: dict, transcriptions: dict[str, Transcription]) -> dict:
     if t.reviewed:
         quality["text_status"] = "verified"
         flags.discard("needs_review")
+        stale = PARSED_TEXT_NOTES + (PARSED_CHOICE_NOTES if t.choices else ())
+        quality["notes"] = [n for n in quality["notes"] if not n.startswith(stale)]
         quality["notes"].append(NOTE_REVIEWED)
     else:
         # text_status stays as the parser set it: images_only whenever there are images.
