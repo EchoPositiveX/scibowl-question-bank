@@ -114,10 +114,16 @@ def script_runs(page_chars: list[dict]):
             base = chars[i - 1]
         elif j < len(chars) and _bigger_beside(last, chars[j]) and -1 <= chars[j]["x0"] - last["x1"] <= 2:
             base = chars[j]
-        elif first["size"] <= 9.5:
-            # Some PDFs write an exponent before its base (the 2 of √4², Set 4): find the base by place.
-            left = [c for c in chars if _bigger_beside(first, c) and -1 <= first["x0"] - c["x1"] <= 4]
-            base = min(left, key=lambda c: first["x0"] - c["x1"]) if left else None
+        elif first["size"] <= 9.5 and "".join(c["text"] for c in run).isalnum() and "Cambria" not in first.get("fontname", ""):
+            # Some PDFs write an exponent before its base (the 2 of √4², Set 4): find the base by
+            # place. Only a raised run of digits or letters whose nearest neighbour on the left is
+            # bigger and sits on the same line counts.
+            left = [c for c in chars if c["text"].strip() and c is not first and c["x1"] <= first["x0"] + 1
+                    and first["x0"] - c["x1"] <= 4 and c["top"] < first["bottom"] and c["bottom"] > first["top"]]
+            near = min(left, key=lambda c: first["x0"] - c["x1"]) if left else None
+            if (near is not None and _bigger_beside(first, near) and "Cambria" not in near.get("fontname", "")
+                    and _center(first) < _center(near) - 1):
+                base = near
         if base is not None and first["size"] <= base["size"] * 0.85:
             kind = None
             if _center(first) < _center(base) - 1 and not set("".join(c["text"] for c in run)) <= _HARMLESS_RAISED:

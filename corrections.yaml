@@ -104,6 +104,60 @@ questions:
       quality.notes: ["The reaction arrow prints a little off the line, so the text puts it in choice W; see the image"]
     reason: "The PDF prints N₂ + 3H₂ → 2NH₃ with the arrow off the text line, so the text reads '[yields]' in the question and adds '→' to choice W (Decomposition). Flagged until batch 5 (QB-52) fixes arrows. Found by John on 2026-12-02."
 
+  - id: ms-set06-round1-q16-bonus
+    set:
+      quality.flags: [needs_review]
+      quality.notes: ["The question and answer text run together; see the image"]
+    reason: "Marked wrong by John in the square root review (QB-52 batch 4, 2026-12-02): the text doesn't match the PDF. Flagged so the site shows the image until it is fixed by hand."
+
+  - id: ms-set06-round3-q19-bonus
+    set:
+      quality.flags: [needs_review]
+      quality.notes: ["The cube root's small 3 lands in the wrong place; see the image"]
+    reason: "Marked wrong by John in the square root review (QB-52 batch 4, 2026-12-02): the text doesn't match the PDF. Flagged so the site shows the image until it is fixed by hand."
+
+  - id: ms-set06-round14-q22-tossup
+    set:
+      quality.flags: [needs_review]
+      quality.notes: ["Equation-editor math comes out out of order; see the image"]
+    reason: "Marked wrong by John in the square root review (QB-52 batch 4, 2026-12-02): the text doesn't match the PDF. Flagged so the site shows the image until it is fixed by hand."
+
+  - id: ms-set07-ms-round-10-q05-tossup
+    set:
+      quality.flags: [needs_review]
+      quality.notes: ["Equation-editor math comes out out of order; see the image"]
+    reason: "Marked wrong by John in the square root review (QB-52 batch 4, 2026-12-02): the text doesn't match the PDF. Flagged so the site shows the image until it is fixed by hand."
+
+  - id: ms-set07-ms-round-14-q03-bonus
+    set:
+      quality.flags: [needs_review]
+      quality.notes: ["The question and answer text run together; see the image"]
+    reason: "Marked wrong by John in the square root review (QB-52 batch 4, 2026-12-02): the text doesn't match the PDF. Flagged so the site shows the image until it is fixed by hand."
+
+  - id: ms-set07-ms-round-15-q05-bonus
+    set:
+      quality.flags: [needs_review]
+      quality.notes: ["Equation-editor math comes out out of order; see the image"]
+    reason: "Marked wrong by John in the square root review (QB-52 batch 4, 2026-12-02): the text doesn't match the PDF. Flagged so the site shows the image until it is fixed by hand."
+
+  - id: ms-set07-ms-round-15-q08-bonus
+    set:
+      quality.flags: [needs_review]
+      quality.notes: ["Equation-editor math comes out out of order; see the image"]
+    reason: "Marked wrong by John in the square root review (QB-52 batch 4, 2026-12-02): the text doesn't match the PDF. Flagged so the site shows the image until it is fixed by hand."
+
+  - id: ms-set09-regionalms-9a-q06-tossup
+    set:
+      quality.flags: [needs_review]
+      quality.notes: ["The numbers are printed as stacked fractions; see the image"]
+    reason: "Marked wrong by John in the square root review (QB-52 batch 4, 2026-12-02): the text doesn't match the PDF. Flagged so the site shows the image until it is fixed by hand."
+
+  - id: ms-set13-rr2-for-web-q23-tossup
+    set:
+      quality.flags: [needs_review]
+      quality.notes: ["The powers of ten come out out of order; see the image"]
+    reason: "Marked wrong by John in the square root review (QB-52 batch 4, 2026-12-02): the text doesn't match the PDF. Flagged so the site shows the image until it is fixed by hand."
+
   # Answer letters misprinted in the source packets: the answer text names one
   # choice, but the letter in front of it is another. Found by the
   # answer_choice_mismatch content check (QB-38). The answer text is right in
